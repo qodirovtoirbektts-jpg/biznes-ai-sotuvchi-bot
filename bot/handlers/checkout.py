@@ -147,7 +147,7 @@ async def process_payment_and_finish(
     data = await state.get_data()
     customer_name = data.get("customer_name", user.full_name or "Mijoz")
     customer_phone = data.get("customer_phone", "+998900000000")
-    delivery_address = data.get("delivery_address", "Ko'rsatilmagan")
+    delivery_address = data.get("delivery_address", "Koʻrsatilmagan")
     lat = data.get("latitude")
     lon = data.get("longitude")
 

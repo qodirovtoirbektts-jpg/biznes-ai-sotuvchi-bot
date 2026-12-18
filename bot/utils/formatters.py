@@ -27,7 +27,7 @@ def format_cart_items_text(cart_items: List[CartItem], lang: str = "uz") -> str:
         item_total = (item.product.price if item.product else 0) * item.quantity
         lines.append(
             f"{idx}. **{pname}**\n"
-            f"   {item.quantity} x {format_currency(item.product.price if item.product else 0)} = **{format_currency(item_total)} so'm**"
+            f"   {item.quantity} x {format_currency(item.product.price if item.product else 0)} = **{format_currency(item_total)} soʻm**"
         )
     return "\n".join(lines)
 
@@ -37,7 +37,7 @@ def format_order_summary(order: Order, lang: str = "uz") -> str:
     items_text = []
     for idx, item in enumerate(order.items, 1):
         sub = item.price * item.quantity
-        items_text.append(f"{idx}. {item.product_name} — {item.quantity} x {format_currency(item.price)} = {format_currency(sub)} so'm")
+        items_text.append(f"{idx}. {item.product_name} — {item.quantity} x {format_currency(item.price)} = {format_currency(sub)} soʻm")
 
     status_str = get_status_label(order.status, lang)
     date_str = order.created_at.strftime("%Y-%m-%d %H:%M")
@@ -53,11 +53,11 @@ def format_order_summary(order: Order, lang: str = "uz") -> str:
         f"📦 **Buyurtma #{order.order_number}**\n"
         f"📅 Sana: {date_str}\n"
         f"📊 Holat: **{status_str}**\n"
-        f"💳 To'lov: {pay_str}\n\n"
+        f"💳 Toʻlov: {pay_str}\n\n"
         f"📝 **Tarkib:**\n" + ("\n".join(items_text) or "Mahsulotlar") + "\n\n"
-        f"🚚 Yetkazib berish: {format_currency(order.delivery_price)} so'm\n"
-        f"💰 **Jami:** {format_currency(order.total_amount)} so'm\n"
-        f"📍 Manzil: {order.delivery_address or 'Ko\'rsatilmagan'}"
+        f"🚚 Yetkazib berish: {format_currency(order.delivery_price)} soʻm\n"
+        f"💰 **Jami:** {format_currency(order.total_amount)} soʻm\n"
+        f"📍 Manzil: {order.delivery_address or 'Koʻrsatilmagan'}"
     )
     return text
 
@@ -67,7 +67,7 @@ def format_admin_order_notification(order: Order) -> str:
     items_text = []
     for idx, item in enumerate(order.items, 1):
         sub = item.price * item.quantity
-        items_text.append(f"  {idx}. {item.product_name} ({item.quantity} dona) — {format_currency(sub)} so'm")
+        items_text.append(f"  {idx}. {item.product_name} ({item.quantity} dona) — {format_currency(sub)} soʻm")
 
     status_str = get_status_label(order.status, "uz")
     pay_map = {"cash": "Naqd", "click": "Click", "payme": "Payme"}
@@ -77,12 +77,12 @@ def format_admin_order_notification(order: Order) -> str:
         f"👤 **Xaridor:** {order.customer_name}\n"
         f"📞 **Telefon:** `{order.customer_phone}`\n"
         f"🆔 **Telegram ID:** `{order.user_id}`\n"
-        f"📍 **Manzil:** {order.delivery_address or 'Ko\'rsatilmagan'}\n"
-        f"💳 **To'lov turi:** {pay_map.get(order.payment_method, order.payment_method)}\n"
+        f"📍 **Manzil:** {order.delivery_address or 'Koʻrsatilmagan'}\n"
+        f"💳 **Toʻlov turi:** {pay_map.get(order.payment_method, order.payment_method)}\n"
         f"📊 **Holati:** {status_str}\n\n"
         f"🛒 **Buyurtma tarkibi:**\n" + "\n".join(items_text) + "\n\n"
-        f"🚚 Yetkazib berish: {format_currency(order.delivery_price)} so'm\n"
-        f"💰 **JAMI SUMMA:** **{format_currency(order.total_amount)} so'm**\n"
+        f"🚚 Yetkazib berish: {format_currency(order.delivery_price)} soʻm\n"
+        f"💰 **JAMI SUMMA:** **{format_currency(order.total_amount)} soʻm**\n"
     )
     if order.notes:
         msg += f"\n💬 Izoh: {order.notes}"

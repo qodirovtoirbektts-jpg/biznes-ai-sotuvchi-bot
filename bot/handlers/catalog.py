@@ -36,7 +36,7 @@ async def show_products_in_category(callback: CallbackQuery, session: AsyncSessi
     category = await CatalogService.get_category(session, category_id)
     products = await CatalogService.get_products_by_category(session, category_id)
 
-    cat_name = category.get_name(lang) if category else "Bo'lim"
+    cat_name = category.get_name(lang) if category else "Boʻlim"
 
     if not products:
         empty_text = t("empty_category", lang)
@@ -109,7 +109,7 @@ async def handle_ai_ask_product(callback: CallbackQuery, session: AsyncSession, 
 
     await callback.answer("AI tahlil qilmoqda...")
     pname = product.get_name(lang)
-    query = f"Men '{pname}' mahsuloti haqida ko'proq bilmoqchiman. Uning asosiy afzalliklari nimada va nima uchun uni sotib olishim kerak?"
+    query = f"Men '{pname}' mahsuloti haqida koʻproq bilmoqchiman. Uning asosiy afzalliklari nimada va nima uchun uni sotib olishim kerak?"
 
     resp, rec_ids = await gemini_sales_service.generate_sales_response(
         session=session,

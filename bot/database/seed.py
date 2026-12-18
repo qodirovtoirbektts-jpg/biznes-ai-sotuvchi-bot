@@ -20,13 +20,13 @@ async def seed_initial_data(session: AsyncSession) -> None:
         name_uz="Smartfonlar va Gadjetlar",
         name_oz="Смартфонлар ва Гаджетлар",
         name_ru="Смартфоны и Гаджеты",
-        description="Eng so'nggi rusumdagi smartfonlar va quloqchinlar"
+        description="Eng soʻnggi rusumdagi smartfonlar va quloqchinlar"
     )
     cat_laptops = Category(
         name_uz="Noutbuklar va Kompyuterlar",
         name_oz="Ноутбуклар ва Компьютерлар",
         name_ru="Ноутбуки и Компьютеры",
-        description="Ish va o'yinlar uchun kuchli noutbuklar"
+        description="Ish va oʻyinlar uchun kuchli noutbuklar"
     )
     cat_accessories = Category(
         name_uz="Aksessuarlar va Powerbanklar",
@@ -60,7 +60,7 @@ async def seed_initial_data(session: AsyncSession) -> None:
             name_uz="Samsung Galaxy S24 Ultra 12/256GB Gray",
             name_oz="Samsung Galaxy S24 Ultra 12/256GB Gray",
             name_ru="Samsung Galaxy S24 Ultra 12/256GB Gray",
-            description="Galaxy AI imkoniyatlari, o'rnatilgan S-Pen qalami, 200MP kamera va yorqin Dynamic AMOLED ekran.",
+            description="Galaxy AI imkoniyatlari, oʻrnatilgan S-Pen qalami, 200MP kamera va yorqin Dynamic AMOLED ekran.",
             price=14500000,
             stock=12,
             image_url="https://images.unsplash.com/photo-1610945265064-0e34e5519bbf?w=800"
@@ -70,7 +70,7 @@ async def seed_initial_data(session: AsyncSession) -> None:
             name_uz="Apple AirPods Pro 2 (USB-C MagSafe)",
             name_oz="Apple AirPods Pro 2 (USB-C MagSafe)",
             name_ru="Apple AirPods Pro 2 (USB-C MagSafe)",
-            description="Faol shovqinni bekor qilish (ANC), shaffof rejim va fazoviy audio qo'llab-quvvatlovi.",
+            description="Faol shovqinni bekor qilish (ANC), shaffof rejim va fazoviy audio qoʻllab-quvvatlovi.",
             price=2750000,
             stock=30,
             image_url="https://images.unsplash.com/photo-1600294037681-c80b4cb5b434?w=800"
@@ -90,7 +90,7 @@ async def seed_initial_data(session: AsyncSession) -> None:
             name_uz="ASUS ROG Zephyrus G16 (RTX 4070 / i9 / 32GB)",
             name_oz="ASUS ROG Zephyrus G16 (RTX 4070 / i9 / 32GB)",
             name_ru="ASUS ROG Zephyrus G16 (RTX 4070 / i9 / 32GB)",
-            description="240Hz OLED ekran, ultra yupqa dizayn, og'ir o'yinlar va grafika uchun ideal quvvat.",
+            description="240Hz OLED ekran, ultra yupqa dizayn, ogʻir oʻyinlar va grafika uchun ideal quvvat.",
             price=24500000,
             stock=5,
             image_url="https://images.unsplash.com/photo-1588872657578-7efd1f1555ed?w=800"
@@ -100,7 +100,7 @@ async def seed_initial_data(session: AsyncSession) -> None:
             name_uz="Anker 735 GaNPrime 65W Zaryadlovchi Blok",
             name_oz="Anker 735 GaNPrime 65W Зарядловчи Блок",
             name_ru="Сетевое зарядное устройство Anker 735 GaNPrime 65W",
-            description="3 ta port (2x Type-C, 1x USB-A). Telefon, planshet va noutbukni bir vaqtning o'zida tez quvvatlaydi.",
+            description="3 ta port (2x Type-C, 1x USB-A). Telefon, planshet va noutbukni bir vaqtning oʻzida tez quvvatlaydi.",
             price=460000,
             stock=45,
             image_url="https://images.unsplash.com/photo-1583863788434-e58a36330cf0?w=800"
@@ -110,7 +110,7 @@ async def seed_initial_data(session: AsyncSession) -> None:
             name_uz="Baseus Blade 100W 20000mAh Power Bank",
             name_oz="Baseus Blade 100W 20000mAh Power Bank",
             name_ru="Внешний аккумулятор Baseus Blade 100W 20000mAh",
-            description="Yupqa dizayn, raqamli displey, noutbuklarni ham to'liq quvvatlay oluvchi 100W quvvat.",
+            description="Yupqa dizayn, raqamli displey, noutbuklarni ham toʻliq quvvatlay oluvchi 100W quvvat.",
             price=590000,
             stock=25,
             image_url="https://images.unsplash.com/photo-1609592424109-dd9892f1b177?w=800"
@@ -136,10 +136,10 @@ async def seed_initial_data(session: AsyncSession) -> None:
         StoreSetting(
             key="ai_system_prompt",
             value=(
-                "Siz 'Biznes AI Sotuvchi' do'koni uchun eng mahoratli, xushmuomala va sotuv natijalariga yo'naltirilgan AI sotuvchi-maslahatchisiz. "
-                "Vazifangiz: Mijoz ehtiyojini aniqlash, do'konda mavjud tovarlardan eng mosini tavsiya qilish, "
-                "narx va xususiyatlarini tushuntirish hamda savatga qo'shib buyurtma berishga taklif qilish. "
-                "Mijoz qaysi tilda yozsa (o'zbekcha lotin, kirill yoki ruscha), aynan o'sha tilda javob bering."
+                "Siz 'Biznes AI Sotuvchi' doʻkoni uchun eng mahoratli, xushmuomala va sotuv natijalariga yoʻnaltirilgan AI sotuvchi-maslahatchisiz. "
+                "Vazifangiz: Mijoz ehtiyojini aniqlash, doʻkonda mavjud tovarlardan eng mosini tavsiya qilish, "
+                "narx va xususiyatlarini tushuntirish hamda savatga qoʻshib buyurtma berishga taklif qilish. "
+                "Mijoz qaysi tilda yozsa (oʻzbekcha lotin, kirill yoki ruscha), aynan oʻsha tilda javob bering."
             )
         )
     ]

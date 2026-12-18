@@ -66,7 +66,7 @@ async def keep_alive_pinger():
 
 
 async def main():
-    bot_token = settings.BOT_TOKEN or os.getenv("BOT_TOKEN") or "9277921986:AAFriz9__oOJgaqrhNdW3NeIfjdg1jZcBM8"
+    bot_token = settings.BOT_TOKEN or os.getenv("BOT_TOKEN", "")
     if not bot_token:
         logger.error("BOT_TOKEN is not provided!")
         return
@@ -115,7 +115,7 @@ async def main():
         bot_info = await bot.get_me()
         logger.info(f"Bot muvaffaqiyatli ishga tushdi: @{bot_info.username} ({bot_info.first_name})")
     except Exception as e:
-        logger.warning(f"Bot ma'lumotlarini olishda ogohlantirish: {e}")
+        logger.warning(f"Bot maʼlumotlarini olishda ogohlantirish: {e}")
 
     # Resilient polling loop with auto-reconnection
     try:
@@ -125,10 +125,10 @@ async def main():
                 await dp.start_polling(bot, allowed_updates=dp.resolve_used_update_types())
                 break
             except (KeyboardInterrupt, SystemExit):
-                logger.info("Bot to'xtatildi.")
+                logger.info("Bot toʻxtatildi.")
                 break
             except Exception as exc:
-                logger.error(f"Aloqa uzildi yoki xatolik: {exc}. 5 soniyadan so'ng qayta ulanadi...")
+                logger.error(f"Aloqa uzildi yoki xatolik: {exc}. 5 soniyadan soʻng qayta ulanadi...")
                 await asyncio.sleep(5)
     finally:
         pinger_task.cancel()
@@ -141,4 +141,4 @@ if __name__ == "__main__":
     try:
         asyncio.run(main())
     except (KeyboardInterrupt, SystemExit):
-        logger.info("Bot to'liq to'xtatildi.")
+        logger.info("Bot toʻliq toʻxtatildi.")

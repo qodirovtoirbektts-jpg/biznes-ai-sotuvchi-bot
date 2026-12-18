@@ -34,7 +34,7 @@ async def handle_user_text_chat(message: Message, session: AsyncSession, user: U
                 if prod:
                     rows.append([
                         InlineKeyboardButton(
-                            text=f"🛍 {prod.get_name(lang)} ({format_currency(prod.price)} so'm)",
+                            text=f"🛍 {prod.get_name(lang)} ({format_currency(prod.price)} soʻm)",
                             callback_data=f"prod:{prod.id}"
                         ),
                         InlineKeyboardButton(
@@ -44,7 +44,7 @@ async def handle_user_text_chat(message: Message, session: AsyncSession, user: U
                     ])
 
         rows.append([
-            InlineKeyboardButton(text="🛒 Savatga o'tish", callback_data="view_cart"),
+            InlineKeyboardButton(text="🛒 Savatga oʻtish", callback_data="view_cart"),
             InlineKeyboardButton(text="📂 Katalog", callback_data="back_categories")
         ])
         keyboard = InlineKeyboardMarkup(inline_keyboard=rows)
@@ -59,5 +59,5 @@ async def handle_user_text_chat(message: Message, session: AsyncSession, user: U
     except Exception as e:
         logger.error(f"Error in AI chat handler: {e}")
         await status_msg.edit_text(
-            "Javob tayyorlashda uzilish bo'ldi. Katalog orqali qiziqtirgan tovarlarni ko'rishingiz mumkin!"
+            "Javob tayyorlashda uzilish boʻldi. Katalog orqali qiziqtirgan tovarlarni koʻrishingiz mumkin!"
         )

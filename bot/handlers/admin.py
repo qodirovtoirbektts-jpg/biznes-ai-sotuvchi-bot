@@ -37,12 +37,12 @@ class EditPromptState(StatesGroup):
 @router.message(F.text.in_([t("btn_admin_panel", "uz"), t("btn_admin_panel", "oz"), t("btn_admin_panel", "ru")]))
 async def handle_admin_entry(message: Message, is_admin: bool):
     if not is_admin:
-        await message.answer("Kechirasiz, ushbu bo'lim faqat do'kon ma'murlari (admin) uchun ochiq.")
+        await message.answer("Kechirasiz, ushbu boʻlim faqat doʻkon maʼmurlari (admin) uchun ochiq.")
         return
 
     text = (
         "👑 **\"Biznes AI Sotuvchi\" — Boshqaruv Paneli**\n\n"
-        "Quyidagi bo'limlardan birini tanlang:"
+        "Quyidagi boʻlimlardan birini tanlang:"
     )
     await message.answer(text, reply_markup=admin_panel_inline_keyboard(), parse_mode="Markdown")
 
@@ -50,19 +50,19 @@ async def handle_admin_entry(message: Message, is_admin: bool):
 @router.callback_query(F.data == "admin_stats")
 async def handle_admin_stats(callback: CallbackQuery, session: AsyncSession, is_admin: bool):
     if not is_admin:
-        await callback.answer("Ruxsat yo'q!", show_alert=True)
+        await callback.answer("Ruxsat yoʻq!", show_alert=True)
         return
 
     stats = await OrderService.get_statistics(session)
 
     text = (
-        "📊 **DO'KON SAVDO STATISTIKASI:**\n\n"
+        "📊 **DOʻKON SAVDO STATISTIKASI:**\n\n"
         f"📅 **Bugun:**\n"
         f"  • Buyurtmalar: {stats['today_orders']} ta\n"
-        f"  • Savdo tushumi: **{format_currency(stats['today_revenue'])} so'm**\n\n"
-        f"📦 **Jami ko'rsatkichlar:**\n"
+        f"  • Savdo tushumi: **{format_currency(stats['today_revenue'])} soʻm**\n\n"
+        f"📦 **Jami koʻrsatkichlar:**\n"
         f"  • Barcha buyurtmalar: {stats['total_orders']} ta\n"
-        f"  • Jami savdo tushumi: **{format_currency(stats['total_revenue'])} so'm**\n"
+        f"  • Jami savdo tushumi: **{format_currency(stats['total_revenue'])} soʻm**\n"
         f"  • Yangi kutilayotgan: **{stats['pending_orders']} ta**"
     )
     await callback.message.edit_text(text, reply_markup=admin_panel_inline_keyboard(), parse_mode="Markdown")
@@ -72,7 +72,7 @@ async def handle_admin_stats(callback: CallbackQuery, session: AsyncSession, is_
 @router.callback_query(F.data.startswith("admin_orders:"))
 async def handle_admin_orders_list(callback: CallbackQuery, session: AsyncSession, is_admin: bool):
     if not is_admin:
-        await callback.answer("Ruxsat yo'q!", show_alert=True)
+        await callback.answer("Ruxsat yoʻq!", show_alert=True)
         return
 
     status = callback.data.split(":")[1]
@@ -80,7 +80,7 @@ async def handle_admin_orders_list(callback: CallbackQuery, session: AsyncSessio
 
     if not orders:
         await callback.message.edit_text(
-            f"ℹ️ '{status}' holatidagi buyurtmalar hozircha yo'q.",
+            f"ℹ️ '{status}' holatidagi buyurtmalar hozircha yoʻq.",
             reply_markup=admin_panel_inline_keyboard()
         )
         await callback.answer()
@@ -98,7 +98,7 @@ async def handle_admin_orders_list(callback: CallbackQuery, session: AsyncSessio
 @router.callback_query(F.data.startswith("adm_status:"))
 async def handle_admin_status_change(callback: CallbackQuery, session: AsyncSession, is_admin: bool, bot: Bot):
     if not is_admin:
-        await callback.answer("Ruxsat yo'q!", show_alert=True)
+        await callback.answer("Ruxsat yoʻq!", show_alert=True)
         return
 
     parts = callback.data.split(":")
@@ -138,7 +138,7 @@ async def handle_admin_status_change(callback: CallbackQuery, session: AsyncSess
 @router.callback_query(F.data == "admin_add_product")
 async def start_add_product_flow(callback: CallbackQuery, state: FSMContext, session: AsyncSession, is_admin: bool):
     if not is_admin:
-        await callback.answer("Ruxsat yo'q!", show_alert=True)
+        await callback.answer("Ruxsat yoʻq!", show_alert=True)
         return
 
     categories = await CatalogService.get_categories(session)
@@ -153,7 +153,7 @@ async def start_add_product_flow(callback: CallbackQuery, state: FSMContext, ses
 
     await state.set_state(AddProductState.waiting_for_category)
     await callback.message.edit_text(
-        "➕ **Yangi mahsulot qo'shish:**\nQaysi kategoriyaga qo'shmoqchisiz?",
+        "➕ **Yangi mahsulot qoʻshish:**\nQaysi kategoriyaga qoʻshmoqchisiz?",
         reply_markup=InlineKeyboardMarkup(inline_keyboard=rows),
         parse_mode="Markdown"
     )
@@ -179,14 +179,14 @@ async def process_add_prod_name(message: Message, state: FSMContext):
     await state.update_data(name_uz=name)
     await state.set_state(AddProductState.waiting_for_price)
 
-    await message.answer("💰 Mahsulot narxini so'mda faqat raqamlar bilan kiriting (masalan: `12500000`):")
+    await message.answer("💰 Mahsulot narxini soʻmda faqat raqamlar bilan kiriting (masalan: `12500000`):")
 
 
 @router.message(AddProductState.waiting_for_price)
 async def process_add_prod_price(message: Message, state: FSMContext):
     raw_val = message.text.replace(" ", "").replace(",", "").strip()
     if not raw_val.isdigit():
-        await message.answer("Iltimos, narxni faqat butun musbat raqam ko'rinishida yozing:")
+        await message.answer("Iltimos, narxni faqat butun musbat raqam koʻrinishida yozing:")
         return
 
     price = int(raw_val)
@@ -203,7 +203,7 @@ async def process_add_prod_desc(message: Message, state: FSMContext):
     await state.set_state(AddProductState.waiting_for_photo)
 
     await message.answer(
-        "🖼 Mahsulot rasmini yuboring (yoki rasm bo'lmasa `o'tkazish` deb yozing):",
+        "🖼 Mahsulot rasmini yuboring (yoki rasm boʻlmasa `oʻtkazish` deb yozing):",
         parse_mode="Markdown"
     )
 
@@ -213,7 +213,7 @@ async def process_add_prod_photo_and_save(message: Message, state: FSMContext, s
     photo_url = None
     if message.photo:
         photo_url = message.photo[-1].file_id
-    elif message.text and "o'tkaz" in message.text.lower():
+    elif message.text and "tkaz" in message.text.lower():  # oʻtkazish / o'tkazish
         photo_url = None
 
     data = await state.get_data()
@@ -231,7 +231,7 @@ async def process_add_prod_photo_and_save(message: Message, state: FSMContext, s
     await state.clear()
 
     await message.answer(
-        f"✅ **'{new_product.name_uz}'** mahsuloti muvaffaqiyatli saqlandi va katalogga qo'shildi!",
+        f"✅ **'{new_product.name_uz}'** mahsuloti muvaffaqiyatli saqlandi va katalogga qoʻshildi!",
         reply_markup=main_menu_keyboard(is_admin=is_admin),
         parse_mode="Markdown"
     )
@@ -240,20 +240,20 @@ async def process_add_prod_photo_and_save(message: Message, state: FSMContext, s
 @router.callback_query(F.data == "admin_ai_prompt")
 async def handle_admin_ai_prompt_view(callback: CallbackQuery, session: AsyncSession, is_admin: bool):
     if not is_admin:
-        await callback.answer("Ruxsat yo'q!", show_alert=True)
+        await callback.answer("Ruxsat yoʻq!", show_alert=True)
         return
 
     result = await session.execute(select(StoreSetting).where(StoreSetting.key == "ai_system_prompt"))
     row = result.scalars().first()
-    curr_prompt = row.value if row else "Standart tizim yo'riqnomasi"
+    curr_prompt = row.value if row else "Standart tizim yoʻriqnomasi"
 
     text = (
         "🤖 **AI Sotuvchi Maslahatchi — System Prompt:**\n\n"
         f"_{curr_prompt}_\n\n"
-        "O'zgartirish uchun yangi prompt matnini to'g'ridan-to'g'ri yozib yuborishingiz mumkin."
+        "Oʻzgartirish uchun yangi prompt matnini toʻgʻridan-toʻgʻri yozib yuborishingiz mumkin."
     )
     keyboard = InlineKeyboardMarkup(inline_keyboard=[
-        [InlineKeyboardButton(text="✏️ O'zgartirish", callback_data="adm_edit_prompt")],
+        [InlineKeyboardButton(text="✏️ Oʻzgartirish", callback_data="adm_edit_prompt")],
         [InlineKeyboardButton(text="⬅️ Panelga qaytish", callback_data="adm_back_panel")]
     ])
     await callback.message.edit_text(text, reply_markup=keyboard, parse_mode="Markdown")
@@ -264,7 +264,7 @@ async def handle_admin_ai_prompt_view(callback: CallbackQuery, session: AsyncSes
 async def start_edit_prompt(callback: CallbackQuery, state: FSMContext):
     await state.set_state(EditPromptState.waiting_for_new_prompt)
     await callback.message.edit_text(
-        "📝 AI sotuvchi uchun yangi yo'riqnoma (System Prompt) matnini yozing:\n"
+        "📝 AI sotuvchi uchun yangi yoʻriqnoma (System Prompt) matnini yozing:\n"
         "(Bekor qilish uchun `/cancel` deb yozing)"
     )
     await callback.answer()
@@ -283,7 +283,7 @@ async def save_new_prompt(message: Message, state: FSMContext, session: AsyncSes
     await state.clear()
 
     await message.answer(
-        "✅ AI sotuvchi yo'riqnomasi muvaffaqiyatli yangilandi!",
+        "✅ AI sotuvchi yoʻriqnomasi muvaffaqiyatli yangilandi!",
         reply_markup=main_menu_keyboard(is_admin=is_admin)
     )
 

@@ -46,7 +46,7 @@ async def handle_voice_message(message: Message, session: AsyncSession, user: Us
                 if prod:
                     rows.append([
                         InlineKeyboardButton(
-                            text=f"🛍 {prod.get_name(lang)} ({format_currency(prod.price)} so'm)",
+                            text=f"🛍 {prod.get_name(lang)} ({format_currency(prod.price)} soʻm)",
                             callback_data=f"prod:{prod.id}"
                         ),
                         InlineKeyboardButton(
@@ -56,13 +56,13 @@ async def handle_voice_message(message: Message, session: AsyncSession, user: Us
                     ])
 
         rows.append([
-            InlineKeyboardButton(text="🛒 Savatga o'tish", callback_data="view_cart"),
+            InlineKeyboardButton(text="🛒 Savatga oʻtish", callback_data="view_cart"),
             InlineKeyboardButton(text="📂 Katalog", callback_data="back_categories")
         ])
         keyboard = InlineKeyboardMarkup(inline_keyboard=rows)
 
         final_text = (
-            f"🎙 **Siz aytgan so'zlar:**\n_{transcription}_\n\n"
+            f"🎙 **Siz aytgan soʻzlar:**\n_{transcription}_\n\n"
             f"🤖 **AI Sotuvchi Maslahatchi:**\n{reply_text}"
         )
 
@@ -73,5 +73,5 @@ async def handle_voice_message(message: Message, session: AsyncSession, user: Us
         logger.error(f"Error handling voice message: {e}")
         await status_msg.edit_text(
             "Ovozli xabarni qabul qilishda texnik uzilish yuz berdi. "
-            "Savolingizni matn ko'rinishida yozishingiz yoki katalog orqali mahsulot tanlashingiz mumkin!"
+            "Savolingizni matn koʻrinishida yozishingiz yoki katalog orqali mahsulot tanlashingiz mumkin!"
         )

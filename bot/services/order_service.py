@@ -27,7 +27,7 @@ class OrderService:
         cart_items = list(result.scalars().all())
 
         if not cart_items:
-            return None, "Savatingiz bo'sh!"
+            return None, "Savatingiz boʻsh!"
 
         # Calculate total
         subtotal = 0

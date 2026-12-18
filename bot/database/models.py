@@ -68,7 +68,7 @@ class Product(Base):
     name_oz: Mapped[Optional[str]] = mapped_column(String(255), nullable=True)
     name_ru: Mapped[Optional[str]] = mapped_column(String(255), nullable=True)
     description: Mapped[Optional[str]] = mapped_column(Text, nullable=True)
-    price: Mapped[int] = mapped_column(BigInteger)  # in so'm
+    price: Mapped[int] = mapped_column(BigInteger)  # in soʻm
     stock: Mapped[int] = mapped_column(Integer, default=100)
     image_url: Mapped[Optional[str]] = mapped_column(String(512), nullable=True)
     is_active: Mapped[bool] = mapped_column(Boolean, default=True)

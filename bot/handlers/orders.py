@@ -17,7 +17,7 @@ async def handle_user_orders(message: Message, session: AsyncSession, user: User
         if lang == "ru":
             await message.answer("📦 У вас пока нет оформленных заказов. Перейдите в каталог, чтобы сделать первый заказ!")
         else:
-            await message.answer("📦 Sizda hozircha buyurtmalar mavjud emas. Katalogga o'tib dastlabki buyurtmangizni bering!")
+            await message.answer("📦 Sizda hozircha buyurtmalar mavjud emas. Katalogga oʻtib dastlabki buyurtmangizni bering!")
         return
 
     for order in orders:

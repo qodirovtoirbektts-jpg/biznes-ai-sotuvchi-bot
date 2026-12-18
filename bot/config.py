@@ -3,17 +3,16 @@ from typing import List
 from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
-DEFAULT_BOT_TOKEN = "9277921986:AAFriz9__oOJgaqrhNdW3NeIfjdg1jZcBM8"
 
 
 class Settings(BaseSettings):
-    BOT_TOKEN: str = Field(default_factory=lambda: os.getenv("BOT_TOKEN") or DEFAULT_BOT_TOKEN)
+    BOT_TOKEN: str = Field(default="")
     ADMIN_IDS: List[int] = Field(default_factory=list)
     GEMINI_API_KEY: str = Field(default="")
-    GEMINI_MODEL: str = Field(default="gemini-1.5-flash")
+    GEMINI_MODEL: str = Field(default="gemini-2.5-flash")
     DATABASE_URL: str = Field(default="sqlite+aiosqlite:///sotuvchi.db")
-    STORE_NAME: str = Field(default="Biznes AI Do'koni")
-    STORE_DESCRIPTION: str = Field(default="Universal internet do'koni va professional xizmatlar markazi")
+    STORE_NAME: str = Field(default="Biznes AI Doʻkoni")
+    STORE_DESCRIPTION: str = Field(default="Universal internet doʻkoni va professional xizmatlar markazi")
     STORE_PHONE: str = Field(default="+998901234567")
     DELIVERY_PRICE: int = Field(default=20000)
 

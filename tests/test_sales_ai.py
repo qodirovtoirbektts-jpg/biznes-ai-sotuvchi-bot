@@ -10,7 +10,7 @@ def test_sales_service_fallback_matching():
             "category": "Smartfonlar",
             "price": 15000000,
             "stock": 5,
-            "description": "Eng zo'r kamera va titan korpus"
+            "description": "Eng zoʻr kamera va titan korpus"
         },
         {
             "id": 2,

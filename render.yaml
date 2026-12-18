@@ -13,9 +13,9 @@ services:
       - key: PORT
         value: 10000
       - key: BOT_TOKEN
-        value: 9277921986:AAFriz9__oOJgaqrhNdW3NeIfjdg1jZcBM8
+        sync: false
       - key: ADMIN_IDS
-        value: "77777777"
+        sync: false
       - key: GEMINI_API_KEY
         value: ""
       - key: STORE_NAME

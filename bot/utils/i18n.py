@@ -7,7 +7,7 @@ MESSAGES: Dict[str, Dict[str, str]] = {
             "**\"{store_name}\"** savdo botiga xush kelibsiz!\n"
             "Men sizning shaxsiy **AI Sotuvchi Maslahatchingizman**.\n\n"
             "✨ Sizga mahsulot tanlashda, savollarga javob berishda va tezkor buyurtma rasmiylashtirishda yordam beraman.\n\n"
-            "Quyidagi tugmalardan birini tanlang yoki to'g'ridan-to'g'ri menga savolingizni yozing / ovozli xabar yuboring:"
+            "Quyidagi tugmalardan birini tanlang yoki toʻgʻridan-toʻgʻri menga savolingizni yozing / ovozli xabar yuboring:"
         ),
         "oz": (
             "Ассалому алайкум, {name}! 👋\n\n"
@@ -30,7 +30,7 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         "ru": "🌐 Пожалуйста, выберите язык:",
     },
     "lang_changed": {
-        "uz": "✅ Til muvaffaqiyatli o'zgartirildi: O'zbekcha 🇺🇿",
+        "uz": "✅ Til muvaffaqiyatli oʻzgartirildi: Oʻzbekcha 🇺🇿",
         "oz": "✅ Тил муваффақиятли ўзгартирилди: Ўзбекча 🇺🇿",
         "ru": "✅ Язык успешно изменен: Русский 🇷🇺",
     },
@@ -55,17 +55,17 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         "ru": "💬 AI Консультант",
     },
     "btn_about": {
-        "uz": "ℹ️ Do'kon haqida",
+        "uz": "ℹ️ Doʻkon haqida",
         "oz": "ℹ️ Дўкон ҳақида",
         "ru": "ℹ️ О магазине",
     },
     "btn_contact": {
-        "uz": "📞 Bog'lanish",
+        "uz": "📞 Bogʻlanish",
         "oz": "📞 Боғланиш",
         "ru": "📞 Контакты",
     },
     "btn_lang": {
-        "uz": "🌐 Tilni o'zgartirish",
+        "uz": "🌐 Tilni oʻzgartirish",
         "oz": "🌐 Тилни ўзгартириш",
         "ru": "🌐 Сменить язык",
     },
@@ -75,17 +75,17 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         "ru": "⚙️ Админ Панель",
     },
     "categories_title": {
-        "uz": "📂 **Mahsulot kategoriyalari:**\nQiziqtirgan bo'limni tanlang:",
+        "uz": "📂 **Mahsulot kategoriyalari:**\nQiziqtirgan boʻlimni tanlang:",
         "oz": "📂 **Маҳсулот категориялари:**\nҚизиқтирган бўлимни танланг:",
         "ru": "📂 **Категории товаров:**\nВыберите интересующую категорию:",
     },
     "products_in_category": {
-        "uz": "📦 **{category}** bo'limidagi mahsulotlar:",
+        "uz": "📦 **{category}** boʻlimidagi mahsulotlar:",
         "oz": "📦 **{category}** бўлимидаги маҳсулотлар:",
         "ru": "📦 Товары в категории **{category}**:",
     },
     "empty_category": {
-        "uz": "Ushbu bo'limda hozircha mahsulotlar mavjud emas.",
+        "uz": "Ushbu boʻlimda hozircha mahsulotlar mavjud emas.",
         "oz": "Ушбу бўлимда ҳозирча маҳсулотлар мавжуд эмас.",
         "ru": "В этой категории пока нет товаров.",
     },
@@ -93,7 +93,7 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         "uz": (
             "🏷 **{name}**\n\n"
             "📝 **Tavsif:**\n{description}\n\n"
-            "💰 **Narxi:** {price} so'm\n"
+            "💰 **Narxi:** {price} soʻm\n"
             "📦 **Mavjudligi:** {stock} dona"
         ),
         "oz": (
@@ -110,17 +110,17 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         ),
     },
     "added_to_cart": {
-        "uz": "✅ **\"{product_name}\"** savatga qo'shildi!",
+        "uz": "✅ **\"{product_name}\"** savatga qoʻshildi!",
         "oz": "✅ **\"{product_name}\"** саватга қўшилди!",
         "ru": "✅ **\"{product_name}\"** добавлен в корзину!",
     },
     "cart_empty": {
-        "uz": "🛒 Savatingiz bo'sh.\nMahsulotlar katalogidan o'zingizga yoqqan tovarlarni tanlang!",
+        "uz": "🛒 Savatingiz boʻsh.\nMahsulotlar katalogidan oʻzingizga yoqqan tovarlarni tanlang!",
         "oz": "🛒 Саватингиз бўш.\nМаҳсулотлар каталогидан ўзингизга ёққан товарларни танланг!",
         "ru": "🛒 Ваша корзина пуста.\nВыберите понравившиеся товары в каталоге!",
     },
     "cart_title": {
-        "uz": "🛒 **Sizning savatingiz:**\n\n{items}\n\n🏷 **Mahsulotlar:** {subtotal} so'm\n🚚 **Yetkazib berish:** {delivery} so'm\n💰 **Jami to'lov:** {total} so'm",
+        "uz": "🛒 **Sizning savatingiz:**\n\n{items}\n\n🏷 **Mahsulotlar:** {subtotal} soʻm\n🚚 **Yetkazib berish:** {delivery} soʻm\n💰 **Jami toʻlov:** {total} soʻm",
         "oz": "🛒 **Сизнинг саватингиз:**\n\n{items}\n\n🏷 **Маҳсулотлар:** {subtotal} сўм\n🚚 **Етказиб бериш:** {delivery} сўм\n💰 **Жами тўлов:** {total} сўм",
         "ru": "🛒 **Ваша корзина:**\n\n{items}\n\n🏷 **Товары:** {subtotal} сум\n🚚 **Доставка:** {delivery} сум\n💰 **Итого к оплате:** {total} сум",
     },
@@ -140,7 +140,7 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         "ru": "📍 Введите адрес доставки или отправьте геолокацию:",
     },
     "checkout_ask_payment": {
-        "uz": "💳 To'lov turini tanlang:",
+        "uz": "💳 Toʻlov turini tanlang:",
         "oz": "💳 Тўлов турини танланг:",
         "ru": "💳 Выберите способ оплаты:",
     },
@@ -148,11 +148,11 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         "uz": (
             "🎉 **Buyurtmangiz qabul qilindi!**\n\n"
             "🆔 **Buyurtma raqami:** #{order_number}\n"
-            "💰 **Umumiy summa:** {total} so'm\n"
+            "💰 **Umumiy summa:** {total} soʻm\n"
             "📞 **Telefon:** {phone}\n"
             "📍 **Manzil:** {address}\n"
-            "💳 **To'lov turi:** {payment}\n\n"
-            "Tez orada menejerimiz siz bilan bog'lanadi. Buyurtma holatini \"📦 Buyurtmalarim\" bo'limida kuzatishingiz mumkin!"
+            "💳 **Toʻlov turi:** {payment}\n\n"
+            "Tez orada menejerimiz siz bilan bogʻlanadi. Buyurtma holatini \"📦 Buyurtmalarim\" boʻlimida kuzatishingiz mumkin!"
         ),
         "oz": (
             "🎉 **Буюртмангиз қабул қилинди!**\n\n"
@@ -183,8 +183,8 @@ MESSAGES: Dict[str, Dict[str, str]] = {
             "🤖 **Men sizning AI Sotuvchi Maslahatchingizman!**\n\n"
             "Siz menga xohlagan mahsulot haqida yozishingiz yoki ovozli xabar yuborishingiz mumkin. "
             "Masalan:\n"
-            "• *\"Menga 15 milliongacha sovg'a uchun telefon tavsiya qiling\"*\n"
-            "• *\"O'yinlar uchun noutbuk bormi?\"*\n"
+            "• *\"Menga 15 milliongacha sovgʻa uchun telefon tavsiya qiling\"*\n"
+            "• *\"Oʻyinlar uchun noutbuk bormi?\"*\n"
             "• *\"AirPods Pro 2 ning qanday ustunliklari bor?\"*\n\n"
             "Savolingizni yozing yoki ovoz yuboring:"
         ),
@@ -211,10 +211,10 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         "uz": (
             "🏪 **\"{store_name}\"**\n\n"
             "📝 {store_description}\n\n"
-            "📍 Yetkazib berish xizmati: Butun respublika bo'ylab mavjud.\n"
+            "📍 Yetkazib berish xizmati: Butun respublika boʻylab mavjud.\n"
             "⏱ Ish vaqti: 24/7 (AI maslahatchi har doim xizmatingizda)\n"
             "📞 Telefon: {store_phone}\n\n"
-            "Biz har bir mijozimizga yuqori sifat va tezkor xizmat ko'rsatishdan mamnunmiz!"
+            "Biz har bir mijozimizga yuqori sifat va tezkor xizmat koʻrsatishdan mamnunmiz!"
         ),
         "oz": (
             "🏪 **\"{store_name}\"**\n\n"
@@ -234,7 +234,7 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         ),
     },
     "contact_text": {
-        "uz": "📞 **Biz bilan bog'lanish:**\n\nTelefon: {phone}\nSavollar yoki takliflar bo'lsa, xodimlarimiz doimo javob berishga tayyor!",
+        "uz": "📞 **Biz bilan bogʻlanish:**\n\nTelefon: {phone}\nSavollar yoki takliflar boʻlsa, xodimlarimiz doimo javob berishga tayyor!",
         "oz": "📞 **Биз билан боғланиш:**\n\nТелефон: {phone}\nСаволлар ёки таклифлар бўлса, ходимларимиз доимо жавоб беришга тайёр!",
         "ru": "📞 **Контакты:**\n\nТелефон: {phone}\nПо всем вопросам наши операторы всегда готовы вам помочь!",
     },
@@ -249,7 +249,7 @@ MESSAGES: Dict[str, Dict[str, str]] = {
         "ru": "🏠 Главное меню",
     },
     "btn_add_to_cart": {
-        "uz": "🛒 Savatga qo'shish",
+        "uz": "🛒 Savatga qoʻshish",
         "oz": "🛒 Саватга қўшиш",
         "ru": "🛒 В корзину",
     },
@@ -312,7 +312,7 @@ STATUS_NAMES: Dict[str, Dict[str, str]] = {
         "ru": "✅ Принят (готовится)",
     },
     "delivering": {
-        "uz": "🚚 Yetkazilmoqda (kuryer yo'lda)",
+        "uz": "🚚 Yetkazilmoqda (kuryer yoʻlda)",
         "oz": "🚚 Етказилмоқда (курьер йўлда)",
         "ru": "🚚 В пути (курьер доставляет)",
     },

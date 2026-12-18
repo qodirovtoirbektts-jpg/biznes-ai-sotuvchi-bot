@@ -8,7 +8,7 @@ def language_inline_keyboard() -> InlineKeyboardMarkup:
     return InlineKeyboardMarkup(
         inline_keyboard=[
             [
-                InlineKeyboardButton(text="🇺🇿 O'zbekcha (Lotin)", callback_data="setlang:uz"),
+                InlineKeyboardButton(text="🇺🇿 Oʻzbekcha (Lotin)", callback_data="setlang:uz"),
                 InlineKeyboardButton(text="🇺🇿 Ўзбекча (Кирилл)", callback_data="setlang:oz"),
             ],
             [
@@ -25,7 +25,7 @@ def categories_inline_keyboard(categories: List[Category], lang: str = "uz") -> 
         rows.append([InlineKeyboardButton(text=f"📁 {name}", callback_data=f"cat:{cat.id}")])
 
     rows.append([
-        InlineKeyboardButton(text="🛒 Savatga o'tish", callback_data="view_cart"),
+        InlineKeyboardButton(text="🛒 Savatga oʻtish", callback_data="view_cart"),
         InlineKeyboardButton(text="💬 AI Maslahatchi", callback_data="ai_help"),
     ])
     return InlineKeyboardMarkup(inline_keyboard=rows)
@@ -38,13 +38,13 @@ def products_inline_keyboard(products: List[Product], category_id: int, lang: st
         price_k = f"{prod.price:,}".replace(",", " ")
         rows.append([
             InlineKeyboardButton(
-                text=f"{pname} • {price_k} so'm",
+                text=f"{pname} • {price_k} soʻm",
                 callback_data=f"prod:{prod.id}"
             )
         ])
 
     rows.append([
-        InlineKeyboardButton(text="⬅️ Bo'limlarga qaytish", callback_data="back_categories"),
+        InlineKeyboardButton(text="⬅️ Boʻlimlarga qaytish", callback_data="back_categories"),
         InlineKeyboardButton(text="🛒 Savat", callback_data="view_cart")
     ])
     return InlineKeyboardMarkup(inline_keyboard=rows)
@@ -74,10 +74,10 @@ def product_detail_keyboard(
         ])
 
     rows.append([
-        InlineKeyboardButton(text="💬 Ushbu mahsulot haqida AI dan so'rash", callback_data=f"ai_ask_prod:{product_id}")
+        InlineKeyboardButton(text="💬 Ushbu mahsulot haqida AI dan soʻrash", callback_data=f"ai_ask_prod:{product_id}")
     ])
     rows.append([
-        InlineKeyboardButton(text="⬅️ Ro'yxatga qaytish", callback_data=f"cat:{category_id}"),
+        InlineKeyboardButton(text="⬅️ Roʻyxatga qaytish", callback_data=f"cat:{category_id}"),
         InlineKeyboardButton(text="🛒 Savat", callback_data="view_cart")
     ])
     return InlineKeyboardMarkup(inline_keyboard=rows)
@@ -120,11 +120,11 @@ def admin_panel_inline_keyboard() -> InlineKeyboardMarkup:
                 InlineKeyboardButton(text="📊 Savdo statistikasi", callback_data="admin_stats"),
             ],
             [
-                InlineKeyboardButton(text="➕ Yangi mahsulot qo'shish", callback_data="admin_add_product"),
+                InlineKeyboardButton(text="➕ Yangi mahsulot qoʻshish", callback_data="admin_add_product"),
                 InlineKeyboardButton(text="📁 Kategoriyalar", callback_data="admin_categories"),
             ],
             [
-                InlineKeyboardButton(text="🤖 AI sotuvchi yo'riqnomasini ko'rish/sozlash", callback_data="admin_ai_prompt"),
+                InlineKeyboardButton(text="🤖 AI sotuvchi yoʻriqnomasini koʻrish/sozlash", callback_data="admin_ai_prompt"),
             ]
         ]
     )

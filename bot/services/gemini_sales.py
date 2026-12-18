@@ -17,7 +17,7 @@ logger = logging.getLogger(__name__)
 class GeminiSalesService:
     def __init__(self):
         self.api_key = settings.GEMINI_API_KEY
-        self.model_name = settings.GEMINI_MODEL or "gemini-1.5-flash"
+        self.model_name = settings.GEMINI_MODEL or "gemini-2.5-flash"
         self._configured = False
         if self.api_key and self.api_key.strip():
             try:
@@ -49,27 +49,27 @@ class GeminiSalesService:
             for p in products:
                 catalog_lines.append(
                     f"- ID: {p['id']} | Nomi: {p['name']} | Kategoriya: {p['category']} | "
-                    f"Narxi: {format_currency(p['price'])} so'm | Qoldiq: {p['stock']} dona | "
+                    f"Narxi: {format_currency(p['price'])} soʻm | Qoldiq: {p['stock']} dona | "
                     f"Tavsif: {p['description']}"
                 )
             catalog_str = "\n".join(catalog_lines)
 
             system_instruction = (
-                f"Siz '{settings.STORE_NAME}' do'konining professional, samimiy va tajribali "
+                f"Siz '{settings.STORE_NAME}' doʻkonining professional, samimiy va tajribali "
                 f"AI Sotuvchi Maslahatchisisiz (Sales Consultant).\n"
-                f"Do'kon tavsifi: {settings.STORE_DESCRIPTION}\n"
+                f"Doʻkon tavsifi: {settings.STORE_DESCRIPTION}\n"
                 f"Telefon: {settings.STORE_PHONE}\n"
-                f"Yetkazib berish narxi: {format_currency(settings.DELIVERY_PRICE)} so'm (respublika bo'ylab mavjud).\n\n"
-                f"DO'KONDA MAVJUD MAHSULOTLAR RO'YXATI:\n{catalog_str}\n\n"
-                f"KO'RSATMALAR:\n"
-                f"1. Mijozning savolini diqqat bilan tahlil qiling. Agar u ma'lum bir mahsulot, narx yoki tavsiya so'rayotgan bo'lsa, "
-                f"mavjud ro'yxatdan eng munosiblarini aniq va qiziqarli qilib tushuntirib bering.\n"
-                f"2. Savdo mahoratini (sales pitch) qo'llang: mahsulotning asosiy afzalliklarini ayting, xushmuomala bo'ling "
-                f"va javob oxirida savatga qo'shish yoki buyurtma berishni taklif qiling.\n"
-                f"3. Mijoz qaysi tilda murojaat qilgan bo'lsa (o'zbekcha lotin, kirill yoki ruscha), aynan o'sha tilda javob bering.\n"
-                f"4. Javobingiz oxirida, agar mijozga ma'lum mahsulotlarni tavsiya qilgan bo'lsangiz, maxsus tegga ularning ID larini kiriting:\n"
+                f"Yetkazib berish narxi: {format_currency(settings.DELIVERY_PRICE)} soʻm (respublika boʻylab mavjud).\n\n"
+                f"DOʻKONDA MAVJUD MAHSULOTLAR ROʻYXATI:\n{catalog_str}\n\n"
+                f"KOʻRSATMALAR:\n"
+                f"1. Mijozning savolini diqqat bilan tahlil qiling. Agar u maʼlum bir mahsulot, narx yoki tavsiya soʻrayotgan boʻlsa, "
+                f"mavjud roʻyxatdan eng munosiblarini aniq va qiziqarli qilib tushuntirib bering.\n"
+                f"2. Savdo mahoratini (sales pitch) qoʻllang: mahsulotning asosiy afzalliklarini ayting, xushmuomala boʻling "
+                f"va javob oxirida savatga qoʻshish yoki buyurtma berishni taklif qiling.\n"
+                f"3. Mijoz qaysi tilda murojaat qilgan boʻlsa (oʻzbekcha lotin, kirill yoki ruscha), aynan oʻsha tilda javob bering.\n"
+                f"4. Javobingiz oxirida, agar mijozga maʼlum mahsulotlarni tavsiya qilgan boʻlsangiz, maxsus tegga ularning ID larini kiriting:\n"
                 f"Masalan: [RECOMMENDED_IDS: 1, 3]\n"
-                f"Agar hech qanday aniq mahsulot tavsiya qilinmagan bo'lsa: [RECOMMENDED_IDS:]\n"
+                f"Agar hech qanday aniq mahsulot tavsiya qilinmagan boʻlsa: [RECOMMENDED_IDS:]\n"
                 f"Ushbu teg bot tugmalarini chiqarish uchun kerak."
             )
 
@@ -113,7 +113,7 @@ class GeminiSalesService:
             return (
                 "Ovozli xabar qabul qilindi",
                 (
-                    "Ovozli xabaringiz qabul qilindi! AI ovozli tahlil tizimi to'liq ishlashi uchun "
+                    "Ovozli xabaringiz qabul qilindi! AI ovozli tahlil tizimi toʻliq ishlashi uchun "
                     "Gemini API kaliti faollashtirilishi kerak. Ungacha menyudagi tugmalar orqali qulay xarid qilishingiz mumkin."
                 ),
                 []
@@ -122,17 +122,17 @@ class GeminiSalesService:
         try:
             products = await CatalogService.get_all_active_products_summary(session)
             catalog_lines = [
-                f"- ID: {p['id']} | Nomi: {p['name']} | Narxi: {format_currency(p['price'])} so'm | Tavsif: {p['description']}"
+                f"- ID: {p['id']} | Nomi: {p['name']} | Narxi: {format_currency(p['price'])} soʻm | Tavsif: {p['description']}"
                 for p in products
             ]
             catalog_str = "\n".join(catalog_lines)
 
             system_instruction = (
-                f"Siz '{settings.STORE_NAME}' do'koni uchun ovozli xabarlarni qabul qiluvchi aqlli AI Sotuvchisiz.\n"
-                f"Do'konda mavjud tovarlar:\n{catalog_str}\n\n"
+                f"Siz '{settings.STORE_NAME}' doʻkoni uchun ovozli xabarlarni qabul qiluvchi aqlli AI Sotuvchisiz.\n"
+                f"Doʻkonda mavjud tovarlar:\n{catalog_str}\n\n"
                 f"Vazifangiz:\n"
-                f"1. Ovozli xabarni matnga o'giring (transcribe qiling).\n"
-                f"2. Mijoz savoliga do'kondagi mahsulotlar asosida samimiy, professional sotuvchi sifatida javob bering.\n"
+                f"1. Ovozli xabarni matnga oʻgiring (transcribe qiling).\n"
+                f"2. Mijoz savoliga doʻkondagi mahsulotlar asosida samimiy, professional sotuvchi sifatida javob bering.\n"
                 f"3. Natijani quyidagi JSON formatida qaytaring:\n"
                 f'{{"transcription": "Mijoz aytgan matn", "response": "Sotuvchining javobi", "recommended_ids": [1, 2]}}\n'
                 f"Faqat JSON qaytaring!"
@@ -213,7 +213,7 @@ class GeminiSalesService:
             matched_prods = [p for p in products if p["id"] in matched_ids][:3]
             rec_texts = []
             for p in matched_prods:
-                rec_texts.append(f"✨ **{p['name']}** — {format_currency(p['price'])} so'm\n   {p['description'][:100]}...")
+                rec_texts.append(f"✨ **{p['name']}** — {format_currency(p['price'])} soʻm\n   {p['description'][:100]}...")
 
             if lang == "ru":
                 resp = (
@@ -223,9 +223,9 @@ class GeminiSalesService:
                 )
             else:
                 resp = (
-                    "Ajoyib tanlov! Sizning so'rovingiz bo'yicha quyidagi sifatli mahsulotlarni tavsiya qilaman:\n\n"
+                    "Ajoyib tanlov! Sizning soʻrovingiz boʻyicha quyidagi sifatli mahsulotlarni tavsiya qilaman:\n\n"
                     + "\n\n".join(rec_texts) +
-                    "\n\nBarcha tovarlar original va kafolatga ega. Savatga qo'shishni xohlaysizmi?"
+                    "\n\nBarcha tovarlar original va kafolatga ega. Savatga qoʻshishni xohlaysizmi?"
                 )
             return resp, matched_ids[:3]
 
@@ -238,7 +238,7 @@ class GeminiSalesService:
                 )
             else:
                 resp = (
-                    f"Assalomu alaykum! Men '{settings.STORE_NAME}' do'konining AI sotuvchisiman. "
+                    f"Assalomu alaykum! Men '{settings.STORE_NAME}' doʻkonining AI sotuvchisiman. "
                     f"Sizga eng yaxshi mahsulotlarimizni tavsiya qilishga tayyorman. Qanday tovar qidiryapsiz?"
                 )
             return resp, [p["id"] for p in products[:2]]
@@ -252,17 +252,17 @@ class GeminiSalesService:
                 )
             else:
                 resp = (
-                    f"Yetkazib berish xizmati butun respublika bo'ylab 1-2 kunda amalga oshiriladi. "
-                    f"Yetkazib berish narxi: {format_currency(settings.DELIVERY_PRICE)} so'm. "
+                    f"Yetkazib berish xizmati butun respublika boʻylab 1-2 kunda amalga oshiriladi. "
+                    f"Yetkazib berish narxi: {format_currency(settings.DELIVERY_PRICE)} soʻm. "
                     f"Buyurtma berish paytida manzilingizni yuborishingiz kifoya!"
                 )
             return resp, []
 
-        if any(w in msg_lower for w in ["to'lov", "oplata", "click", "payme", "naqd"]):
+        if any(w in msg_lower for w in ["toʻlov", "oplata", "click", "payme", "naqd"]):
             if lang == "ru":
                 resp = "Мы принимаем оплату наличными при получении, а также через платежные системы Click и Payme."
             else:
-                resp = "To'lovni mahsulotni qabul qilib olganingizda naqd pulda yoki Click va Payme orqali amalga oshirishingiz mumkin."
+                resp = "Toʻlovni mahsulotni qabul qilib olganingizda naqd pulda yoki Click va Payme orqali amalga oshirishingiz mumkin."
             return resp, []
 
         # Default helpful guide
@@ -275,8 +275,8 @@ class GeminiSalesService:
             )
         else:
             resp = (
-                f"Murojaatingiz uchun rahmat! '{settings.STORE_NAME}' do'konimizda zamonaviy smartfonlar, "
-                f"noutbuklar va sifatli aksessuarlar mavjud. To'liq ro'yxatni ko'rish uchun quyidagi "
+                f"Murojaatingiz uchun rahmat! '{settings.STORE_NAME}' doʻkonimizda zamonaviy smartfonlar, "
+                f"noutbuklar va sifatli aksessuarlar mavjud. Toʻliq roʻyxatni koʻrish uchun quyidagi "
                 f"'🛍 Mahsulotlar katalogi' tugmasini bosing yoki qiziqtirgan tovaringiz nomini yozing!"
             )
         return resp, sample_ids
