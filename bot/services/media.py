@@ -1,4 +1,4 @@
-"""«QUIZ BOT» rasmini yuborish. Telegram file_id keshlanadi, rasm har safar qayta yuklanmaydi."""
+"""«AI QUIZ BOT» rasmini yuborish. Telegram file_id keshlanadi, rasm har safar qayta yuklanmaydi."""
 import logging
 from pathlib import Path
 from typing import Optional

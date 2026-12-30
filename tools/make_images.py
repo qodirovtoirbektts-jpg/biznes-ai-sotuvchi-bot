@@ -1,4 +1,4 @@
-"""«QUIZ BOT» rasmlarini yasaydi: assets/banner.png (start xabari) va assets/avatar.png (bot surati).
+"""«AI QUIZ BOT» rasmlarini yasaydi: assets/banner.png (start xabari) va assets/avatar.png (bot surati).
 
     python tools/make_images.py
 """
@@ -87,15 +87,15 @@ def banner() -> Image.Image:
     d = ImageDraw.Draw(img)
 
     badge(d, (300, 330), 150)
-    title = font("bahnschrift.ttf", 168)
-    d.text((500, 250), "QUIZ", font=title, fill=WHITE, anchor="lm")
-    d.text((500, 410), "BOT", font=title, fill=GOLD, anchor="lm")
+    title = font("bahnschrift.ttf", 150)
+    d.text((490, 260), "AI QUIZ", font=title, fill=WHITE, anchor="lm")
+    d.text((490, 410), "BOT", font=title, fill=GOLD, anchor="lm")
 
     sub = font("arialbd.ttf", 40)
-    d.text((w // 2, 600), "Testlar  •  Bilim  •  Natija", font=sub, fill=(226, 232, 240), anchor="mm")
-    for i, (x, y) in enumerate([(930, 250), (1000, 330), (930, 410)]):
-        check(d, x, y - 30, 60)
-        d.rounded_rectangle((x + 80, y - 12, x + 80 + (170 - i * 30), y + 12), radius=12, fill=(255, 255, 255, 200))
+    d.text((560, 600), "Testlar  •  Bilim  •  Natija", font=sub, fill=(226, 232, 240), anchor="mm")
+    for i, (x, y) in enumerate([(990, 420), (1040, 490), (990, 560)]):
+        check(d, x, y - 24, 48)
+        d.rounded_rectangle((x + 64, y - 10, x + 64 + (130 - i * 25), y + 10), radius=10, fill=(255, 255, 255, 200))
     return img.convert("RGB")
 
 
@@ -106,7 +106,7 @@ def avatar() -> Image.Image:
     scatter_marks(img, 14, seed=3, keep_out=(90, 70, 550, 590))
     d = ImageDraw.Draw(img)
     badge(d, (s // 2, 235), 140)
-    d.text((s // 2, 470), "QUIZ BOT", font=font("bahnschrift.ttf", 112), fill=WHITE, anchor="mm")
+    d.text((s // 2, 465), "AI QUIZ", font=font("bahnschrift.ttf", 124), fill=WHITE, anchor="mm")
     d.rounded_rectangle((s // 2 - 120, 540, s // 2 + 120, 552), radius=6, fill=GOLD)
     return img.convert("RGB")
 

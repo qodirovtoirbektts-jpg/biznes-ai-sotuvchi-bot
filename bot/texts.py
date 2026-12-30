@@ -3,7 +3,7 @@ from datetime import datetime, timedelta, timezone
 from html import escape
 from typing import Iterable, Optional
 
-BOT_NAME = "Quiz Bot"
+BOT_NAME = "AI Quiz Bot"
 TASHKENT = timezone(timedelta(hours=5))
 
 BTN_START = "🚀 Test boshlash"
@@ -27,7 +27,7 @@ LEGACY = {
 
 SHORT_DESCRIPTION = "Fanlar boʻyicha testlar: quiz-savollar, ball, baho va xatolar ustida ishlash."
 DESCRIPTION = (
-    "Quiz Bot — imtihon va yakuniy testlarga tayyorlanish uchun.\n\n"
+    "AI Quiz Bot — imtihon va yakuniy testlarga tayyorlanish uchun.\n\n"
     "Savollar Telegram quiz koʻrinishida beriladi, oxirida ball, baho va xatolar koʻrsatiladi. "
     "Botdan foydalanish admin ruxsati bilan: /start bosing va ruxsatni kuting."
 )
@@ -46,7 +46,7 @@ def welcome(name: str, subjects: Iterable[tuple]) -> str:
     lines = [
         f"👋 Assalomu alaykum, <b>{escape(name)}</b>!",
         "",
-        "<b>Quiz Bot</b> — testlarga tayyorlanish uchun.",
+        "<b>AI Quiz Bot</b> — testlarga tayyorlanish uchun.",
         "",
         "📚 <b>Fanlar:</b>",
     ]
@@ -100,7 +100,7 @@ def subject_chosen(name: str) -> str:
 
 REQUEST_SENT = (
     "👋 Assalomu alaykum!\n\n"
-    "<b>Quiz Bot</b>dan foydalanish uchun admin ruxsati kerak.\n"
+    "<b>AI Quiz Bot</b>dan foydalanish uchun admin ruxsati kerak.\n"
     "✉️ Soʻrovingiz adminga yuborildi. Ruxsat berilishi bilan shu yerga xabar keladi."
 )
 REQUEST_WAITING = "⏳ Soʻrovingiz admin tomonidan koʻrib chiqilmoqda. Ruxsat berilgach, xabar keladi."

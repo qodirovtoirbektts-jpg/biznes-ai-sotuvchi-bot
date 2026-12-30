@@ -1,4 +1,4 @@
-"""Bot profilini yangilaydi: nom, tavsif, buyruqlar va «QUIZ BOT» surati (assets/avatar.jpg).
+"""Bot profilini yangilaydi: nom, tavsif, buyruqlar va «AI QUIZ BOT» surati (assets/avatar.jpg).
 
 Webhook'ga tegmaydi. Ishlatish (BOT_TOKEN .env'da):
     python tools/update_profile.py

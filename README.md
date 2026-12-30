@@ -1,6 +1,6 @@
-# Quiz Bot — Telegram test boti
+# AI Quiz Bot — Telegram test boti
 
-![Quiz Bot](assets/banner.jpg)
+![AI Quiz Bot](assets/banner.jpg)
 
 Diskret matematika (2-kurs) fanidan yakuniy testga tayyorlanish uchun Telegram bot. Bazada 450 ta savol bor, ular «Diskret matematika 2-kurs testlar» PDF faylidan olingan (tuzuvchi: Erkin Aliyev).
 
