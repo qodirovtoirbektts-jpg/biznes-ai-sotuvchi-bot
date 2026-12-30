@@ -2,19 +2,70 @@
 
 ![AI Quiz Bot](assets/banner.jpg)
 
-Diskret matematika (2-kurs) fanidan yakuniy testga tayyorlanish uchun Telegram bot. Bazada 450 ta savol bor, ular «Diskret matematika 2-kurs testlar» PDF faylidan olingan (tuzuvchi: Erkin Aliyev).
+Imtihonlarga tayyorlanish uchun Telegram bot. Foydalanuvchi Word, PDF yoki TXT faylni yuboradi, bot uni Telegram quiz-soʻrovnomalariga aylantiradi. Toʻgʻri javobni topish va tushuntirishni AI (Claude) yozadi. Imtihon rejimi, guruhda musobaqa, universitetlar katalogi va obuna bor. Bot uch tilda ishlaydi: oʻzbek, rus va ingliz.
 
-Savollar Telegram'ning quiz-soʻrovnomasi koʻrinishida keladi: variant bosilishi bilan toʻgʻri javob yashil, xatosi qizil boʻlib koʻrinadi va keyingi savol oʻzi yuboriladi. Test oxirida ball, baho va sarflangan vaqt chiqadi.
+Ichida tayyor fan ham bor: Diskret matematika (2-kurs), 450 ta savol. Ular «Diskret matematika 2-kurs testlar» PDF faylidan olingan, tuzuvchi Erkin Aliyev.
 
 ## Imkoniyatlar
 
-- **Aralash test**: barcha mavzulardan 10, 20, 30, 50 ta yoki hamma 450 ta savol.
-- **Mavzu boʻyicha test**: 11 ta mavzudan biri (toʻplamlar, akslantirishlar, munosabatlar, mulohazalar mantiqi, isbotlash usullari, kombinatorika, graflar, yoʻnaltirilgan graflar va daraxtlar, modulli arifmetika, ehtimollar, algoritmlar murakkabligi).
-- **Oʻrta va qiyin savollar**: PDF'da `??` va `???` bilan belgilangan savollargina.
-- **Xatolar ustida ishlash**: xato qilingan har bir savol saqlanadi va qayta beriladi. Toʻgʻri javob berilsa, roʻyxatdan oʻchadi. Koʻp xato qilingan savol birinchi keladi.
-- **Natijalar**: ishlangan testlar, umumiy foiz va oxirgi 5 ta test.
-- Variantlar har safar aralashtiriladi, shuning uchun javobni joyidan emas, mazmunidan eslab qolishga toʻgʻri keladi.
-- Baho OTMlardagi 100 ballik tizim boʻyicha: 86% dan — aʼlo, 71% — yaxshi, 56% — qoniqarli.
+**Test yaratish**
+- Fayl (Word .docx, PDF, TXT) yoki oddiy matn yuboriladi, bot savollarni oʻzi ajratadi.
+- Tushunadigan formatlar:
+  - raqamlangan savollar va `A) B) C)` variantlar (lotin yoki kirill harflari);
+  - variantlar bir qatorda yozilgan boʻlsa ham;
+  - universitetlardagi `++++ / ====` formati (toʻgʻri javob `#` bilan);
+  - `? / + / -` formati;
+  - boʻsh qator bilan ajratilgan bloklar.
+- Toʻgʻri javob belgilari:
+  - variant oldida yoki oxirida `*`, `+`, `#`;
+  - «Javob: B» qatori;
+  - oxiridagi javoblar kaliti (`1-B 2-A …`);
+  - Word'da qalin yoki rangli qilingan variant.
+- Javob belgilanmagan savollar uchun uch yoʻl bor:
+  - 🤖 AI toʻgʻri javobni topadi;
+  - 📄 tartiblangan .txt yuboriladi, uni tuzatib qayta yuborsangiz, oʻsha test yangilanadi;
+  - faqat javobi borlari bilan boshlash.
+- Formulalar (`$x^2$`, `\frac`, `\sqrt`, `\int` …) savoldan oldin chiroyli rasm boʻlib chiqadi. Variantlarda ular `x²`, `√x`, `≤` kabi belgilarga aylanadi.
+
+**Test kartochkasi**
+- ▶️ boshlash, 👥 guruhda oʻynash, ↗️ ulashish (havola `?start=t_ID`), 📥 oʻziga nusxalash.
+- 📄 oflayn HTML: internetsiz brauzerda ishlaydigan test, oxirida baho chiqadi.
+- ⚙️ sozlash: har savolga vaqt (∞, 15–120 s), aralashtirish, nom.
+- 📊 statistika (oʻqituvchi uchun): necha marta ishlangan, necha kishi yechgan, oʻrtacha natija, eng yaxshilar.
+
+**Rejimlar**
+- 🎯 Toʻliq.
+- ✂️ Boʻlib: 1–25, 26–50 … yoki `26-50` deb yozish mumkin.
+- 🎲 Tasodifiy: 10, 20, 30, 50, 100 ta.
+- 📝 Imtihon: 10 savol / 12 daqiqa, 25 / 30 yoki 50 / 60. Vaqt tugashi bilan test yopiladi, baho umumiy savollar soniga nisbatan hisoblanadi.
+- Har savolga taymer qoʻyilsa, vaqt tugagan savol javobsiz qoladi va xatolar roʻyxatiga tushadi.
+
+**AI (Claude Opus 5.5)**
+- Javobi yoʻq savollarga toʻgʻri javob topadi.
+- Har savolga 200 belgigacha tushuntirish yozadi. U Telegram quiz'ida 💡 belgisi ostida koʻrinadi.
+- Oddiy foydalanuvchi uchun kuniga `AI_DAILY_LIMIT` marta (sukut boʻyicha 3), admin uchun cheksiz.
+
+**Guruhda musobaqa**
+- Botni guruhga qoʻshib, `/quiz ID` yuboriladi yoki kartochkadagi «👥 Guruhda oʻynash» bosiladi.
+- Lobbida 10, 20, 30 ta yoki hamma savol tanlanadi.
+- Savollar taymer bilan keladi, oxirida 🥇🥈🥉 reyting chiqadi.
+- Qatnashish uchun botdan ruxsat olish shart emas.
+
+**Universitetlar katalogi**
+- 🏛 Universitet → yoʻnalish → kurs → fan → testlar.
+- Admin boʻlim qoʻshadi, nomini oʻzgartiradi va testni kartochkadagi «📂 Katalogga joylash» orqali kerakli joyga qoʻyadi.
+- Oʻrnatilgan fan (Diskret matematika) mavzulari boʻyicha «🌐 Umumiy fanlar» boʻlimiga avtomatik joylanadi.
+
+**Tayyor fanlar va natijalar**
+- Aralash test, mavzu boʻyicha, faqat oʻrta va qiyin savollar, imtihon (25 savol / 30 daqiqa).
+- 🔁 Xatolar ustida ishlash: barcha testlardagi xatolar bir joyda. Koʻp xato qilingani birinchi keladi.
+- Baho OTMlardagi 100 ballik tizim boʻyicha: 86% dan aʼlo, 71% dan yaxshi, 56% dan qoniqarli.
+
+**Obuna**
+- Telegram Stars orqali, tokeni boʻlsa Click/Payme orqali ham. Toʻlovdan keyin ruxsat avtomatik ochiladi yoki uzaytiriladi.
+- Tariflar `bot/services/payments.py` faylida: 7 kun 50⭐ / 7 000 soʻm, 30 kun 150⭐ / 19 000 soʻm, 90 kun 350⭐ / 45 000 soʻm.
+- `PAYMENTS_ENABLED=false` (sukut) boʻlsa, tariflarni faqat admin koʻradi (sinov uchun). Hammaga ochish uchun `true` qilinadi.
+- Click/Payme uchun BotFather → Payments boʻlimidan olingan token `PAYMENT_PROVIDER_TOKEN` ga yoziladi.
 
 ## Ruxsat tizimi va admin panel
 
@@ -101,7 +152,12 @@ Oʻz Telegram ID'ingizni bilish uchun `@userinfobot` ga yozing.
 
 Bot `https://diskret-quiz-bot.vercel.app` da webhook orqali ishlaydi, kompyuter oʻchiq boʻlsa ham. Telegram har bir xabarni `api/webhook.py` funksiyasiga yuboradi.
 
-- Vercel muhit oʻzgaruvchilari: `BOT_TOKEN`, `WEBHOOK_SECRET`, doimiy baza uchun `DATABASE_URL` (Neon Postgres).
+- Vercel muhit oʻzgaruvchilari: `BOT_TOKEN`, `WEBHOOK_SECRET`, `ADMIN_IDS`, doimiy baza uchun `DATABASE_URL` (Neon Postgres). Ixtiyoriy oʻzgaruvchilar:
+  - `ANTHROPIC_API_KEY` — AI yordamchi;
+  - `AI_DAILY_LIMIT`;
+  - `PAYMENTS_ENABLED`;
+  - `PAYMENT_PROVIDER_TOKEN`.
+- Funksiya vaqti 300 soniyagacha. AI katta testni yechishi uchun shuncha vaqt kerak boʻladi.
 - Joriy test holati ham bazada saqlanadi, shuning uchun har bir xabar alohida ishlansa ham test uzilmaydi.
 - Doimiy baza ulanmagan boʻlsa, bot `/tmp` dagi vaqtinchalik SQLite bilan ishlaydi: test ishlaydi, lekin natijalar va xatolar roʻyxati vaqti-vaqti bilan tozalanib turadi.
 - Kod oʻzgarsa: `vercel deploy --prod`. Webhook manzilini qayta oʻrnatish: `python tools/set_webhook.py https://diskret-quiz-bot.vercel.app`.
@@ -118,12 +174,14 @@ Bot `https://diskret-quiz-bot.vercel.app` da webhook orqali ishlaydi, kompyuter 
 
 | Buyruq | Vazifasi |
 |---|---|
-| `/start` | bosh menyu |
-| `/test` | aralash test |
-| `/mavzu` | mavzu boʻyicha test |
+| `/start` | bosh menyu (`/start t_ID` — testni ochish) |
+| `/test` | tayyor fanlar |
 | `/xatolar` | xatolar ustida ishlash |
 | `/natijalar` | natijalarim |
-| `/stop` | joriy testni toʻxtatish |
-| `/admin` | bot statistikasi (faqat adminlar) |
+| `/pro` | obuna |
+| `/til` | til va sozlamalar |
+| `/stop` | joriy testni toʻxtatish (guruhda ham) |
+| `/quiz ID` | guruhda test |
+| `/admin`, `/user ID` | admin panel |
 
 Bot ishga tushganda buyruqlar roʻyxatini, nomini va tavsifini Telegram'da oʻzi yangilaydi.

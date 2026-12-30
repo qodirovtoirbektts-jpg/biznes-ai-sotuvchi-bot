@@ -29,25 +29,49 @@ engine = create_async_engine(_url, echo=False, **_kwargs)
 async_session_maker = async_sessionmaker(engine, class_=AsyncSession, expire_on_commit=False)
 
 
-# Eski bazaga qoʻshiladigan ustunlar. status DEFAULT 'approved': ruxsat tizimidan
+# Eski bazaga qoʻshiladigan ustunlar. users.status DEFAULT 'approved': ruxsat tizimidan
 # oldin kirgan foydalanuvchilar ishlashda davom etadi; yangilarga kod 'pending' yozadi.
-_USER_COLUMNS = {
-    "status": "VARCHAR(16) NOT NULL DEFAULT 'approved'",
-    "access_until": "TIMESTAMP{tz} NULL",
-    "requested_at": "TIMESTAMP{tz} NULL",
-    "last_seen_at": "TIMESTAMP{tz} NULL",
-    "subject": "VARCHAR(32) NULL",
+_COLUMNS = {
+    "users": {
+        "status": "VARCHAR(16) NOT NULL DEFAULT 'approved'",
+        "access_until": "TIMESTAMP{tz} NULL",
+        "requested_at": "TIMESTAMP{tz} NULL",
+        "last_seen_at": "TIMESTAMP{tz} NULL",
+        "subject": "VARCHAR(32) NULL",
+        "lang": "VARCHAR(4) NOT NULL DEFAULT 'uz'",
+        "awaiting": "VARCHAR(64) NULL",
+        "ai_day": "VARCHAR(10) NULL",
+        "ai_count": "INTEGER NOT NULL DEFAULT 0",
+    },
+    "quiz_states": {
+        "mode": "VARCHAR(16) NOT NULL DEFAULT 'normal'",
+        "seconds": "INTEGER NOT NULL DEFAULT 0",
+        "deadline": "TIMESTAMP{tz} NULL",
+        "test_id": "INTEGER NULL",
+        "skipped": "INTEGER NOT NULL DEFAULT 0",
+    },
+    "quiz_results": {
+        "test_id": "INTEGER NULL",
+        "mode": "VARCHAR(16) NOT NULL DEFAULT 'normal'",
+    },
 }
 
 
 def _migrate(conn) -> None:
     from sqlalchemy import inspect, text
 
-    existing = {c["name"] for c in inspect(conn).get_columns("users")}
-    tz = " WITH TIME ZONE" if conn.dialect.name == "postgresql" else ""
-    for name, ddl in _USER_COLUMNS.items():
-        if name not in existing:
-            conn.execute(text(f"ALTER TABLE users ADD COLUMN {name} {ddl.format(tz=tz)}"))
+    insp = inspect(conn)
+    pg = conn.dialect.name == "postgresql"
+    tz = " WITH TIME ZONE" if pg else ""
+    for table, cols in _COLUMNS.items():
+        existing = {c["name"] for c in insp.get_columns(table)}
+        for name, ddl in cols.items():
+            if name not in existing:
+                conn.execute(text(f"ALTER TABLE {table} ADD COLUMN {name} {ddl.format(tz=tz)}"))
+    if pg:  # foydalanuvchi testlari savol kalitlari 32 bitga sigʻmaydi
+        col = next(c for c in insp.get_columns("mistakes") if c["name"] == "question_id")
+        if "BIGINT" not in str(col["type"]).upper():
+            conn.execute(text("ALTER TABLE mistakes ALTER COLUMN question_id TYPE BIGINT"))
 
 
 async def init_db(eng=None) -> None:

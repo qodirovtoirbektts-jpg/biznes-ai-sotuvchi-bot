@@ -41,12 +41,13 @@ class ProgressService:
             await s.commit()
 
     async def save_result(
-        self, user_id: int, title: str, total: int, answered: int, correct: int, started_at: datetime
+        self, user_id: int, title: str, total: int, answered: int, correct: int, started_at: datetime,
+        test_id: Optional[int] = None, mode: str = "normal",
     ) -> None:
         async with self._maker() as s:
             s.add(QuizResult(
-                user_id=user_id, title=title, total=total, answered=answered,
-                correct=correct, started_at=started_at,
+                user_id=user_id, title=title[:128], total=total, answered=answered,
+                correct=correct, started_at=started_at, test_id=test_id, mode=mode,
             ))
             await s.commit()
 

@@ -17,6 +17,12 @@ class Settings(BaseSettings):
     DATABASE_URL_UNPOOLED: str = Field(default="")
     # Telegram webhook soʻrovlarini tekshirish uchun maxfiy kalit (Vercel rejimi)
     WEBHOOK_SECRET: str = Field(default="")
+    # AI (Claude) — toʻgʻri javobni topish va tushuntirishlar. Boʻsh boʻlsa AI oʻchiq.
+    ANTHROPIC_API_KEY: str = Field(default="")
+    AI_DAILY_LIMIT: int = Field(default=3)  # oddiy foydalanuvchi uchun kunlik AI ishlari (admin — cheksiz)
+    # Click / Payme (BotFather → Payments) provayder tokeni. Boʻsh boʻlsa faqat Telegram Stars.
+    PAYMENT_PROVIDER_TOKEN: str = Field(default="")
+    PAYMENTS_ENABLED: bool = Field(default=False)  # False — tariflarni faqat admin koʻradi (sinov)
     # fanlar roʻyxati (subjects.json) va savollar fayllari turgan papka
     DATA_DIR: str = Field(default=str(PROJECT_ROOT / "data"))
 

@@ -5,7 +5,7 @@ from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 from aiogram.fsm.storage.memory import MemoryStorage
-from aiogram.types import BotCommand, BotCommandScopeChat, ErrorEvent
+from aiogram.types import BotCommand, BotCommandScopeAllGroupChats, BotCommandScopeChat, ErrorEvent
 
 from bot import texts
 from bot.config import settings
@@ -14,17 +14,22 @@ from bot.middlewares.user_middleware import UserMiddleware
 
 logger = logging.getLogger("quiz_bot")
 
-ALLOWED_UPDATES = ["message", "callback_query", "poll_answer"]
+ALLOWED_UPDATES = ["message", "callback_query", "poll_answer", "poll", "pre_checkout_query"]
 
 COMMANDS = [
     BotCommand(command="start", description="Bosh menyu"),
-    BotCommand(command="test", description="Aralash test"),
-    BotCommand(command="mavzu", description="Mavzu boʻyicha test"),
+    BotCommand(command="test", description="Tayyor fanlar"),
     BotCommand(command="xatolar", description="Xatolar ustida ishlash"),
     BotCommand(command="natijalar", description="Natijalarim"),
-    BotCommand(command="fan", description="Fanni tanlash"),
+    BotCommand(command="pro", description="Obuna"),
+    BotCommand(command="til", description="Til va sozlamalar"),
     BotCommand(command="stop", description="Testni toʻxtatish"),
     BotCommand(command="help", description="Yordam"),
+]
+
+GROUP_COMMANDS = [
+    BotCommand(command="quiz", description="Guruhda test: /quiz ID"),
+    BotCommand(command="stop", description="Testni toʻxtatish"),
 ]
 
 ADMIN_COMMANDS = COMMANDS + [
@@ -58,6 +63,7 @@ async def setup_bot_profile(bot: Bot) -> None:
     """Buyruqlar, nom va tavsifni Telegram'da yangilaydi (eski sotuvchi bot matnlari oʻrniga)."""
     try:
         await bot.set_my_commands(COMMANDS)
+        await bot.set_my_commands(GROUP_COMMANDS, scope=BotCommandScopeAllGroupChats())
         for admin_id in settings.ADMIN_IDS:
             try:
                 await bot.set_my_commands(ADMIN_COMMANDS, scope=BotCommandScopeChat(chat_id=admin_id))

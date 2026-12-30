@@ -1,36 +1,43 @@
-"""Botdagi barcha matnlar (HTML)."""
+"""Botdagi matnlar. Foydalanuvchi matnlari uch tilda — bot/i18n.py; admin matnlari oʻzbekcha."""
 from datetime import datetime, timedelta, timezone
 from html import escape
-from typing import Iterable, Optional
+from typing import Optional
+
+from bot.i18n import t
 
 BOT_NAME = "AI Quiz Bot"
 TASHKENT = timezone(timedelta(hours=5))
 
-BTN_START = "🚀 Test boshlash"
-BTN_TOPIC = "📂 Mavzu boʻyicha"
-BTN_MISTAKES = "🔁 Xatolar ustida ishlash"
-BTN_RESULTS = "📊 Natijalarim"
-BTN_HELP = "ℹ️ Yordam"
-BTN_STOP = "⛔ Testni toʻxtatish"
-BTN_SUBJECT = "📚 Fanni tanlash"
 BTN_ADMIN = "⚙️ Admin panel"
+# eski klaviaturalar (oldingi versiyalar) — bosilsa ham ishlaydi
+LEGACY_START = {"🚀 Test boshlash", "Test boshlash"}
+LEGACY_TOPIC = {"📂 Mavzu boʻyicha", "Mavzu boʻyicha"}
+LEGACY_MISTAKES = {"🔁 Xatolar ustida ishlash", "Xatolar ustida ishlash"}
+LEGACY_RESULTS = {"Natijalarim"}
+LEGACY_HELP = {"Yordam"}
+LEGACY_STOP = {"Testni toʻxtatish"}
+LEGACY_SUBJECT = {"📚 Fanni tanlash"}
 
-# eski klaviatura qolgan foydalanuvchilar uchun (emoji'siz tugmalar)
-LEGACY = {
-    BTN_START: "Test boshlash",
-    BTN_TOPIC: "Mavzu boʻyicha",
-    BTN_MISTAKES: "Xatolar ustida ishlash",
-    BTN_RESULTS: "Natijalarim",
-    BTN_HELP: "Yordam",
-    BTN_STOP: "Testni toʻxtatish",
-}
-
-SHORT_DESCRIPTION = "Fanlar boʻyicha testlar: quiz-savollar, ball, baho va xatolar ustida ishlash."
+SHORT_DESCRIPTION = "Word/PDF testlarni quizga aylantiradi · AI tushuntirishlar · imtihon rejimi · guruhda musobaqa"
 DESCRIPTION = (
-    "AI Quiz Bot — imtihon va yakuniy testlarga tayyorlanish uchun.\n\n"
-    "Savollar Telegram quiz koʻrinishida beriladi, oxirida ball, baho va xatolar koʻrsatiladi. "
-    "Botdan foydalanish admin ruxsati bilan: /start bosing va ruxsatni kuting."
+    "AI Quiz Bot — imtihonlarga tayyorlanish uchun.\n\n"
+    "📥 Word, PDF yoki matndan test yasaydi\n🤖 AI toʻgʻri javobni topadi va tushuntiradi\n"
+    "📝 Imtihon rejimi, boʻlib va tasodifiy yechish\n👥 Guruhda musobaqa va reyting\n🏛 Universitetlar katalogi\n\n"
+    "Boshlash uchun /start bosing."
 )
+
+# eski kod va testlar uchun (oʻzbekcha)
+BTN_STOP = t("uz", "btn_stop")
+BTN_HELP = t("uz", "btn_help")
+BTN_RESULTS = t("uz", "btn_results")
+BTN_MISTAKES = t("uz", "btn_mistakes")
+REQUEST_SENT = t("uz", "request_sent")
+REQUEST_WAITING = t("uz", "request_waiting")
+ACCESS_EXPIRED = t("uz", "access_expired")
+ACCESS_BLOCKED = t("uz", "access_blocked")
+ACCESS_DENIED_ALERT = t("uz", "access_denied_alert")
+REJECTED_NOTICE = t("uz", "rejected")
+KICKED_NOTICE = t("uz", "kicked")
 
 
 def local(dt: Optional[datetime], fmt: str = "%d.%m.%Y %H:%M") -> str:
@@ -41,160 +48,80 @@ def local(dt: Optional[datetime], fmt: str = "%d.%m.%Y %H:%M") -> str:
     return dt.astimezone(TASHKENT).strftime(fmt)
 
 
-def welcome(name: str, subjects: Iterable[tuple]) -> str:
-    """subjects: (nom, savollar soni, mavzular soni)."""
-    lines = [
-        f"👋 Assalomu alaykum, <b>{escape(name)}</b>!",
-        "",
-        "<b>AI Quiz Bot</b> — testlarga tayyorlanish uchun.",
-        "",
-        "📚 <b>Fanlar:</b>",
-    ]
-    for title, total, topics in subjects:
-        lines.append(f"• {escape(title)} — {total} ta savol, {topics} ta mavzu")
-    lines += [
-        "",
-        f"<b>{BTN_START}</b> — aralash savollar",
-        f"<b>{BTN_TOPIC}</b> — bitta mavzuni chuqur ishlash",
-        f"<b>{BTN_MISTAKES}</b> — xato qilgan savollaringiz",
-        "",
-        "Pastdagi menyudan tanlang 👇",
-    ]
-    return "\n".join(lines)
+def approved_notice(until: Optional[datetime], lang: str = "uz") -> str:
+    term = t(lang, "approved_term", d=local(until, "%d.%m.%Y")) if until else ""
+    return t(lang, "approved", term=term)
 
 
-HELP = (
-    "<b>Qanday ishlaydi</b>\n\n"
-    "1. Test turini va savollar sonini tanlang.\n"
-    "2. Har bir savol quiz-soʻrovnoma boʻlib keladi: variantni bosing — "
-    "toʻgʻri javob yashil, xato qizil boʻlib koʻrinadi va keyingi savol oʻzi keladi.\n"
-    "3. Variantlar har safar aralashtiriladi, shuning uchun javobni joyidan emas, mazmunidan eslab qoling.\n"
-    "4. Xato qilingan savollar saqlanadi. Ularni <b>Xatolar ustida ishlash</b> boʻlimida qayta yeching — "
-    "toʻgʻri topganingiz roʻyxatdan oʻchadi.\n\n"
-    "<b>Buyruqlar</b>\n"
-    "/test — aralash test\n"
-    "/mavzu — mavzu boʻyicha test\n"
-    "/xatolar — xatolar ustida ishlash\n"
-    "/natijalar — natijalarim\n"
-    "/fan — fanni tanlash\n"
-    "/stop — joriy testni toʻxtatish\n\n"
-    "Savollardagi belgilar: ? — oson, ?? — oʻrta, ??? — qiyin."
-)
-
-CHOOSE_COUNT_ALL = "Nechta savol boʻlsin? Savollar barcha mavzulardan aralash tanlanadi."
-CHOOSE_TOPIC = "Mavzuni tanlang (qavs ichida — savollar soni):"
-CHOOSE_SUBJECT = "📚 Qaysi fandan test ishlaysiz?"
-NO_MISTAKES = (
-    "Hozircha xatolar roʻyxati boʻsh. Test ishlang — xato qilgan savollaringiz shu yerga tushadi."
-)
-MISTAKES_CLEARED = "Xatolar roʻyxati tozalandi."
-NO_ACTIVE_QUIZ = "Hozir faol test yoʻq. Menyudan test turini tanlang."
-NEXT_STEP = "Keyingi qadam:"
-
-
-def subject_chosen(name: str) -> str:
-    return f"✅ Fan tanlandi: <b>{escape(name)}</b>"
-
-
-# ---------- ruxsat ----------
-
-REQUEST_SENT = (
-    "👋 Assalomu alaykum!\n\n"
-    "<b>AI Quiz Bot</b>dan foydalanish uchun admin ruxsati kerak.\n"
-    "✉️ Soʻrovingiz adminga yuborildi. Ruxsat berilishi bilan shu yerga xabar keladi."
-)
-REQUEST_WAITING = "⏳ Soʻrovingiz admin tomonidan koʻrib chiqilmoqda. Ruxsat berilgach, xabar keladi."
-ACCESS_EXPIRED = (
-    "⌛ Botdan foydalanish muddatingiz tugadi.\n"
-    "Adminga uzaytirish soʻrovi yuborildi. Ruxsat berilgach, xabar keladi."
-)
-ACCESS_BLOCKED = "🚫 Sizga botdan foydalanish ruxsati berilmagan."
-ACCESS_DENIED_ALERT = "Botdan foydalanish uchun admin ruxsati kerak."
-REJECTED_NOTICE = "❌ Botdan foydalanish soʻrovingiz rad etildi."
-KICKED_NOTICE = "🚫 Siz botdan chiqarildingiz. Endi botdan foydalana olmaysiz."
-
-
-def approved_notice(until: Optional[datetime]) -> str:
-    term = f"\n📅 Muddat: <b>{local(until, '%d.%m.%Y')}</b> gacha" if until else ""
-    return f"✅ <b>Sizga ruxsat berildi!</b>{term}\n\nBotdan foydalanishingiz mumkin. Omad! 🍀"
-
-
-# ---------- test ----------
-
-def choose_count_topic(topic: str, count: int) -> str:
-    return f"<b>{escape(topic)}</b> — {count} ta savol. Nechtasini ishlaysiz?"
-
-
-def choose_count_mistakes(count: int) -> str:
-    return (
-        f"Xatolar roʻyxatida <b>{count}</b> ta savol bor. "
-        "Koʻp xato qilinganlari birinchi beriladi. Nechtasini ishlaysiz?"
-    )
-
-
-def quiz_started(title: str, total: int) -> str:
-    return (
-        f"📝 <b>{escape(title)}</b>: {total} ta savol.\n"
-        f"Toʻxtatish uchun pastdagi «{BTN_STOP}» tugmasini bosing."
-    )
-
-
-def grade(percent: int) -> str:
+def grade(percent: int, lang: str = "uz") -> str:
     # OTMlardagi 100 ballik tizim boʻyicha
     if percent >= 86:
-        return "aʼlo (5)"
+        return t(lang, "grade_5")
     if percent >= 71:
-        return "yaxshi (4)"
+        return t(lang, "grade_4")
     if percent >= 56:
-        return "qoniqarli (3)"
-    return "qoniqarsiz (2)"
+        return t(lang, "grade_3")
+    return t(lang, "grade_2")
 
 
-def _duration(delta: timedelta) -> str:
-    sec = int(delta.total_seconds())
+def duration(delta: timedelta, lang: str = "uz") -> str:
+    sec = max(0, int(delta.total_seconds()))
     m, s = divmod(sec, 60)
-    return f"{m} daq {s} soniya" if m else f"{s} soniya"
+    return t(lang, "dur_ms", m=m, s=s) if m else t(lang, "dur_s", s=s)
 
 
-def result(title: str, total: int, answered: int, correct: int, spent: timedelta, stopped: bool) -> str:
+def result(title: str, total: int, answered: int, correct: int, spent: timedelta, stopped: bool,
+           lang: str = "uz", mode: str = "normal", skipped: int = 0) -> str:
     if answered == 0:
-        return "Test toʻxtatildi. Birorta savolga javob berilmadi."
-    percent = round(100 * correct / answered)
-    head = "Test toʻxtatildi" if stopped else "🏁 Test yakunlandi"
+        return t(lang, "result_none")
+    percent = round(100 * correct / answered) if mode != "exam" else round(100 * correct / max(total, 1))
+    head = t(lang, "result_exam") if mode == "exam" else t(lang, "result_stopped" if stopped else "result_done")
     lines = [
         f"<b>{head}</b> — {escape(title)}",
         "",
-        f"✅ Toʻgʻri javoblar: <b>{correct}</b> / {answered} ({percent}%)",
-        f"🎓 Baho: <b>{grade(percent)}</b>",
-        f"⏱ Sarflangan vaqt: {_duration(spent)}",
+        t(lang, "r_correct", c=correct, a=answered if mode != "exam" else total, p=percent),
+        t(lang, "r_grade", g=grade(percent, lang)),
+        t(lang, "r_time", t=duration(spent, lang)),
     ]
     if stopped and answered < total:
-        lines.append(f"Javob berilgan savollar: {answered} / {total}")
+        lines.append(t(lang, "r_partial", a=answered, n=total))
+    if skipped:
+        lines.append(t(lang, "r_skipped", n=skipped))
     wrong = answered - correct
-    if wrong:
-        lines += ["", f"Xato qilingan {wrong} ta savol «{BTN_MISTAKES}» boʻlimiga saqlandi."]
-    else:
-        lines += ["", "Birorta ham xato yoʻq, barakalla! 🎉"]
+    lines.append("")
+    lines.append(t(lang, "r_wrong", n=wrong) if wrong else t(lang, "r_perfect"))
     return "\n".join(lines)
 
 
-def summary(tests: int, answered: int, correct: int, percent: int, mistakes: int, recent) -> str:
+def summary(tests: int, answered: int, correct: int, percent: int, mistakes: int, recent, lang: str = "uz") -> str:
     if tests == 0:
-        return "Hali birorta test ishlanmagan. «Test boshlash» tugmasidan boshlang."
-    lines = [
-        "📊 <b>Natijalaringiz</b>",
-        "",
-        f"Ishlangan testlar: {tests}",
-        f"Javob berilgan savollar: {answered}",
-        f"Toʻgʻri javoblar: {correct} ({percent}%)",
-        f"Xatolar roʻyxatida: {mistakes} ta savol",
-        "",
-        "<b>Oxirgi testlar</b>",
-    ]
+        return t(lang, "summary_empty")
+    lines = [t(lang, "summary", tests=tests, answered=answered, correct=correct, percent=percent, mistakes=mistakes)]
     for r in recent:
         p = round(100 * r.correct / r.answered) if r.answered else 0
         lines.append(f"{local(r.finished_at, '%d.%m %H:%M')} — {escape(r.title)}: {r.correct}/{r.answered} ({p}%)")
     return "\n".join(lines)
+
+
+def quiz_started(title: str, total: int, lang: str = "uz", seconds: int = 0, minutes: int = 0) -> str:
+    timer = t(lang, "timer_exam", m=minutes) if minutes else (t(lang, "timer_each", s=seconds) if seconds else "")
+    return t(lang, "quiz_started", title=escape(title), n=total, timer=timer, stop=t(lang, "btn_stop"))
+
+
+def test_card(test, lang: str, viewer_id: int) -> str:
+    un = test.unanswered
+    if test.owner_id is None:
+        author = t(lang, "author_system")
+    elif test.owner_id == viewer_id:
+        author = t(lang, "author_you")
+    else:
+        author = "👤"
+    return t(
+        lang, "card", title=escape(test.title), n=test.total,
+        unanswered=t(lang, "card_unanswered", n=un) if un else "",
+        sec=t(lang, "sec_value", n=test.seconds) if test.seconds else t(lang, "sec_none"),
+        shuffle=t(lang, "yes" if test.shuffle else "no"), author=author, plays=test.plays, id=test.id,
+    )
 
 
 # ---------- admin ----------

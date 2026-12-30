@@ -33,7 +33,7 @@ class AccessService:
         self._maker = session_maker
 
     async def register(
-        self, tg_id: int, username: Optional[str], full_name: str, is_admin: bool
+        self, tg_id: int, username: Optional[str], full_name: str, is_admin: bool, lang: str = "uz"
     ) -> Tuple[User, bool]:
         """Foydalanuvchini topadi yoki yaratadi. (user, yangi_yaratildimi)."""
         now = utc_now()
@@ -43,7 +43,7 @@ class AccessService:
             if created:
                 user = User(
                     id=tg_id, username=username, full_name=full_name or "", is_admin=is_admin,
-                    status=STATUS_APPROVED if is_admin else STATUS_PENDING, last_seen_at=now,
+                    status=STATUS_APPROVED if is_admin else STATUS_PENDING, last_seen_at=now, lang=lang,
                 )
                 s.add(user)
                 await s.commit()
@@ -107,6 +107,35 @@ class AccessService:
             await s.execute(delete(QuizState).where(QuizState.user_id == user_id))
             await s.commit()
             return user
+
+    async def set_lang(self, user_id: int, lang: str) -> None:
+        async with self._maker() as s:
+            user = await s.get(User, user_id)
+            if user:
+                user.lang = lang
+                await s.commit()
+
+    async def set_awaiting(self, user_id: int, value: Optional[str]) -> None:
+        async with self._maker() as s:
+            user = await s.get(User, user_id)
+            if user and user.awaiting != value:
+                user.awaiting = value
+                await s.commit()
+
+    async def take_ai(self, user_id: int, limit: int) -> bool:
+        """Kunlik AI limitidan bittasini oladi. limit<=0 — cheksiz."""
+        today = utc_now().strftime("%Y-%m-%d")
+        async with self._maker() as s:
+            user = await s.get(User, user_id)
+            if user is None:
+                return False
+            if user.ai_day != today:
+                user.ai_day, user.ai_count = today, 0
+            if limit > 0 and user.ai_count >= limit:
+                return False
+            user.ai_count += 1
+            await s.commit()
+            return True
 
     async def set_subject(self, user_id: int, slug: str) -> None:
         async with self._maker() as s:

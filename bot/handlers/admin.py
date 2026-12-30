@@ -7,6 +7,7 @@ from aiogram.filters import Command, CommandObject, Filter
 from aiogram.types import CallbackQuery, Message
 
 from bot import texts
+from bot.i18n import t
 from bot.keyboards import menu
 from bot.keyboards.menu import AdminCb
 from bot.quiz.bank import get_catalog
@@ -113,14 +114,14 @@ async def on_admin(call: CallbackQuery, callback_data: AdminCb, bot: Bot) -> Non
         if user is None:
             await call.answer("Foydalanuvchi topilmadi", show_alert=True)
             return
-        await _tell(bot, uid, texts.approved_notice(user.access_until), menu.main_menu(uid), banner=True)
+        await _tell(bot, uid, texts.approved_notice(user.access_until, user.lang or "uz"), menu.main_menu(uid, user.lang or "uz"), banner=True)
         await call.answer("✅ Ruxsat berildi" if a == "ok" else "➕ Muddat uzaytirildi")
         await _show_card(call, uid, kind, page)
         return
     elif a == "no":
         user = await access.block(uid)
         if user:
-            await _tell(bot, uid, texts.REJECTED_NOTICE, menu.REMOVE)
+            await _tell(bot, uid, t(user.lang or "uz", "rejected"), menu.REMOVE)
         await call.answer("❌ Rad etildi")
         await _show_card(call, uid, kind, page)
         return
@@ -131,7 +132,7 @@ async def on_admin(call: CallbackQuery, callback_data: AdminCb, bot: Bot) -> Non
     elif a == "kick":
         user = await access.block(uid)
         if user:
-            await _tell(bot, uid, texts.KICKED_NOTICE, menu.REMOVE)
+            await _tell(bot, uid, t(user.lang or "uz", "kicked"), menu.REMOVE)
         await call.answer("🚫 Chiqarib tashlandi")
         await _show_card(call, uid, kind, page)
         return
