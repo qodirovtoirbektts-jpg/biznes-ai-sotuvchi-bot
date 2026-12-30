@@ -15,7 +15,7 @@ from bot import texts
 from bot.app import ALLOWED_UPDATES, create_bot, create_dispatcher, setup_bot_profile
 from bot.config import settings
 from bot.database.session import init_db
-from bot.quiz.bank import get_bank
+from bot.quiz.bank import get_catalog
 
 logging.basicConfig(
     level=logging.INFO,
@@ -26,7 +26,7 @@ logger = logging.getLogger("quiz_bot")
 
 
 async def health_handler(request: web.Request) -> web.Response:
-    return web.json_response({"status": "ok", "service": texts.BOT_NAME, "questions": len(get_bank())})
+    return web.json_response({"status": "ok", "service": texts.BOT_NAME, "questions": len(get_catalog())})
 
 
 async def start_health_server(port: int) -> web.AppRunner:
@@ -75,8 +75,8 @@ async def main() -> None:
         await bot.session.close()
         return
 
-    bank = get_bank()
-    logger.info("Savollar yuklandi: %s ta, %s ta mavzu", len(bank), len(bank.topics))
+    catalog = get_catalog()
+    logger.info("Savollar yuklandi: %s ta, %s ta fan", len(catalog), len(catalog.banks))
     await init_db()
     dp = create_dispatcher()
 

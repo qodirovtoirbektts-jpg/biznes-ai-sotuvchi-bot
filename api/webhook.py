@@ -17,7 +17,7 @@ from bot import texts  # noqa: E402
 from bot.app import create_bot, create_dispatcher  # noqa: E402
 from bot.config import settings  # noqa: E402
 from bot.database.session import init_db  # noqa: E402
-from bot.quiz.bank import get_bank  # noqa: E402
+from bot.quiz.bank import get_catalog  # noqa: E402
 
 logging.basicConfig(level=logging.INFO, format="%(levelname)s %(name)s: %(message)s")
 log = logging.getLogger("webhook")
@@ -49,7 +49,7 @@ class handler(BaseHTTPRequestHandler):
 
     def do_GET(self) -> None:
         db = "postgres" if settings.database_url.startswith("postgres") else "sqlite"
-        self._reply(200, {"status": "ok", "service": texts.BOT_NAME, "questions": len(get_bank()), "db": db})
+        self._reply(200, {"status": "ok", "service": texts.BOT_NAME, "questions": len(get_catalog()), "db": db})
 
     def do_POST(self) -> None:
         secret = settings.WEBHOOK_SECRET

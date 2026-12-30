@@ -3,7 +3,7 @@
   "regions": ["fra1"],
   "functions": {
     "api/webhook.py": {
-      "includeFiles": "{bot,data}/**",
+      "includeFiles": "{bot,data,assets}/**",
       "maxDuration": 60
     }
   },

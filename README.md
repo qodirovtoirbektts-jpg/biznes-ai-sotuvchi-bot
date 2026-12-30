@@ -1,4 +1,6 @@
-# Diskret matematika test — Telegram quiz bot
+# Quiz Bot — Telegram test boti
+
+![Quiz Bot](assets/banner.jpg)
 
 Diskret matematika (2-kurs) fanidan yakuniy testga tayyorlanish uchun Telegram bot. Bazada 450 ta savol bor, ular «Diskret matematika 2-kurs testlar» PDF faylidan olingan (tuzuvchi: Erkin Aliyev).
 
@@ -13,6 +15,31 @@ Savollar Telegram'ning quiz-soʻrovnomasi koʻrinishida keladi: variant bosilish
 - **Natijalar**: ishlangan testlar, umumiy foiz va oxirgi 5 ta test.
 - Variantlar har safar aralashtiriladi, shuning uchun javobni joyidan emas, mazmunidan eslab qolishga toʻgʻri keladi.
 - Baho OTMlardagi 100 ballik tizim boʻyicha: 86% dan — aʼlo, 71% — yaxshi, 56% — qoniqarli.
+
+## Ruxsat tizimi va admin panel
+
+Botdan faqat admin ruxsat bergan odamlar foydalana oladi. Adminlar `ADMIN_IDS` muhit oʻzgaruvchisida (Telegram ID, vergul bilan).
+
+- Yangi odam /start bosganda unga «soʻrovingiz yuborildi» xabari chiqadi, adminga esa ismi, username'i va ID'si bilan kartochka keladi: **Ruxsat (cheksiz)**, **30 kun** yoki **Rad etish**.
+- Ruxsati yoʻq odam botning hech bir boʻlimiga kira olmaydi, test javoblari ham hisoblanmaydi.
+- **⚙️ Admin panel** (yoki /admin): foydalanuvchilar soni, kutayotganlar, ruxsat berilganlar, bugungi faollar, chiqarilganlar roʻyxati. Har bir odamni ochib, muddatini uzaytirish (+30 kun, cheksiz) yoki **chiqarib tashlash** mumkin — unga xabar boradi va ketayotgan testi toʻxtaydi.
+- `/user ID` yoki `/user @username` — foydalanuvchini topish.
+- Muddat tugasa, odam yana kutish roʻyxatiga tushadi va adminga uzaytirish soʻrovi boradi (pullik obuna uchun asos).
+- Ruxsat tizimidan oldin botga kirganlar avtomatik «ruxsat berilgan» deb belgilangan.
+
+## Fanlar qoʻshish
+
+Fanlar roʻyxati — `data/subjects.json`. Yangi fan uchun savollarni `data/<fan>.json` ga yozing (formati `questions.json` bilan bir xil: `id`, `topic`, `level`, `q`, `options`, `answer`) va roʻyxatga qator qoʻshing:
+
+```json
+{"slug": "fizika", "name": "Fizika", "file": "fizika.json"}
+```
+
+Savol `id` lari fanlar orasida takrorlanmasligi kerak (masalan 2-fan 10001 dan boshlansin). Fan ikkita va undan koʻp boʻlsa, menyuda **📚 Fanni tanlash** tugmasi oʻzi paydo boʻladi.
+
+## Bot surati
+
+`assets/banner.jpg` — /start xabaridagi rasm, `assets/avatar.jpg` — bot profil surati. Ikkalasi `python tools/make_images.py` bilan yasaladi (Pillow kerak). Profil surati, nom va buyruqlarni Telegram'da yangilash: `python tools/update_profile.py`.
 
 ## Savollar bazasi haqida
 

@@ -7,8 +7,20 @@ from sqlalchemy.orm import Mapped, mapped_column
 from bot.database.base import Base
 
 
+STATUS_PENDING = "pending"
+STATUS_APPROVED = "approved"
+STATUS_BLOCKED = "blocked"
+
+
 def utc_now() -> datetime:
     return datetime.now(timezone.utc)
+
+
+def aware(dt: Optional[datetime]) -> Optional[datetime]:
+    """SQLite vaqt zonasini saqlamaydi: UTC deb hisoblaymiz."""
+    if dt is not None and dt.tzinfo is None:
+        return dt.replace(tzinfo=timezone.utc)
+    return dt
 
 
 class User(Base):
@@ -18,9 +30,26 @@ class User(Base):
     username: Mapped[Optional[str]] = mapped_column(String(64), nullable=True)
     full_name: Mapped[str] = mapped_column(String(255), default="")
     is_admin: Mapped[bool] = mapped_column(Boolean, default=False)
+    # pending — admin ruxsatini kutmoqda, approved — foydalana oladi, blocked — chiqarib tashlangan
+    status: Mapped[str] = mapped_column(String(16), default=STATUS_PENDING)
+    # ruxsat muddati (None — cheksiz). Pullik obuna uchun asos.
+    access_until: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
+    requested_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
+    last_seen_at: Mapped[Optional[datetime]] = mapped_column(DateTime(timezone=True), nullable=True)
+    subject: Mapped[Optional[str]] = mapped_column(String(32), nullable=True)  # tanlangan fan
     # oxirgi tugagan testdagi xato savollar («shu testdagi xatolarni qayta ishlash» uchun)
     last_wrong: Mapped[list] = mapped_column(JSON, default=list)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
+
+    def has_access(self, now: Optional[datetime] = None) -> bool:
+        if self.status != STATUS_APPROVED:
+            return False
+        until = aware(self.access_until)
+        return until is None or until > (now or utc_now())
+
+    @property
+    def expired(self) -> bool:
+        return self.status == STATUS_APPROVED and not self.has_access()
 
 
 class QuizState(Base):

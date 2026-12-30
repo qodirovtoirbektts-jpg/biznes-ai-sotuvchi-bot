@@ -3,15 +3,16 @@ import random
 from html import escape
 from typing import List
 
-from aiogram import Bot, F, Router
+from aiogram import Bot, Router
 from aiogram.filters import Command
 from aiogram.types import CallbackQuery, Message, PollAnswer
 
 from bot import texts
-from bot.database.models import QuizState
+from bot.database.models import QuizState, User
 from bot.keyboards import menu
+from bot.handlers.common import btn
 from bot.keyboards.menu import ActionCb, CountCb, TopicCb
-from bot.quiz.bank import get_bank
+from bot.quiz.bank import QuestionBank, get_catalog
 from bot.quiz.engine import build_poll_texts, shuffle_options, utc_now
 from bot.services.progress import progress
 from bot.services.quiz_store import quiz_store
@@ -23,33 +24,41 @@ _rng = random.SystemRandom()
 
 # ---------- menyular ----------
 
-async def show_test_menu(message: Message) -> None:
-    bank = get_bank()
+def user_bank(db_user: User | None) -> QuestionBank:
+    return get_catalog().bank(db_user.subject if db_user else None)
+
+
+def titled(bank: QuestionBank, title: str) -> str:
+    """Bir nechta fan boʻlsa, test nomiga fan nomi qoʻshiladi."""
+    return f"{bank.name}: {title}" if get_catalog().multi else title
+
+
+async def show_test_menu(message: Message, bank: QuestionBank) -> None:
     await message.answer(texts.CHOOSE_COUNT_ALL, reply_markup=menu.count_all(len(bank), len(bank.ids(min_level=2))))
 
 
-async def show_topic_menu(message: Message) -> None:
-    bank = get_bank()
+async def show_topic_menu(message: Message, bank: QuestionBank) -> None:
     items = [(t, bank.topic_count(t)) for t in bank.topics]
     await message.answer(texts.CHOOSE_TOPIC, reply_markup=menu.topics(items))
 
 
 @router.message(Command("test"))
-@router.message(F.text == texts.BTN_START)
-async def cmd_test(message: Message) -> None:
-    await show_test_menu(message)
+@router.message(btn(texts.BTN_START))
+async def cmd_test(message: Message, db_user: User) -> None:
+    await show_test_menu(message, user_bank(db_user))
 
 
 @router.message(Command("mavzu"))
-@router.message(F.text == texts.BTN_TOPIC)
-async def cmd_topic(message: Message) -> None:
-    await show_topic_menu(message)
+@router.message(btn(texts.BTN_TOPIC))
+async def cmd_topic(message: Message, db_user: User) -> None:
+    await show_topic_menu(message, user_bank(db_user))
 
 
 @router.message(Command("xatolar"))
-@router.message(F.text == texts.BTN_MISTAKES)
-async def cmd_mistakes(message: Message) -> None:
-    ids = await progress.mistake_ids(message.from_user.id)
+@router.message(btn(texts.BTN_MISTAKES))
+async def cmd_mistakes(message: Message, db_user: User) -> None:
+    bank = user_bank(db_user)
+    ids = [i for i in await progress.mistake_ids(message.from_user.id) if i in bank]
     if not ids:
         await message.answer(texts.NO_MISTAKES)
         return
@@ -57,8 +66,8 @@ async def cmd_mistakes(message: Message) -> None:
 
 
 @router.callback_query(TopicCb.filter())
-async def on_topic(call: CallbackQuery, callback_data: TopicCb) -> None:
-    bank = get_bank()
+async def on_topic(call: CallbackQuery, callback_data: TopicCb, db_user: User) -> None:
+    bank = user_bank(db_user)
     if not 0 <= callback_data.idx < len(bank.topics):
         await call.answer()
         return
@@ -72,20 +81,20 @@ async def on_topic(call: CallbackQuery, callback_data: TopicCb) -> None:
 
 
 @router.callback_query(ActionCb.filter())
-async def on_action(call: CallbackQuery, callback_data: ActionCb) -> None:
+async def on_action(call: CallbackQuery, callback_data: ActionCb, db_user: User) -> None:
     if callback_data.name == "clear_mistakes":
         await progress.clear_mistakes(call.from_user.id)
         await call.message.edit_text(texts.MISTAKES_CLEARED)
     elif callback_data.name == "menu_test":
-        await show_test_menu(call.message)
+        await show_test_menu(call.message, user_bank(db_user))
     elif callback_data.name == "menu_topic":
-        await show_topic_menu(call.message)
+        await show_topic_menu(call.message, user_bank(db_user))
     await call.answer()
 
 
 @router.callback_query(CountCb.filter())
-async def on_count(call: CallbackQuery, callback_data: CountCb, bot: Bot) -> None:
-    bank = get_bank()
+async def on_count(call: CallbackQuery, callback_data: CountCb, bot: Bot, db_user: User) -> None:
+    bank = user_bank(db_user)
     user_id = call.from_user.id
     source = callback_data.source
     keep_order = False  # True boʻlsa, roʻyxat boshidan olinadi (koʻp xato qilinganlari)
@@ -95,7 +104,7 @@ async def on_count(call: CallbackQuery, callback_data: CountCb, bot: Bot) -> Non
     elif source == "hard":
         title, ids = "Oʻrta va qiyin savollar", bank.ids(min_level=2)
     elif source == "mis":
-        title, ids = "Xatolar ustida ishlash", await progress.mistake_ids(user_id)
+        title, ids = "Xatolar ustida ishlash", [i for i in await progress.mistake_ids(user_id) if i in bank]
         keep_order = True
     elif source == "wrong":
         title, ids = "Xatolarni qayta ishlash", await quiz_store.last_wrong(user_id)
@@ -106,7 +115,8 @@ async def on_count(call: CallbackQuery, callback_data: CountCb, bot: Bot) -> Non
         await call.answer()
         return
 
-    ids = [i for i in ids if bank.get(i)]
+    catalog = get_catalog()
+    ids = [i for i in ids if catalog.question(i)]
     if not ids:
         await call.answer("Bu boʻlimda savol qolmagan.", show_alert=True)
         return
@@ -122,7 +132,7 @@ async def on_count(call: CallbackQuery, callback_data: CountCb, bot: Bot) -> Non
         await call.message.edit_reply_markup(reply_markup=None)
     except Exception:  # xabar eskirgan boʻlishi mumkin
         pass
-    await begin_quiz(bot, user_id, call.message.chat.id, title, ids)
+    await begin_quiz(bot, user_id, call.message.chat.id, titled(bank, title), ids)
 
 
 # ---------- test jarayoni ----------
@@ -137,7 +147,7 @@ async def begin_quiz(bot: Bot, user_id: int, chat_id: int, title: str, ids: List
 
 
 async def send_current(bot: Bot, s: QuizState) -> None:
-    question = get_bank().get(s.current_id)
+    question = get_catalog().question(s.current_id)
     options, correct = shuffle_options(question, _rng)
     pre, poll_text = build_poll_texts(question, s.position + 1, s.total)
     if pre:
@@ -177,7 +187,7 @@ async def finish(bot: Bot, s: QuizState, stopped: bool) -> None:
     await bot.send_message(
         s.chat_id,
         texts.result(s.title, s.total, answered, s.correct, utc_now() - started, stopped),
-        reply_markup=menu.main_menu(),
+        reply_markup=menu.main_menu(s.user_id),
     )
     await bot.send_message(s.chat_id, texts.NEXT_STEP, reply_markup=menu.after_result(len(wrong)))
 
@@ -200,10 +210,10 @@ async def on_poll_answer(answer: PollAnswer, bot: Bot) -> None:
 
 
 @router.message(Command("stop"))
-@router.message(F.text == texts.BTN_STOP)
+@router.message(btn(texts.BTN_STOP))
 async def cmd_stop(message: Message, bot: Bot) -> None:
     s = await quiz_store.get(message.from_user.id)
     if s is None:
-        await message.answer(texts.NO_ACTIVE_QUIZ, reply_markup=menu.main_menu())
+        await message.answer(texts.NO_ACTIVE_QUIZ, reply_markup=menu.main_menu(message.from_user.id))
         return
     await finish(bot, s, stopped=True)

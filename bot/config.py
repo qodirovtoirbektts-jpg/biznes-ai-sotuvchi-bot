@@ -17,7 +17,8 @@ class Settings(BaseSettings):
     DATABASE_URL_UNPOOLED: str = Field(default="")
     # Telegram webhook soʻrovlarini tekshirish uchun maxfiy kalit (Vercel rejimi)
     WEBHOOK_SECRET: str = Field(default="")
-    QUESTIONS_PATH: str = Field(default=str(PROJECT_ROOT / "data" / "questions.json"))
+    # fanlar roʻyxati (subjects.json) va savollar fayllari turgan papka
+    DATA_DIR: str = Field(default=str(PROJECT_ROOT / "data"))
 
     @field_validator("ADMIN_IDS", mode="before")
     @classmethod

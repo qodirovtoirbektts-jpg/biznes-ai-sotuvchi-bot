@@ -29,8 +29,30 @@ engine = create_async_engine(_url, echo=False, **_kwargs)
 async_session_maker = async_sessionmaker(engine, class_=AsyncSession, expire_on_commit=False)
 
 
-async def init_db() -> None:
+# Eski bazaga qoʻshiladigan ustunlar. status DEFAULT 'approved': ruxsat tizimidan
+# oldin kirgan foydalanuvchilar ishlashda davom etadi; yangilarga kod 'pending' yozadi.
+_USER_COLUMNS = {
+    "status": "VARCHAR(16) NOT NULL DEFAULT 'approved'",
+    "access_until": "TIMESTAMP{tz} NULL",
+    "requested_at": "TIMESTAMP{tz} NULL",
+    "last_seen_at": "TIMESTAMP{tz} NULL",
+    "subject": "VARCHAR(32) NULL",
+}
+
+
+def _migrate(conn) -> None:
+    from sqlalchemy import inspect, text
+
+    existing = {c["name"] for c in inspect(conn).get_columns("users")}
+    tz = " WITH TIME ZONE" if conn.dialect.name == "postgresql" else ""
+    for name, ddl in _USER_COLUMNS.items():
+        if name not in existing:
+            conn.execute(text(f"ALTER TABLE users ADD COLUMN {name} {ddl.format(tz=tz)}"))
+
+
+async def init_db(eng=None) -> None:
     from bot.database import models  # noqa: F401  (jadvallarni roʻyxatga olish uchun)
 
-    async with engine.begin() as conn:
+    async with (eng or engine).begin() as conn:
         await conn.run_sync(Base.metadata.create_all)
+        await conn.run_sync(_migrate)

@@ -5,7 +5,7 @@ from aiogram import Bot, Dispatcher
 from aiogram.client.default import DefaultBotProperties
 from aiogram.enums import ParseMode
 from aiogram.fsm.storage.memory import MemoryStorage
-from aiogram.types import BotCommand, ErrorEvent
+from aiogram.types import BotCommand, BotCommandScopeChat, ErrorEvent
 
 from bot import texts
 from bot.config import settings
@@ -22,8 +22,14 @@ COMMANDS = [
     BotCommand(command="mavzu", description="Mavzu boʻyicha test"),
     BotCommand(command="xatolar", description="Xatolar ustida ishlash"),
     BotCommand(command="natijalar", description="Natijalarim"),
+    BotCommand(command="fan", description="Fanni tanlash"),
     BotCommand(command="stop", description="Testni toʻxtatish"),
     BotCommand(command="help", description="Yordam"),
+]
+
+ADMIN_COMMANDS = COMMANDS + [
+    BotCommand(command="admin", description="Admin panel"),
+    BotCommand(command="user", description="Foydalanuvchini topish: /user ID"),
 ]
 
 
@@ -52,6 +58,11 @@ async def setup_bot_profile(bot: Bot) -> None:
     """Buyruqlar, nom va tavsifni Telegram'da yangilaydi (eski sotuvchi bot matnlari oʻrniga)."""
     try:
         await bot.set_my_commands(COMMANDS)
+        for admin_id in settings.ADMIN_IDS:
+            try:
+                await bot.set_my_commands(ADMIN_COMMANDS, scope=BotCommandScopeChat(chat_id=admin_id))
+            except Exception as exc:  # admin hali botga /start bosmagan
+                logger.warning("Admin buyruqlari oʻrnatilmadi (%s): %s", admin_id, exc)
         me = await bot.get_me()
         if me.first_name != texts.BOT_NAME:
             await bot.set_my_name(name=texts.BOT_NAME)
