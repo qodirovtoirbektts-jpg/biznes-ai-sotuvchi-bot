@@ -1,26 +1,5 @@
 from bot.database.base import Base
-from bot.database.models import (
-    User,
-    Category,
-    Product,
-    CartItem,
-    Order,
-    OrderItem,
-    StoreSetting,
-)
-from bot.database.session import engine, async_session_maker, init_db, get_session
+from bot.database.models import Mistake, QuizResult, User
+from bot.database.session import async_session_maker, engine, init_db
 
-__all__ = [
-    "Base",
-    "User",
-    "Category",
-    "Product",
-    "CartItem",
-    "Order",
-    "OrderItem",
-    "StoreSetting",
-    "engine",
-    "async_session_maker",
-    "init_db",
-    "get_session",
-]
+__all__ = ["Base", "User", "QuizResult", "Mistake", "engine", "async_session_maker", "init_db"]

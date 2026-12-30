@@ -1,5 +1,6 @@
 services:
   - type: web
+    # nom avvalgidek qoldirildi — Render'dagi mavjud servis shu nom bilan bogʻlangan
     name: biznes-ai-sotuvchi-bot
     runtime: python
     plan: free
@@ -16,13 +17,5 @@ services:
         sync: false
       - key: ADMIN_IDS
         sync: false
-      - key: GEMINI_API_KEY
-        value: ""
-      - key: STORE_NAME
-        value: Biznes AI Do'koni
-      - key: STORE_DESCRIPTION
-        value: Universal internet do'koni va professional xizmatlar markazi
-      - key: STORE_PHONE
-        value: "+998901234567"
-      - key: DELIVERY_PRICE
-        value: "20000"
+      - key: QUESTION_TIME
+        value: "0"

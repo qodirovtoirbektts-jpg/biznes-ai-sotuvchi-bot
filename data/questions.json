@@ -1,0 +1,5852 @@
+[
+ {
+  "id": 1,
+  "topic": "To‘plamlar",
+  "level": 2,
+  "q": "Bu yerda ℕ = {1,2,3,…} — natural sonlar toʻplami. Bu yerda ℤ — butun sonlar toʻplami. Qaysi toʻplam chekli?",
+  "options": [
+   "{1,3,5,7}",
+   "ℕ",
+   "{2,4,6,…}",
+   "ℤ"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 2,
+  "topic": "To‘plamlar",
+  "level": 2,
+  "q": "Boʻsh toʻplamning belgisi qaysinisi?",
+  "options": [
+   "⌀",
+   "{1}",
+   "{⌀}",
+   "{0}"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 3,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Quyidagilardan qaysinisi matematik mulohaza hisoblanmaydi?",
+  "options": [
+   "5 < 2",
+   "7+2 = 9",
+   "Sinf eshigini yoping.",
+   "13 tub son"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 4,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Qaysi yozuv “a A ga tegishli emas” degani?",
+  "options": [
+   "A ⊆ a",
+   "a ⊆ A",
+   "a ∈ A",
+   "a ∉ A"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 5,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Har qanday toʻplam tarkibida yotadigan qism toʻplam qaysinisi?",
+  "options": [
+   "{⌀,0}",
+   "⌀",
+   "{1}",
+   "{0}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 6,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "“Kamida bitta mavjud” iborasiga mos belgi qaysinisi?",
+  "options": [
+   "⌀",
+   "∉",
+   "∀",
+   "∃"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 7,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {a,b,c} toʻplam nechta elementga ega?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 8,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Qaysi toʻplam cheksiz?",
+  "options": [
+   "{1,2,3}",
+   "⌀",
+   "{2,4,6,…}",
+   "{0}"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 9,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Qaysi juftlik teng toʻplamlarni ifodalaydi?",
+  "options": [
+   "{a,b} = {a}",
+   "{a,b} = ⌀",
+   "{a,b} = {b}",
+   "{a,b} = {b,a}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 10,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Boʻsh toʻplamning elementlari soni nechta?",
+  "options": [
+   "3",
+   "1",
+   "2",
+   "0"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 11,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Qaysi tenglik toʻgʻri?",
+  "options": [
+   "{2,5} = {2}",
+   "{2,5} = {5}",
+   "{2,5} = ⌀",
+   "{2,2,5} = {2,5}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 12,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Qaysi ifoda A = {2,4,6} toʻplamida rost?",
+  "options": [
+   "7 ∈ A",
+   "5 ∈ A",
+   "4 ∈ A",
+   "1 ∈ A"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 13,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda |S| — S chekli toʻplamining elementlari soni. Bu yerda ℤ — butun sonlar toʻplami. A = {x ∈ ℤ: 3 < x < 10} uchun |A| ni toping.",
+  "options": [
+   "6",
+   "7",
+   "5",
+   "8"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 14,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Toʻplamda bir xil element takror yozilsa, elementlar soni qanday oʻzgaradi?",
+  "options": [
+   "Bittaga ortadi",
+   "Oʻzgarmaydi",
+   "Ikkiga ortadi",
+   "Ikki baravar ortadi"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 15,
+  "topic": "To‘plamlar",
+  "level": 3,
+  "q": "A = {1,2,3,4,5} toʻplamning 1 soni qatnashadigan, ammo 2 soni qatnashmaydigan qism toʻplamlari nechta?",
+  "options": [
+   "8",
+   "4",
+   "16",
+   "12"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 16,
+  "topic": "To‘plamlar",
+  "level": 2,
+  "q": "a ∣ b yozuvi b soni a ga qoldiqsiz boʻlinishini bildiradi. Bu yerda ℕ = {1,2,3,…} — natural sonlar toʻplami. A = {x ∈ ℕ: 1 ≤ x ≤ 5, 3 ∣ x} ni roʻyxat orqali yozing.",
+  "options": [
+   "{3,6}",
+   "{1,2,3,4,5}",
+   "{1,3}",
+   "{3}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 17,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda ℕ = {1,2,3,…} — natural sonlar toʻplami. Quyidagi toʻplamlardan qaysinisi cheksiz?",
+  "options": [
+   "⌀",
+   "{1,2,3}",
+   "{0}",
+   "ℕ"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 18,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Qaysi yozuvda aynan ikkita turli element mavjud?",
+  "options": [
+   "{a,b,c}",
+   "⌀",
+   "{a,a,b}",
+   "{a}"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 19,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Agar A = {1,3,5} boʻlsa, qaysi son A ga tegishli?",
+  "options": [
+   "6",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 20,
+  "topic": "To‘plamlar",
+  "level": 2,
+  "q": "A = {x² : x ∈ {1,…,5}} toʻplamni aniqlang.",
+  "options": [
+   "{1,2,3,4,5}",
+   "{1,4,9,16,25}",
+   "{1,4,9,16}",
+   "{0,1,4,9,16,25}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 21,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda ℕ = {1,2,3,…} — natural sonlar toʻplami. Qaysi ifoda boʻsh toʻplamni bildiradi?",
+  "options": [
+   "{x ∈ ℕ: 2 < x < 4}",
+   "{x ∈ ℕ: 2 < x < 3}",
+   "{0}",
+   "{1}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 22,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Toʻplamning elementlari qaysi qavs ichida yoziladi?",
+  "options": [
+   "Kvadrat qavslar",
+   "Figurali qavslar",
+   "Modul belgisi",
+   "Yumaloq qavslar"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 23,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Quyidagi toʻplamlardan qaysinisi bir elementli?",
+  "options": [
+   "{1,2}",
+   "{⌀}",
+   "{1,2,3}",
+   "⌀"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 24,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bir elementli toʻplamning xos qism toʻplami qaysinisi?",
+  "options": [
+   "{⌀,a}",
+   "⌀",
+   "{a}",
+   "{{a}}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 25,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda 𝒫(A) — A ning barcha qism toʻplamlari toʻplami. Agar A = ⌀ boʻlsa, 𝒫(A) nima?",
+  "options": [
+   "{{0}}",
+   "{⌀}",
+   "{0}",
+   "⌀"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 26,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Qaysi shart A = B uchun zarur va yetarli?",
+  "options": [
+   "A ⊆ B",
+   "A∩B = ⌀",
+   "A∪B = ⌀",
+   "A ⊆ B ∧ B ⊆ A"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 27,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda |S| — S chekli toʻplamining elementlari soni. Bu yerda 𝒫(A) — A ning barcha qism toʻplamlari toʻplami. |𝒫(A)| = 4 boʻlsa, |A| ni toping.",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 28,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Ikki toʻplamning kesishmasi qaysi belgi bilan yoziladi?",
+  "options": [
+   "⇒",
+   "∪",
+   "∩",
+   "\\"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 29,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Ikki toʻplamning birlashmasini bildiruvchi belgi qaysinisi?",
+  "options": [
+   "∩",
+   "⊆",
+   "∪",
+   "∈"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 30,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {2,3,5,6,7}, B = {1,2,4,7} boʻlsin. B\\A ni toping.",
+  "options": [
+   "{1,4}",
+   "{1,2,3,4,5,6,7}",
+   "{2,7}",
+   "{3,5,6}"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 31,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {1,2,5}, B = {2,5} boʻlsin. A\\B ni aniqlang.",
+  "options": [
+   "{2,5}",
+   "{1}",
+   "⌀",
+   "{1,2,5}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 32,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda |S| — S chekli toʻplamining elementlari soni. |A∪B| = 16, |A| = 11, |B| = 13 boʻlsa, |A∩B| ni toping.",
+  "options": [
+   "8",
+   "9",
+   "10",
+   "24"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 33,
+  "topic": "To‘plamlar",
+  "level": 3,
+  "q": "A = {1,2,3,4}, B = {3,4,5}, C = {2,5} boʻlsin. (A∪B)\\(A∩C) ni toping.",
+  "options": [
+   "{1,2,3,4,5}",
+   "{1,3,4,5}",
+   "{1,3,4}",
+   "{2}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 34,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {2,6,7,8}, B = {2,4,6,7,8} boʻlsin. A∩B ni toping.",
+  "options": [
+   "⌀",
+   "{4}",
+   "{2,4,6,7,8}",
+   "{2,6,7,8}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 35,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {1,2,3}, B = {2,7} boʻlsin. A∩B ni aniqlang.",
+  "options": [
+   "{2}",
+   "{1,2,3,7}",
+   "{7}",
+   "{1,3}"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 36,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {3,6,7,9}, B = {1,2,4,5,8} boʻlsin. A∩B ni toping.",
+  "options": [
+   "{3,6,7,9}",
+   "{1,2,4,5,8}",
+   "⌀",
+   "{1,2,3,4,5,6,7,8,9}"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 37,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda |S| — S chekli toʻplamining elementlari soni. |A∪B| = 21, |A| = 15, |A∩B| = 2 boʻlsa, |B| ni toping.",
+  "options": [
+   "10",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 38,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Ikki A yoki B toʻplamdan kamida bittasiga tegishli elementlar toʻplamini qaysi ifoda bildiradi?",
+  "options": [
+   "A∪B",
+   "A∩B",
+   "B\\A",
+   "A\\B"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 39,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {2,3,4}, B = {1,3,4,5,7} boʻlsin. B\\A ni toping.",
+  "options": [
+   "{2}",
+   "{1,2,3,4,5,7}",
+   "{1,5,7}",
+   "{3,4}"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 40,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {1,2,4,6,8,9}, B = {2,4,6,9} boʻlsin. A∪B ni toping.",
+  "options": [
+   "{2,4,6,9}",
+   "{1,8}",
+   "⌀",
+   "{1,2,4,6,8,9}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 41,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda |S| — S chekli toʻplamining elementlari soni. |A∪B| = 19, |A| = 11, |B| = 9 boʻlsa, |A∩B| ni toping.",
+  "options": [
+   "1",
+   "2",
+   "20",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 42,
+  "topic": "To‘plamlar",
+  "level": 2,
+  "q": "A = {1,2,3,4,6,9}, B = {1,2,4,5,6,8}, C = {7,8,9} boʻlsin. A∩(B∪C) ni toping.",
+  "options": [
+   "{8,9}",
+   "{1,2,4,6,9}",
+   "{1,2,3,4,5,6,7,8,9}",
+   "{1,2,4,6,7,8,9}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 43,
+  "topic": "To‘plamlar",
+  "level": 2,
+  "q": "Universal toʻplam U = {1,2,3,4,5,6,7,8}, A = {3,4,5,6,7}. A ning U dagi toʻldiruvchisini toping.",
+  "options": [
+   "{1,2,3,4,5,6,7,8}",
+   "{2,8}",
+   "{1,2,8}",
+   "{3,4,5,6,7}"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 44,
+  "topic": "To‘plamlar",
+  "level": 2,
+  "q": "A = {2,4,5,7,8,9}, B = {1,4,6,7,9}, C = {2,5,9} boʻlsin. A∩(B∪C) ni toping.",
+  "options": [
+   "{1,2,4,5,6,7,8,9}",
+   "{2,5,9}",
+   "{9}",
+   "{2,4,5,7,9}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 45,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Ikki A va B toʻplam berilgan. A ga tegishli boʻlib, B ga tegishli boʻlmagan elementlardan iborat toʻplamni qaysi ifoda bildiradi?",
+  "options": [
+   "B\\A",
+   "A∩B",
+   "A\\B",
+   "A∪B"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 46,
+  "topic": "To‘plamlar",
+  "level": 2,
+  "q": "A = {1,4,6,9}, B = {4,5,8,9}, C = {4,6,8} boʻlsin. (A\\B)∩C ni hisoblang.",
+  "options": [
+   "{1,6,9}",
+   "{4,5,6,8,9}",
+   "{6}",
+   "{1}"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 47,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {1,2,3} va B = {2,3} boʻlsa, qaysi munosabat toʻgʻri?",
+  "options": [
+   "A ⊆ B",
+   "A = B",
+   "A∩B = ⌀",
+   "B ⊆ A"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 48,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Quyidagi tenglikdagi boʻsh joyni toʻldiring: A∪(A∩B) = ?.",
+  "options": [
+   "A",
+   "B",
+   "U",
+   "⌀"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 49,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Quyidagi tenglikdagi boʻsh joyni toʻldiring: A∪⌀ = ?.",
+  "options": [
+   "U",
+   "⌀",
+   "A",
+   "B"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 50,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "X ⊆ Y yozuvi X toʻplam Y ning qism toʻplami ekanini bildiradi. Bu yerda U — universal toʻplam; Xᶜ = U\\X (X ⊆ U) — X ning U dagi toʻldiruvchisi. Xususan, Aᶜ = U\\A. Quyidagi tenglikdagi boʻsh joyni toʻldiring: A∩B = ?.",
+  "options": [
+   "Aᶜ∪Bᶜ",
+   "A∪B",
+   "A∪C",
+   "B∩A"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 51,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "X ⊆ Y yozuvi X toʻplam Y ning qism toʻplami ekanini bildiradi. Bu yerda U — universal toʻplam; Xᶜ = U\\X (X ⊆ U) — X ning U dagi toʻldiruvchisi. Xususan, Aᶜ = U\\A. Agar A ⊆ U boʻlsa, (Aᶜ)ᶜ nimaga teng?",
+  "options": [
+   "A",
+   "Aᶜ",
+   "U",
+   "⌀"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 52,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A∩(B∪C) ifodaga teng kuchli boʻlgan ifodani aniqlang.",
+  "options": [
+   "(A∪B)∩C",
+   "(A∪B)∪C",
+   "A∪(B∩C)",
+   "(A∩B)∪(A∩C)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 53,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {4,5,7}, B = {1,2,3} boʻlsin. A∪(A∩B) nimaga teng?",
+  "options": [
+   "⌀",
+   "{4,5,7}",
+   "{1,2,3,4,5,7}",
+   "{1,2,3}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 54,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "(a,b) = (4,6) boʻlsa, b nechaga teng?",
+  "options": [
+   "6",
+   "4",
+   "10",
+   "2"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 55,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda X×Y = {(x,y) : x ∈ X, y ∈ Y} — toʻplamlarning Dekart koʻpaytmasi. A = {1,2,3}, B = {4,5,6,7}. Qaysi juftlik A×B ga tegishli?",
+  "options": [
+   "(6,3)",
+   "(3,8)",
+   "(4,6)",
+   "(3,6)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 56,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {1,2,3}, B = {2,4} boʻlsin. A∩B ni aniqlang.",
+  "options": [
+   "{1,3}",
+   "{2}",
+   "{4}",
+   "{1,2,3,4}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 57,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {1,6,7,8}, B = {2,8,9} boʻlsin. A∩B ni toping.",
+  "options": [
+   "{2,9}",
+   "{8}",
+   "{1,6,7}",
+   "{1,2,6,7,8,9}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 58,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "Bu yerda |S| — S chekli toʻplamining elementlari soni. |A∪B| = 16, |A| = 12, |A∩B| = 9 boʻlsa, |B| ni toping.",
+  "options": [
+   "22",
+   "12",
+   "13",
+   "14"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 59,
+  "topic": "To‘plamlar",
+  "level": 1,
+  "q": "A = {2,5,7,8,9}, B = {1,2,5,6,9} boʻlsin. B\\A ni toping.",
+  "options": [
+   "{1,6}",
+   "{7,8}",
+   "{1,2,5,6,7,8,9}",
+   "{2,5,9}"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 60,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "A = {1,2,3} va f(x) = x+1 boʻlsin. f(2) ni aniqlang.",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 61,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f akslantirish {(1,2), (2,3), (3,4)} tartiblangan juftliklar bilan berilgan. f(1) ni toping.",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 62,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "A = {1,2,3} va f(x) = x+3 boʻlsin. f(2) ni aniqlang.",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "7"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 63,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "Agar f : A → B boʻlsa, f(A) nimani bildiradi?",
+  "options": [
+   "Tartiblangan juftlikni",
+   "Aniqlanish sohasini",
+   "Har doim boʻsh toʻplamni",
+   "Obrazlar toʻplamini"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 64,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "Bu yerda f⁻¹(Y) = {x : f(x) ∈ Y} — Y toʻplamning f akslantirishdagi asli (proobrazi). f(x) = 5−x, X = {1,2,3,4,5}. f⁻¹({0}) ni toping.",
+  "options": [
+   "{5}",
+   "{0}",
+   "⌀",
+   "{6}"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 65,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "Agar f : A → B boʻlsa, A nimani bildiradi?",
+  "options": [
+   "Funksiya grafigining balandligini",
+   "Aniqlanish sohasini",
+   "Obrazlar toʻplamini",
+   "Toʻldiruvchi toʻplamni"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 66,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f akslantirish {(1,1), (2,2), (3,3)} tartiblangan juftliklar bilan berilgan. f(3) ni toping.",
+  "options": [
+   "2",
+   "3",
+   "1",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 67,
+  "topic": "Akslantirishlar",
+  "level": 2,
+  "q": "Bu yerda f(S) = {f(x) : x ∈ S} — S toʻplamning akslantirishdagi obrazi. Bu yerda ℤ — butun sonlar toʻplami. f : {1,2,3} → ℤ, f(x) = x+1 boʻlsin. f({1,3}) obrazini toping.",
+  "options": [
+   "{2,3}",
+   "{2,4}",
+   "{1,3}",
+   "{3,4}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 68,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "A = {1,2,3} va f(x) = x+2 boʻlsin. f(1) ni aniqlang.",
+  "options": [
+   "2",
+   "3",
+   "5",
+   "4"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 69,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f akslantirish {(1,3), (2,4), (3,5)} tartiblangan juftliklar bilan berilgan. f(1) ni toping.",
+  "options": [
+   "5",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 70,
+  "topic": "Akslantirishlar",
+  "level": 3,
+  "q": "f : {1,2,3,4} → {a,b,c,d} akslantirishda f(1) = a, f(2) = b, f(3) = c, f(4) = a boʻlsa, qaysi xulosa toʻgʻri?",
+  "options": [
+   "Inyektiv va syuryektiv",
+   "Faqat syuryektiv",
+   "Inyektiv ham emas, syuryektiv ham emas",
+   "Faqat inyektiv"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 71,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "Bu yerda f⁻¹(Y) = {x : f(x) ∈ Y} — Y toʻplamning f akslantirishdagi asli (proobrazi). f(x) = x+2 boʻlsa, f⁻¹({6}) ni toping.",
+  "options": [
+   "⌀",
+   "{6}",
+   "{4}",
+   "{5}"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 72,
+  "topic": "Akslantirishlar",
+  "level": 2,
+  "q": "Bu yerda f⁻¹(Y) = {x : f(x) ∈ Y} — Y toʻplamning f akslantirishdagi asli (proobrazi). Bu yerda ℤ — butun sonlar toʻplami. f: {1,2,3} → ℤ, f(x) = x+2 boʻlsin. f⁻¹({3}) ni aniqlang.",
+  "options": [
+   "{3}",
+   "{2}",
+   "{1}",
+   "⌀"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 73,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "Bu yerda f⁻¹(Y) = {x : f(x) ∈ Y} — Y toʻplamning f akslantirishdagi asli (proobrazi). f(x) = x+2 boʻlsa, f⁻¹({5}) ni toping.",
+  "options": [
+   "{5}",
+   "⌀",
+   "{4}",
+   "{3}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 74,
+  "topic": "Akslantirishlar",
+  "level": 2,
+  "q": "Bu yerda f(S) = {f(x) : x ∈ S} — S toʻplamning akslantirishdagi obrazi. f(1) = 2, f(2) = 4, f(3) = 6 boʻlsa, f({1,3}) obrazini toping.",
+  "options": [
+   "{1,3}",
+   "{4,6}",
+   "{2,4}",
+   "{2,6}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 75,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f(x) = x² boʻlsa, f(2) ni toping.",
+  "options": [
+   "6",
+   "2",
+   "4",
+   "5"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 76,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f(x) = 3x−1. f(1) ni hisoblang.",
+  "options": [
+   "2",
+   "1",
+   "5",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 77,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f(x) = x+4 va x = 2 boʻlsa, f(x) nimaga teng?",
+  "options": [
+   "7",
+   "6",
+   "8",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 78,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f(x) = x² boʻlsa, f(3) ni toping.",
+  "options": [
+   "12",
+   "3",
+   "9",
+   "10"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 79,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f akslantirish {(1,4), (2,5), (3,6)} tartiblangan juftliklar bilan berilgan. f(2) ni toping.",
+  "options": [
+   "1",
+   "4",
+   "6",
+   "5"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 80,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "Bu yerda f⁻¹(Y) = {x : f(x) ∈ Y} — Y toʻplamning f akslantirishdagi asli (proobrazi). f(x) = x+2 boʻlsa, f⁻¹({7}) ni toping.",
+  "options": [
+   "{7}",
+   "{6}",
+   "⌀",
+   "{5}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 81,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f(x) = 3x−1. f(2) ni hisoblang.",
+  "options": [
+   "4",
+   "8",
+   "6",
+   "5"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 82,
+  "topic": "Akslantirishlar",
+  "level": 2,
+  "q": "Bu yerda (g∘f)(x) = g(f(x)) — avval f, keyin g akslantirishni qoʻllash. f(x) = 2x+1 va g(x) = x² boʻlsa, (g∘f)(2) ni hisoblang.",
+  "options": [
+   "25",
+   "11",
+   "17",
+   "9"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 83,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "Bu yerda f⁻¹(Y) = {x : f(x) ∈ Y} — Y toʻplamning f akslantirishdagi asli (proobrazi). f(x) = 5−x, X = {1,2,3}. f⁻¹({4}) ni toping.",
+  "options": [
+   "⌀",
+   "{2}",
+   "{1}",
+   "{4}"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 84,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f(x) = x² boʻlsa, f(5) ni toping.",
+  "options": [
+   "30",
+   "25",
+   "26",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 85,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "Bu yerda f(S) = {f(x) : x ∈ S} — S toʻplamning akslantirishdagi obrazi. Bu yerda ℤ — butun sonlar toʻplami. f : {1,2,3} → ℤ, f(x) = x+2 boʻlsin. f({1,2}) ni toping.",
+  "options": [
+   "{4,5}",
+   "{2,3}",
+   "{3,4}",
+   "{1,2}"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 86,
+  "topic": "Akslantirishlar",
+  "level": 1,
+  "q": "f(x) = x² boʻlsa, f(4) ni toping.",
+  "options": [
+   "17",
+   "20",
+   "4",
+   "16"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 87,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Munosabatda (a,b) ∈ R juftlik a dan b ga yoʻnalgan strelka sifatida tushuniladi. R = {(1,2),(1,3),(2,2),(2,3)}. 1 elementga kiruvchi strelkalar soni nechta?",
+  "options": [
+   "1",
+   "2",
+   "0",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 88,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Munosabatda (a,b) ∈ R juftlik a dan b ga yoʻnalgan strelka sifatida tushuniladi. R = {(1,1),(2,1),(3,1)}. 3 elementga kiruvchi strelkalar soni nechta?",
+  "options": [
+   "2",
+   "1",
+   "0",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 89,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Munosabatda (a,b) ∈ R juftlik a dan b ga yoʻnalgan strelka sifatida tushuniladi. R = {(2,1),(2,2),(2,3)}. 1 elementdan chiquvchi strelkalar soni nechta?",
+  "options": [
+   "1",
+   "4",
+   "0",
+   "2"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 90,
+  "topic": "Munosabatlar",
+  "level": 2,
+  "q": "Refleksiv munosabatda qaysi juftliklar albatta mavjud boʻladi?",
+  "options": [
+   "(a,b) ∈ R ⇒ (b,a) ∈ R",
+   "(a,a) ∈ R (a ∈ A)",
+   "(a,b) ∉ R",
+   "R = ⌀"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 91,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Tranzitivlikka mos shartni toping.",
+  "options": [
+   "(a,a) ∈ R",
+   "(a,b) ∈ R ⇒ (b,a) ∈ R",
+   "(a,b),(b,c) ∈ R ⇒ (a,c) ∈ R",
+   "(a,b) ∈ R ⇒ a = b"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 92,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Simmetriklik qaysi shart bilan ifodalanadi?",
+  "options": [
+   "(a,a) ∈ R",
+   "(a,b) ∈ R ⇒ (b,c) ∈ R",
+   "(a,b) ∈ R ⇒ a = b",
+   "(a,b) ∈ R ⇒ (b,a) ∈ R"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 93,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Antisimmetriklikka mos shartni toping.",
+  "options": [
+   "(a,b) ∈ R ⇒ a ≠ b",
+   "(a,b),(b,a) ∈ R ⇒ a = b",
+   "(a,a) ∈ R",
+   "(a,b) ∈ R ⇒ (b,a) ∈ R"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 94,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "A = {1,…,2} toʻplamdagi R = {(1,1), (1,2), (2,2)} munosabat nechta tartiblangan juftlikdan iborat?",
+  "options": [
+   "1",
+   "2",
+   "0",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 95,
+  "topic": "Munosabatlar",
+  "level": 2,
+  "q": "A = {1,2,3}, R = {(1,2),(1,3),(2,1),(2,3),(3,1),(3,2)} boʻlsin. R refleksiv munosabatmi?",
+  "options": [
+   "Ha",
+   "Buni bilib boʻlmaydi",
+   "Yoʻq",
+   "Faqat A = ⌀ da"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 96,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "A = {1,2}, R = {(1,1),(1,2),(2,2)} boʻlsin. R antisimmetrik munosabatmi?",
+  "options": [
+   "Yoʻq",
+   "Faqat A = ⌀ da",
+   "Ha",
+   "Buni bilib boʻlmaydi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 97,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "A = {1,2}, R = {(1,2)} boʻlsin. R refleksiv munosabatmi?",
+  "options": [
+   "Faqat A = ⌀ da",
+   "Buni bilib boʻlmaydi",
+   "Ha",
+   "Yoʻq"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 98,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "A = {1,2} da R = {(1,1),(2,2)}. Qaysi juftlik R ga tegishli?",
+  "options": [
+   "(2,2)",
+   "(1,3)",
+   "(2,1)",
+   "(1,2)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 99,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "A = {1,2,3}, R = {(1,3),(2,2),(3,1)} boʻlsin. R simmetrik munosabatmi?",
+  "options": [
+   "Buni bilib boʻlmaydi",
+   "Ha",
+   "Faqat A = ⌀ da",
+   "Yoʻq"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 100,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "A = {1,2}, R = {(1,2),(2,1)} boʻlsin. R antisimmetrik munosabatmi?",
+  "options": [
+   "Buni bilib boʻlmaydi",
+   "Faqat A = ⌀ da",
+   "Ha",
+   "Yoʻq"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 101,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "A = {1,2}, R = {(1,1),(2,1),(2,2)} boʻlsin. R tranzitiv munosabatmi?",
+  "options": [
+   "Faqat A = ⌀ da",
+   "Yoʻq",
+   "Ha",
+   "Buni bilib boʻlmaydi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 102,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "R = {(1,2),(2,1)} munosabatda qaysi juftlik simmetriklikni koʻrsatadi?",
+  "options": [
+   "(2,2)",
+   "(1,1)",
+   "(2,3)",
+   "(2,1)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 103,
+  "topic": "Munosabatlar",
+  "level": 2,
+  "q": "A = {1,2,3}, R = {(1,1),(1,2),(1,3),(2,2),(2,3),(3,3)} boʻlsin. R tranzitiv munosabatmi?",
+  "options": [
+   "Faqat A = ⌀ da",
+   "Yoʻq",
+   "Ha",
+   "Buni bilib boʻlmaydi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 104,
+  "topic": "Munosabatlar",
+  "level": 3,
+  "q": "A = {1,2,3} da R = {(1,1),(2,2),(3,3),(1,2),(2,1),(2,3),(3,2)} munosabat berilgan. Uning qaysi xossalari bajariladi?",
+  "options": [
+   "Refleksiv va tranzitiv, lekin simmetrik emas",
+   "Faqat tranzitiv",
+   "Refleksiv va simmetrik, lekin tranzitiv emas",
+   "Refleksiv ham emas, simmetrik ham emas"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 105,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "A = {1,2,3}, R = {(1,1),(1,2),(2,3),(3,1)} boʻlsin. R antisimmetrik munosabatmi?",
+  "options": [
+   "Ha",
+   "Buni bilib boʻlmaydi",
+   "Yoʻq",
+   "Faqat A = ⌀ da"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 106,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "A = {1,2,3}, R = {(1,1),(1,3),(2,2),(3,1),(3,3)} boʻlsin. R tranzitiv munosabatmi?",
+  "options": [
+   "Faqat A = ⌀ da",
+   "Yoʻq",
+   "Buni bilib boʻlmaydi",
+   "Ha"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 107,
+  "topic": "Munosabatlar",
+  "level": 2,
+  "q": "A = {1,2,3}, R = {(1,1),(1,2),(1,3),(2,3),(3,3)} boʻlsin. R antisimmetrik munosabatmi?",
+  "options": [
+   "Faqat A = ⌀ da",
+   "Buni bilib boʻlmaydi",
+   "Ha",
+   "Yoʻq"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 108,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Simmetrik munosabatga misolni aniqlang.",
+  "options": [
+   "{(2,1),(1,3)}",
+   "{(1,2),(2,1)}",
+   "{(1,2),(2,3)}",
+   "{(1,2)}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 109,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Qaysi holatda munosabat antisimmetrik boʻlishi mumkin?",
+  "options": [
+   "R = {(1,3),(3,1)}",
+   "R = {(1,2)}",
+   "R = {(1,2),(2,1)}",
+   "R = {(2,3),(3,2)}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 110,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Qisman tartib munosabati qaysi xossalarga ega?",
+  "options": [
+   "Simmetrik va tranzitiv",
+   "Refleksiv, antisimmetrik va tranzitiv",
+   "Faqat simmetrik",
+   "Refleksiv va simmetrik"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 111,
+  "topic": "Munosabatlar",
+  "level": 2,
+  "q": "Bu yerda [a] — a elementning ekvivalentlik sinfi, yaʼni a ga ekvivalent elementlar toʻplami. A = {1,2,3,4} juft-toqlik boʻyicha sinflarga boʻlingan. [2] sinfni aniqlang.",
+  "options": [
+   "{2,3}",
+   "{2,4}",
+   "{1,4}",
+   "{1,3}"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 112,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "aRb yozuvi (a,b) ∈ R ekanini bildiradi. Ixtiyoriy a ∈ A uchun aRa sharti qaysi xossani ifodalaydi?",
+  "options": [
+   "Antisimmetriklik",
+   "Tranzitivlik",
+   "Refleksivlik",
+   "Simmetriklik"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 113,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Bu yerda [a] — a elementning ekvivalentlik sinfi, yaʼni a ga ekvivalent elementlar toʻplami. Natural sonlarda = munosabati uchun [3] sinfi qaysinisi?",
+  "options": [
+   "⌀",
+   "{2,3}",
+   "{1,3}",
+   "{3}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 114,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Ekvivalentlik sinfining [a] belgilanishi nimani bildiradi?",
+  "options": [
+   "a ning boʻluvchilari toʻplamini",
+   "Barcha juftliklarning sonini",
+   "a dan katta elementlar toʻplamini",
+   "a ga ekvivalent elementlar toʻplamini"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 115,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Natural sonlarda boʻlinuvchanlik munosabati qaysi turga misol?",
+  "options": [
+   "Simmetriklik",
+   "Qisman tartib",
+   "Ekvivalentlik",
+   "Refleksiv boʻlmagan munosabat"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 116,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "{1,2,3,6} da 6 ning boʻluvchilari qaysilar?",
+  "options": [
+   "{3,6}",
+   "{1,6}",
+   "{2,3}",
+   "{1,2,3,6}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 117,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Qaysi munosabat simmetrik, ammo antisimmetrik emas?",
+  "options": [
+   "{(1,2)}",
+   "⌀",
+   "{(1,1)}",
+   "{(1,2),(2,1)}"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 118,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Tenglik munosabatida har qanday ekvivalentlik sinfi necha elementdan iborat?",
+  "options": [
+   "0",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 119,
+  "topic": "Munosabatlar",
+  "level": 1,
+  "q": "Qisman tartib munosabati simmetrik boʻlishi shartmi?",
+  "options": [
+   "Ha",
+   "Faqat ikki elementda",
+   "Faqat boʻsh toʻplamda",
+   "Yoʻq"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 120,
+  "topic": "Mulohazalar mantiqi",
+  "level": 2,
+  "q": "Konʼyunksiya qanday mantiqiy amal?",
+  "options": [
+   "Kamida bittasi rost boʻlsa rost boʻladigan amal",
+   "Ikki mulohaza rost boʻlgandagina rost boʻladigan amal",
+   "Mulohazaning inkorini oladigan amal",
+   "Faqat ikkala mulohaza yolgʻon boʻlsa rost boʻladigan amal"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 121,
+  "topic": "Mulohazalar mantiqi",
+  "level": 2,
+  "q": "Dizʼyunksiya qachon rost boʻladi?",
+  "options": [
+   "Faqat ikkala mulohaza yolgʻon boʻlganda",
+   "Kamida bitta mulohaza rost boʻlganda",
+   "Faqat birinchi mulohaza yolgʻon boʻlganda",
+   "Faqat ikkala mulohaza rost boʻlganda"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 122,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Inkor amali ¬A qanday qiymat oladi?",
+  "options": [
+   "A bilan bir xil qiymat",
+   "Doimo 1 qiymat",
+   "Doimo 0 qiymat",
+   "A ning rostlik qiymatiga teskari qiymat"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 123,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Implikatsiya A ⇒ B qachon yolgʻon boʻladi?",
+  "options": [
+   "A = 1, B = 1 boʻlganda",
+   "A = 1, B = 0 boʻlganda",
+   "A = 0, B = 0 boʻlganda",
+   "A = 0, B = 1 boʻlganda"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 124,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Ekvivalentlik A ⇔ B qachon rost boʻladi?",
+  "options": [
+   "Faqat A = 1, B = 0 boʻlganda",
+   "A va B ning rostlik qiymatlari teng boʻlganda",
+   "Faqat A = 0, B = 1 boʻlganda",
+   "Qiymatlar turlicha boʻlganda"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 125,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mulohazaning rostlik qiymatlari qanday belgilanadi?",
+  "options": [
+   "−1 va 1",
+   "0 va 1",
+   "2 va 3",
+   "1 va 2"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 126,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "“A yoki B rost” jumlasining mantiqiy ifodasi qaysinisi?",
+  "options": [
+   "¬B",
+   "A∨B",
+   "A ⇔ B",
+   "A∧B"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 127,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "“Agar A boʻlsa, u holda B” jumlasining belgisi qaysinisi?",
+  "options": [
+   "A ⇒ B",
+   "A∧B",
+   "A ⇔ B",
+   "A∨B"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 128,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "“A va B teng rostlik qiymatiga ega” degan shart qaysi formula bilan yoziladi?",
+  "options": [
+   "A ⇒ B",
+   "¬A",
+   "A∨B",
+   "A ⇔ B"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 129,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ¬ — inkor. Agar A = 1 boʻlsa, ¬A ning qiymati nechaga teng? Bunda, G = A qiymatini koʻrsating. Natijalarni (F,G) koʻrinishida yozing.",
+  "options": [
+   "(0,1)",
+   "(0,0)",
+   "(1,1)",
+   "(1,0)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 130,
+  "topic": "Mulohazalar mantiqi",
+  "level": 2,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ∧ — «va», ∨ — «yoki». A = 1 va B = 1 boʻlsa, A∧B ning qiymatini hamda G = A∨B qiymatini shu tartibda aniqlang. Bu yerda F — A∧B ifodaning qiymati; natijalarni (F,G) koʻrinishida yozing.",
+  "options": [
+   "(1,1)",
+   "(1,0)",
+   "(0,1)",
+   "(0,0)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 131,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ∨ — «yoki». A = 0 va B = 1 boʻlsa, A∨B ning qiymatini hamda G = A∨B qiymatini shu tartibda aniqlang. Bu yerda F — A∨B ifodaning qiymati; natijalarni (F,G) koʻrinishida yozing.",
+  "options": [
+   "(1,0)",
+   "(0,0)",
+   "(0,1)",
+   "(1,1)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 132,
+  "topic": "Mulohazalar mantiqi",
+  "level": 2,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ∨ — «yoki», ⇒ — implikatsiya. A = 0 va B = 1 boʻlsa, A ⇒ B ning qiymatini hamda G = A∨B qiymatini shu tartibda aniqlang. Bu yerda F — A ⇒ B ifodaning qiymati; natijalarni (F,G) koʻrinishida yozing.",
+  "options": [
+   "(0,1)",
+   "(0,0)",
+   "(1,1)",
+   "(1,0)"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 133,
+  "topic": "Mulohazalar mantiqi",
+  "level": 3,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ⇒ — implikatsiya. (P ⇒ Q)∧(P ⇒ ¬Q) formulani soddalashtiring.",
+  "options": [
+   "¬Q",
+   "P",
+   "¬P",
+   "Q"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 134,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki», ⇒ — implikatsiya. “A rost, B yolgʻon” shartining mantiqiy ifodasi qaysinisi?",
+  "options": [
+   "A ⇒ B",
+   "¬A∧B",
+   "A∨B",
+   "A∧¬B"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 135,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki». “A ham, B ham yolgʻon” shartining ifodasi qaysinisi?",
+  "options": [
+   "A∨¬B",
+   "¬A∨B",
+   "A∧B",
+   "¬A∧¬B"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 136,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ¬ — inkor, ∧ — «va». A∧1 formula qaysi formulaga tengkuchli?",
+  "options": [
+   "1",
+   "0",
+   "¬A",
+   "A"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 137,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ¬ — inkor, ∨ — «yoki». A∨0 formula qaysi formulaga tengkuchli?",
+  "options": [
+   "0",
+   "¬A",
+   "1",
+   "A"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 138,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Ikki mulohazaning konʼyunksiyasi 0 boʻlsa, qaysi xulosa albatta toʻgʻri?",
+  "options": [
+   "Ikkalasi ham rost",
+   "Ikkalasi turlicha",
+   "Kamida bittasi yolgʻon",
+   "Ikkalasi ham yolgʻon"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 139,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Ikki mulohazaning dizʼyunksiyasi 0 boʻlsa, qaysi xulosa albatta toʻgʻri?",
+  "options": [
+   "Ikkalasi ham rost",
+   "Kamida bittasi rost",
+   "Faqat bittasi rost",
+   "Ikkalasi ham yolgʻon"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 140,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki», ⇒ — implikatsiya. Implikatsiyaning inkori ¬(A ⇒ B) nimaga tengkuchli?",
+  "options": [
+   "¬A∧B",
+   "A∨B",
+   "A∧¬B",
+   "¬A∨B"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 141,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki», ⇒ — implikatsiya. Implikatsiya A ⇒ B nimaga tengkuchli?",
+  "options": [
+   "A∨¬B",
+   "A∧¬B",
+   "¬A∧B",
+   "¬A∨B"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 142,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Qaysi belgi konʼyunksiyani bildiradi?",
+  "options": [
+   "⇒",
+   "∧",
+   "¬",
+   "∨"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 143,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Qaysi belgi ekvivalentlikni bildiradi?",
+  "options": [
+   "∧",
+   "⇔",
+   "∨",
+   "⇒"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 144,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ∧ — «va». F = A∧B boʻlsin. (A = 0, B = 0) va (A = 1, B = 1) holatlarda F ning qiymatlarini shu tartibda toping.",
+  "options": [
+   "(1,0)",
+   "(1,1)",
+   "(0,1)",
+   "(0,0)"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 145,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki», ⇒ — implikatsiya, ⇔ — ekvivalentlik. Quyidagi formulalardan qaysinisi inkor qatnashgan konʼyunksiya?",
+  "options": [
+   "A ⇒ B",
+   "A ⇔ B",
+   "A∧¬B",
+   "A∨B"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 146,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik jadvalida 4 ta satr boʻlsa, nechta turli mulohazaviy oʻzgaruvchi qatnashgan?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 147,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ¬ — inkor, ∧ — «va». F = A∧¬B boʻlsin. (A = 0, B = 1) va (A = 1, B = 0) holatlarda F ning qiymatlarini shu tartibda toping.",
+  "options": [
+   "(1,1)",
+   "(1,0)",
+   "(0,0)",
+   "(0,1)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 148,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ¬ — inkor, ∨ — «yoki», ⇒ — implikatsiya. A = 0 va B = 0 boʻlsa, A ⇒ ¬B ning qiymatini hamda G = A∨B qiymatini shu tartibda aniqlang. Bu yerda F — A ⇒ ¬B ifodaning qiymati; natijalarni (F,G) koʻrinishida yozing.",
+  "options": [
+   "(1,0)",
+   "(0,0)",
+   "(0,1)",
+   "(1,1)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 149,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ⇒ — implikatsiya. Ikki oʻzgaruvchi qatnashgan A ⇒ B formula nechta satrda rost?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 150,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Ikki turli mulohazaviy oʻzgaruvchining rostlik jadvalida nechta satr mavjud?",
+  "options": [
+   "6",
+   "2",
+   "8",
+   "4"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 151,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik jadvalida 8 ta satr boʻlsa, nechta turli mulohazaviy oʻzgaruvchi qatnashgan?",
+  "options": [
+   "4",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 152,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ⇒ — implikatsiya. F = A ⇒ B boʻlsin. (A = 0, B = 0) va (A = 1, B = 0) holatlarda F ning qiymatlarini shu tartibda toping.",
+  "options": [
+   "(0,1)",
+   "(1,1)",
+   "(0,0)",
+   "(1,0)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 153,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ⇔ — ekvivalentlik. F = A ⇔ B boʻlsin. (A = 0, B = 0) va (A = 0, B = 1) holatlarda F ning qiymatlarini shu tartibda toping.",
+  "options": [
+   "(1,0)",
+   "(0,0)",
+   "(0,1)",
+   "(1,1)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 154,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∨ — «yoki», ∧ — «va». A = 1 va B = 0 boʻlganda (A∨B)∧¬B ning rostlik qiymatini toping.",
+  "options": [
+   "0",
+   "1",
+   "2",
+   "−1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 155,
+  "topic": "Mulohazalar mantiqi",
+  "level": 3,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki», ⇒ — implikatsiya. (P ⇒ Q)∧(P∨Q) formula qaysi mulohazaga teng kuchli?",
+  "options": [
+   "P∧Q",
+   "Q",
+   "P",
+   "¬P"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 156,
+  "topic": "Mulohazalar mantiqi",
+  "level": 2,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ∨ — «yoki», ⇒ — implikatsiya. A = 1 va B = 0 boʻlsa, (A ⇒ B)∨B ning qiymatini hamda G = A∨B qiymatini shu tartibda aniqlang. Bu yerda F — (A ⇒ B)∨B ifodaning qiymati; natijalarni (F,G) koʻrinishida yozing.",
+  "options": [
+   "(0,0)",
+   "(0,1)",
+   "(1,0)",
+   "(1,1)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 157,
+  "topic": "Mulohazalar mantiqi",
+  "level": 2,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ∧ — «va», ∨ — «yoki», ⇒ — implikatsiya. A = 1 va B = 1 boʻlsa, (A∧B) ⇒ A ning qiymatini hamda G = A∨B qiymatini shu tartibda aniqlang. Bu yerda F — (A∧B) ⇒ A ifodaning qiymati; natijalarni (F,G) koʻrinishida yozing.",
+  "options": [
+   "(0,1)",
+   "(1,1)",
+   "(1,0)",
+   "(0,0)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 158,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ¬ — inkor, ∨ — «yoki», ⇒ — implikatsiya. A = 1 va B = 0 boʻlsa, ¬(A ⇒ B) ning qiymatini hamda G = A∨B qiymatini shu tartibda aniqlang. Bu yerda F — ¬(A ⇒ B) ifodaning qiymati; natijalarni (F,G) koʻrinishida yozing.",
+  "options": [
+   "(1,1)",
+   "(1,0)",
+   "(0,1)",
+   "(0,0)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 159,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ⇒ — implikatsiya. Quyidagi qiymatlardan qaysi biri A ⇒ B formulani yolgʻon qiladi?",
+  "options": [
+   "A = 1, B = 1",
+   "A = 1, B = 0",
+   "A = 0, B = 1",
+   "A = 0, B = 0"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 160,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ⇔ — ekvivalentlik. Agar A ⇔ B = 0 boʻlsa, qaysi xulosa toʻgʻri?",
+  "options": [
+   "Rostlik qiymatlari teng",
+   "Ikkalasi ham rost",
+   "Ikkalasi ham yolgʻon",
+   "Rostlik qiymatlari turlicha"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 161,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va». Ikki oʻzgaruvchi qatnashgan ¬A∧B formula nechta satrda rost?",
+  "options": [
+   "1",
+   "0",
+   "2",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 162,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ∧ — «va». Uch oʻzgaruvchili A∧B∧C formula nechta satrda rost?",
+  "options": [
+   "1",
+   "0",
+   "3",
+   "2"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 163,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va». A∧¬A formula qaysi turga kiradi?",
+  "options": [
+   "Ekvivalentlik",
+   "Ziddiyat",
+   "Tavtologiya",
+   "Doimo 1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 164,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki». F = (A∧B)∨(A∧¬B) formulani tasniflang.",
+  "options": [
+   "Mulohaza emas",
+   "Bajariluvchi, lekin tavtologiya emas",
+   "Tavtologiya",
+   "Ziddiyat"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 165,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor. ¬¬A formula nimaga tengkuchli?",
+  "options": [
+   "¬A",
+   "1",
+   "A",
+   "0"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 166,
+  "topic": "Mulohazalar mantiqi",
+  "level": 2,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ⇒ — implikatsiya, ⇔ — ekvivalentlik. F = (A ⇒ B) ⇔ (¬B ⇒ ¬A) formulani tasniflang.",
+  "options": [
+   "Ziddiyat",
+   "Bajariluvchi, lekin tavtologiya emas",
+   "Mulohaza emas",
+   "Tavtologiya"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 167,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ⇒ — implikatsiya. F = A ⇒ B boʻlsin. (A = 0, B = 1) va (A = 1, B = 0) holatlarda F ning qiymatlarini shu tartibda toping.",
+  "options": [
+   "(1,0)",
+   "(1,1)",
+   "(0,1)",
+   "(0,0)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 168,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ¬ — inkor, ∨ — «yoki». F = A∨¬A rostlik jadvalida nechta marta 1 qiymatni oladi?",
+  "options": [
+   "4",
+   "1",
+   "2",
+   "0"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 169,
+  "topic": "Mulohazalar mantiqi",
+  "level": 2,
+  "q": "Rostlik qiymati 1 — rost, 0 — yolgʻon. Mantiqiy belgilar: ¬ — inkor, ∨ — «yoki», ⇒ — implikatsiya, ⇔ — ekvivalentlik. F = (A ⇒ B) ⇔ (¬A∨B) rostlik jadvalida nechta marta 1 qiymatni oladi?",
+  "options": [
+   "0",
+   "4",
+   "2",
+   "1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 170,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki», ⇒ — implikatsiya. A ⇒ B ga tengkuchli formulani koʻrsating.",
+  "options": [
+   "A∨¬B",
+   "¬A∧B",
+   "¬A∨B",
+   "A∧B"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 171,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki». ¬(A∨B) qaysi formulaga tengkuchli?",
+  "options": [
+   "A∧B",
+   "¬A∨¬B",
+   "¬A∧¬B",
+   "A∨B"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 172,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki». ¬(A∨B) ga tengkuchli formulani koʻrsating.",
+  "options": [
+   "A∧B",
+   "¬A∧¬B",
+   "¬A∨¬B",
+   "A∨B"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 173,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Tavtologiya nima?",
+  "options": [
+   "Faqat bitta qiymatda rost formula",
+   "Barcha qiymatlarda rost boʻladigan formula",
+   "Inkor belgisi qatnashgan formula",
+   "Barcha qiymatlarda yolgʻon formula"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 174,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Konʼyunktiv normal forma (KNS) qanday tuziladi?",
+  "options": [
+   "Faqat implikatsiyalar koʻrinishida",
+   "Faqat inkorlar koʻrinishida",
+   "Elementar dizʼyunksiyalar konʼyunksiyasi sifatida",
+   "Elementar konʼyunksiyalar dizʼyunksiyasi sifatida"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 175,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Bu yerda DNS — dizʼyunktiv normal forma. Qaysi bogʻlovchi DNS hadlarini oʻzaro birlashtiradi?",
+  "options": [
+   "⇔",
+   "∨",
+   "⇒",
+   "∧"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 176,
+  "topic": "Mulohazalar mantiqi",
+  "level": 3,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki». (P∨Q)∧(P∨¬Q)∧(¬P∨R) formulani soddalashtiring.",
+  "options": [
+   "P∧Q",
+   "¬P∨R",
+   "P∧R",
+   "P∨R"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 177,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Bu yerda DNS — dizʼyunktiv normal forma. Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki», ⇔ — ekvivalentlik. A ⇔ B formulaga tengkuchli DNSni toping.",
+  "options": [
+   "(A∧B)∨(¬A∧¬B)",
+   "(A∧¬B)∨(¬A∧B)",
+   "(A∨B)∧(¬A∨¬B)",
+   "A∧B"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 178,
+  "topic": "Mulohazalar mantiqi",
+  "level": 2,
+  "q": "A∧(A∨B) ≡ A tengkuchlilik qaysi qonunga asoslanadi?",
+  "options": [
+   "Assotsiativlik qonuni",
+   "Kommutativlik qonuni",
+   "Yutilish qonuni",
+   "De Morgan qonuni"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 179,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ∧ — «va», ∨ — «yoki». A∨(B∧A) formulani soddalashtiring.",
+  "options": [
+   "A",
+   "A∧B",
+   "B",
+   "A∨B"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 180,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Bu yerda KNS — konʼyunktiv normal forma. Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki», ⇒ — implikatsiya. Qaysi formula inkorsiz KNS shaklida yozilgan?",
+  "options": [
+   "(A∨B)∧C",
+   "¬(A∧B)",
+   "(A∧B)∨C",
+   "A ⇒ B"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 181,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki». ¬¬A∧B formulani soddalashtiring.",
+  "options": [
+   "¬A∧B",
+   "A∨B",
+   "¬A∨B",
+   "A∧B"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 182,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Bu yerda KNS — konʼyunktiv normal forma. Quyidagi KNSda qavslar orasidagi mantiqiy amalni aniqlang: (A∨¬B)∧(¬A∨C)",
+  "options": [
+   "Implikatsiya bilan",
+   "Ekvivalentlik bilan",
+   "Dizʼyunksiya bilan",
+   "Konʼyunksiya bilan"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 183,
+  "topic": "Mulohazalar mantiqi",
+  "level": 1,
+  "q": "Bu yerda DNS — dizʼyunktiv normal forma. Mantiqiy belgilar: ¬ — inkor, ∧ — «va», ∨ — «yoki», ⇒ — implikatsiya. Quyidagi formulalardan qaysinisi ikki haddan iborat DNS?",
+  "options": [
+   "(A∧B)∨(¬A∧C)",
+   "(A∨B)∧C",
+   "A∧(B∨C)",
+   "A ⇒ B"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 184,
+  "topic": "Isbotlash usullari",
+  "level": 2,
+  "q": "Bevosita isbotlash usuli nimaga asoslanadi?",
+  "options": [
+   "Tasodifiy qiymat tanlashga",
+   "Faqat bitta misol tekshirishga",
+   "Daʼvoning inkorini faraz qilishga",
+   "Berilgan shartlardan mantiqiy xulosa chiqarishga"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 185,
+  "topic": "Isbotlash usullari",
+  "level": 2,
+  "q": "Qarshi misol nima uchun keltiriladi?",
+  "options": [
+   "Daʼvoni barcha hollarda isbotlash uchun",
+   "Umumiy daʼvoning notoʻgʻriligini koʻrsatish uchun",
+   "Ekvivalentlik sinfini topish uchun",
+   "Rostlik jadvalini yozish uchun"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 186,
+  "topic": "Isbotlash usullari",
+  "level": 2,
+  "q": "Matematik induksiyaning birinchi bosqichi nima?",
+  "options": [
+   "Faqat xulosani yozish",
+   "Boshlangʻich holatni tekshirish",
+   "Induksiya qadamini tekshirmaslik",
+   "Qarshi misol tanlash"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 187,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Matematik induksiyaning ikkinchi bosqichi nima?",
+  "options": [
+   "Bir misolni hisoblash",
+   "P(k) ⇒ P(k+1) ni koʻrsatish",
+   "Faqat P(1) ni yozish",
+   "P(k) ni inkor qilish"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 188,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Induksiya farazi qanday ifodalanadi?",
+  "options": [
+   "Daʼvo n = k uchun rost deb faraz qilinadi",
+   "Faqat n = 1 holat tekshiriladi",
+   "Daʼvo n = k uchun yolgʻon deb olinadi",
+   "Daʼvo biror qarshi misol bilan rad etiladi"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 189,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "“Barcha natural sonlar juft” daʼvosiga qarshi misol qaysinisi?",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 190,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "“Ixtiyoriy tub son toq” daʼvosiga qarshi misol qaysinisi?",
+  "options": [
+   "5",
+   "7",
+   "2",
+   "3"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 191,
+  "topic": "Isbotlash usullari",
+  "level": 3,
+  "q": "1+2+⋯+n = n(n+1)/2 tenglikni induksiya bilan isbotlashda n = k uchun formula rost deb olingan. n = k+1 bosqichida qaysi tenglikni asoslash zarur?",
+  "options": [
+   "k(k−1)/2 + (k+1) = (k+1)(k+2)/2",
+   "k(k+1)/2 + k = (k+1)(k+2)/2",
+   "k(k+1)/2 + 1 = (k+1)(k+2)/2",
+   "k(k+1)/2 + (k+1) = (k+1)(k+2)/2"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 192,
+  "topic": "Isbotlash usullari",
+  "level": 3,
+  "q": "Butun n uchun «agar n² soni 3 ga boʻlinsa, n ham 3 ga boʻlinadi» daʼvosini kontrapozitsiya orqali isbotlashda qaysi fakt asos boʻladi?",
+  "options": [
+   "n ning qoldigʻi 1 boʻlsa, n² ning qoldigʻi 2 boʻladi",
+   "n ning qoldigʻi 2 boʻlsa, n² ning qoldigʻi 0 boʻladi",
+   "Har bir n uchun n² soni 3 ga boʻlinadi",
+   "n ning 3 ga boʻlgandagi qoldigʻi 1 yoki 2 boʻlsa, n² ning qoldigʻi 1 boʻladi"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 193,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Ikki juft butun son yigʻindisi qanday son?",
+  "options": [
+   "Har doim manfiy son",
+   "Juft son",
+   "Har doim tub son",
+   "Toq son"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 194,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Ikki toq butun son yigʻindisi qanday son?",
+  "options": [
+   "Toq son",
+   "Har doim 3 ga karrali",
+   "Har doim tub son",
+   "Juft son"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 195,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Juft butun sonning kvadrati qanday son?",
+  "options": [
+   "Toq son",
+   "Har doim tub son",
+   "Juft son",
+   "Har doim manfiy son"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 196,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Agar 6 soni n ni boʻlsa, 3 soni ham n ni boʻlishini qaysi tenglik koʻrsatadi?",
+  "options": [
+   "n = 6k+1",
+   "n = 3k+1",
+   "n = 2k+1",
+   "n = 6k = 3(2k)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 197,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Ziddiyatga keltirib isbotlash nimadan boshlanadi?",
+  "options": [
+   "Isbotlanadigan daʼvoning inkorini faraz qilishdan",
+   "Daʼvoni rost deb eʼlon qilishdan",
+   "Biror tasodifiy son tanlashdan",
+   "Faqat xulosani qayta yozishdan"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 198,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Kontrapozitsiya usulida P ⇒ Q oʻrniga nima isbotlanadi?",
+  "options": [
+   "¬P ⇒ ¬Q",
+   "¬Q ⇒ ¬P",
+   "Q ⇒ P",
+   "P∧Q"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 199,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Bu yerda P(n) — n natural songa bogʻliq matematik tasdiq. Induksiya qadamida P(k) dan qanday xulosa hosil qilinadi?",
+  "options": [
+   "Barcha sonlar juftligi",
+   "P(k) ning yolgʻonligi",
+   "P(k+1) ning rostligi",
+   "P(1) ning yolgʻonligi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 200,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Induksiya bazasi n = 1 dan boshlansa, qaysi tasdiq tekshiriladi?",
+  "options": [
+   "P(0)",
+   "P(1)",
+   "P(2)",
+   "P(k+1)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 201,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "1+2+3 yigʻindisini hisoblang.",
+  "options": [
+   "7",
+   "6",
+   "5",
+   "3"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 202,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Birinchi toʻrtta natural son yigʻindisini toping.",
+  "options": [
+   "10",
+   "11",
+   "8",
+   "9"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 203,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "1+3+5 yigʻindisini hisoblang.",
+  "options": [
+   "8",
+   "11",
+   "7",
+   "9"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 204,
+  "topic": "Isbotlash usullari",
+  "level": 2,
+  "q": "1+2+⋯+n = n(n+1)/2 tenglikning n = 1 holatini tekshirishda oʻng tomondan nima hosil boʻladi?",
+  "options": [
+   "3",
+   "2",
+   "0",
+   "1"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 205,
+  "topic": "Isbotlash usullari",
+  "level": 2,
+  "q": "Bu yerda m,n ∈ ℤ, yaʼni m va n butun sonlar. Agar a = 2m+1 va b = 2n+1 boʻlsa, a+b qanday son?",
+  "options": [
+   "Toq son",
+   "Har doim tub son",
+   "Juft son",
+   "Har doim manfiy son"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 206,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "“Ixtiyoriy natural son 1 dan katta” daʼvosini qaysi son rad etadi?",
+  "options": [
+   "3",
+   "2",
+   "1",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 207,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Agar n soni 4 ga karrali boʻlsa, qaysi xulosa albatta rost?",
+  "options": [
+   "n juft son",
+   "n tub son",
+   "n manfiy son",
+   "n toq son"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 208,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "“Agar n 4 ga karrali boʻlsa, u juft” daʼvosining kontrapozitsiyasi qaysinisi?",
+  "options": [
+   "Agar n toq boʻlsa, u 4 ga karrali emas",
+   "Agar n 4 ga karrali boʻlmasa, u toq",
+   "Agar n toq boʻlsa, u 4 ga karrali",
+   "Agar n juft boʻlsa, u 4 ga karrali"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 209,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "Butun n son uchun n(n+1) juft ekanini isbotlashda qaysi fakt yetarli?",
+  "options": [
+   "n va n+1 dan biri juft boʻladi",
+   "n+1 har doim toq",
+   "n har doim juft",
+   "n va n+1 ikkalasi ham toq"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 210,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "n² toq boʻlsa, n ham toq ekanini isbotlashning qulay usuli qaysinisi?",
+  "options": [
+   "Daʼvoni inkor etishning oʻzi",
+   "Faqat n = 1 ni tekshirish",
+   "Faqat n = 2 ni tekshirish",
+   "Kontrapozitsiya: n juft boʻlsa, n² juft"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 211,
+  "topic": "Isbotlash usullari",
+  "level": 1,
+  "q": "1+2+⋯+n = n(n+1)/2 tenglikni induksiya orqali isbotlashda n = k+1 uchun qaysi yigʻindi olinadi?",
+  "options": [
+   "k(k+1)/2 + k",
+   "k(k+1)/2 + (k+1)",
+   "k(k+1)/2 + 1",
+   "k(k−1)/2 + (k+1)"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 212,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Bir-biridan farqli 2 ta ichimlik turidan birini yoki 3 ta sharbat turidan birini tanlash mumkin. Agar ichimliklar soni mos ravishda 2 va 3 boʻlsa, jami nechta tanlov bor?",
+  "options": [
+   "7",
+   "5",
+   "6",
+   "4"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 213,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Uchta turli rangli belgi A,B,C dan takrorlamasdan ikki belgili kodlar sonini toping.",
+  "options": [
+   "6",
+   "9",
+   "12",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 214,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Darsga borish uchun 4 ta avtobus yoʻnalishidan birini yoki 3 ta metro yoʻnalishidan birini tanlash mumkin. Ikkala transport turidan faqat biri tanlansa, nechta imkoniyat mavjud?",
+  "options": [
+   "4",
+   "12",
+   "24",
+   "7"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 215,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Parol uchta belgidan iborat. Birinchi belgi uchun 2 ta, ikkinchisi uchun 3 ta, uchinchisi uchun 4 ta imkoniyat bor. Har bir tanlov mustaqil. Jami nechta parol tuziladi?",
+  "options": [
+   "9",
+   "24",
+   "36",
+   "12"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 216,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Parolning birinchi belgisi uchun 3 ta, ikkinchi belgisi uchun 4 ta mustaqil tanlov mavjud. Nechta ikki belgili parol tuziladi?",
+  "options": [
+   "7",
+   "14",
+   "11",
+   "12"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 217,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Parolning birinchi belgisi uchun 4 ta, ikkinchi belgisi uchun 5 ta mustaqil tanlov mavjud. Nechta ikki belgili parol tuziladi?",
+  "options": [
+   "20",
+   "9",
+   "22",
+   "19"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 218,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Toʻrtta ikkilik belgidan (0 yoki 1) tuzilgan kodning birinchi belgisi 1, oxirgisi 0 boʻlishi shart. Nechta bunday kod mavjud?",
+  "options": [
+   "4",
+   "2",
+   "16",
+   "8"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 219,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Parolning birinchi belgisi uchun 5 ta, ikkinchi belgisi uchun 3 ta mustaqil tanlov mavjud. Nechta ikki belgili parol tuziladi?",
+  "options": [
+   "17",
+   "14",
+   "15",
+   "8"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 220,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "0,1,…,3 raqamlardan takrorlamasdan nechta uch xonali son tuzish mumkin?",
+  "options": [
+   "24",
+   "6",
+   "27",
+   "18"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 221,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "0,1,…,4 raqamlardan takrorlamasdan nechta uch xonali son tuzish mumkin?",
+  "options": [
+   "48",
+   "64",
+   "60",
+   "12"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 222,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "0,1,…,5 raqamlardan takrorlamasdan nechta uch xonali son tuzish mumkin?",
+  "options": [
+   "120",
+   "20",
+   "100",
+   "125"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 223,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "0,1,…,6 raqamlardan takrorlamasdan nechta uch xonali son tuzish mumkin?",
+  "options": [
+   "180",
+   "210",
+   "30",
+   "216"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 224,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "A dan B ga 2 ta, B dan C ga 3 ta yoʻl bor. Har bir A → C marshrut B orqali oʻtsa, nechta marshrut mavjud?",
+  "options": [
+   "5",
+   "7",
+   "8",
+   "6"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 225,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "A dan C ga toʻgʻridan toʻgʻri 5 ta marshrut yoki B orqali (A–B: 2 ta, B–C: 3 ta) borish mumkin. Bir marshrut tanlansa, jami nechta imkoniyat mavjud?",
+  "options": [
+   "10",
+   "11",
+   "6",
+   "30"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 226,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "A dan B ga 4 ta, B dan C ga 3 ta yoʻl bor. Har bir A → C marshrut B orqali oʻtsa, nechta marshrut mavjud?",
+  "options": [
+   "11",
+   "13",
+   "12",
+   "7"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 227,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "A dan B ga 2 ta, B dan C ga 5 ta yoʻl bor. Har bir A → C marshrut B orqali oʻtsa, nechta marshrut mavjud?",
+  "options": [
+   "11",
+   "9",
+   "10",
+   "7"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 228,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "Qutida 4 xil rangdagi sharchalar yetarlicha koʻp. Koʻrmasdan kamida nechta sharcha olinsa, bir rangdan kamida 2 tasi chiqishi kafolatlanadi?",
+  "options": [
+   "8",
+   "7",
+   "5",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 229,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "Qutida 5 xil rangdagi sharchalar yetarlicha koʻp. Koʻrmasdan kamida nechta sharcha olinsa, bir rangdan kamida 2 tasi chiqishi kafolatlanadi?",
+  "options": [
+   "6",
+   "10",
+   "5",
+   "8"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 230,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "Qutida 3 xil rangdagi sharchalar yetarlicha koʻp. Koʻrmasdan kamida nechta sharcha olinsa, bir rangdan kamida 3 tasi chiqishi kafolatlanadi?",
+  "options": [
+   "10",
+   "7",
+   "6",
+   "9"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 231,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "Qutida 4 xil rangdagi sharchalar yetarlicha koʻp. Koʻrmasdan kamida nechta sharcha olinsa, bir rangdan kamida 3 tasi chiqishi kafolatlanadi?",
+  "options": [
+   "8",
+   "9",
+   "11",
+   "12"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 232,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Bir guruhdagi insonlar haftaning faqat 3 xil kunidan birida tugʻilgan deb faraz qilinsin. Kamida nechta inson tanlansa, kamida ikkitasi bir xil kunda tugʻilgan boʻlishi kafolatlanadi?",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 233,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Bir guruhdagi insonlar haftaning faqat 4 xil kunidan birida tugʻilgan deb faraz qilinsin. Kamida nechta inson tanlansa, kamida ikkitasi bir xil kunda tugʻilgan boʻlishi kafolatlanadi?",
+  "options": [
+   "8",
+   "6",
+   "5",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 234,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Bir guruhdagi insonlar haftaning faqat 5 xil kunidan birida tugʻilgan deb faraz qilinsin. Kamida nechta inson tanlansa, kamida ikkitasi bir xil kunda tugʻilgan boʻlishi kafolatlanadi?",
+  "options": [
+   "6",
+   "10",
+   "7",
+   "5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 235,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Uzunligi 3 boʻlgan kod 2 xil belgidan tuziladi, takrorlashga ruxsat etilgan. Nechta kod tuzish mumkin?",
+  "options": [
+   "8",
+   "5",
+   "0",
+   "6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 236,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Uzunligi 3 boʻlgan kod 3 xil belgidan tuziladi, takrorlashga ruxsat etilgan. Nechta kod tuzish mumkin?",
+  "options": [
+   "9",
+   "6",
+   "10",
+   "27"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 237,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Uzunligi 3 boʻlgan kod 4 xil belgidan tuziladi, takrorlashga ruxsat etilgan. Nechta kod tuzish mumkin?",
+  "options": [
+   "24",
+   "64",
+   "12",
+   "17"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 238,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Tizimga kirishda mustaqil ravishda 2 ta foydalanuvchi turi, 3 ta xizmat turi va 2 ta til variantidan bittadan tanlanadi. Nechta turli kombinatsiya bor?",
+  "options": [
+   "8",
+   "7",
+   "14",
+   "12"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 239,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Tizimga kirishda mustaqil ravishda 4 ta foydalanuvchi turi, 2 ta xizmat turi va 3 ta til variantidan bittadan tanlanadi. Nechta turli kombinatsiya bor?",
+  "options": [
+   "26",
+   "11",
+   "9",
+   "24"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 240,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Ikki bir-birini istisno qiluvchi tanlov holati mavjud boʻlsa, ularni sanashda qaysi qoida ishlatiladi?",
+  "options": [
+   "Koʻpaytirish qoidasi",
+   "Induksiya qoidasi",
+   "Tranzitivlik qoidasi",
+   "Qoʻshish qoidasi"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 241,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Tanlov ikki ketma-ket va bir-biridan mustaqil bosqichdan iborat boʻlsa, natijalar soni qanday topiladi?",
+  "options": [
+   "Bosqichlardagi tanlov sonlari koʻpaytiriladi",
+   "Tanlov sonlari ayiriladi",
+   "Tanlov sonlari tenglashtiriladi",
+   "Faqat ikkinchi tanlov hisoblanadi"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 242,
+  "topic": "Kombinatorika",
+  "level": 3,
+  "q": "Teng taqsimlash shart boʻlmagan holda 6 ta qutiga 29 ta buyum joylashtirilsa, kamida bitta qutida nechta buyum boʻlishi albatta kafolatlanadi?",
+  "options": [
+   "6",
+   "4",
+   "7",
+   "5"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 243,
+  "topic": "Kombinatorika",
+  "level": 3,
+  "q": "0,1,2,3,4,5 raqamlari yordamida raqamlari turlicha boʻlgan, 5 ga boʻlinadigan nechta toʻrt xonali son tuzish mumkin?",
+  "options": [
+   "108",
+   "96",
+   "120",
+   "144"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 244,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "6 ta odam bir-biri bilan aynan bir martadan qoʻl berib koʻrishsa, jami nechta qoʻl berish yuz beradi?",
+  "options": [
+   "12",
+   "15",
+   "18",
+   "30"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 245,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "3 ta turli kitobni bitta tokchaga necha xil tartibda terish mumkin?",
+  "options": [
+   "10",
+   "2",
+   "6",
+   "9"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 246,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "4 ta turli kitobni bitta tokchaga necha xil tartibda terish mumkin?",
+  "options": [
+   "24",
+   "16",
+   "28",
+   "6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 247,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "Uchta oʻgʻil bola va uchta qiz bola bir qatorga navbat bilan (jinslar almashib) joylashsa, nechta turli tartib mavjud?",
+  "options": [
+   "72",
+   "144",
+   "720",
+   "36"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 248,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "6 ta turli kitobni bitta tokchaga necha xil tartibda terish mumkin?",
+  "options": [
+   "120",
+   "720",
+   "726",
+   "36"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 249,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "5 kishidan 2 kishilik tartibsiz guruh necha usulda tanlanadi?",
+  "options": [
+   "20",
+   "10",
+   "21",
+   "12"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 250,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "6 kishidan 2 kishilik guruh tanlashda Aziz albatta qatnashsin. Nechta guruh mavjud?",
+  "options": [
+   "15",
+   "6",
+   "10",
+   "5"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 251,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "7 kishidan 2 kishilik tartibsiz guruh necha usulda tanlanadi?",
+  "options": [
+   "23",
+   "42",
+   "14",
+   "21"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 252,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "7 kishidan 3 kishilik tartibsiz guruh necha usulda tanlanadi?",
+  "options": [
+   "37",
+   "21",
+   "210",
+   "35"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 253,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "4 nafar nomzod orasidan rais va kotib (vazifalar turlicha) necha usulda tanlanadi?",
+  "options": [
+   "16",
+   "12",
+   "13",
+   "6"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 254,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "5 nafar nomzod orasidan rais va kotib (vazifalar turlicha) necha usulda tanlanadi?",
+  "options": [
+   "10",
+   "21",
+   "25",
+   "20"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 255,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "5 kishi orasidan 3 kishi tanlanib, ulardan biri rais etib tayinlanadi. Necha usul mavjud?",
+  "options": [
+   "30",
+   "60",
+   "10",
+   "20"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 256,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "6 nafar nomzod orasidan rais va kotib (vazifalar turlicha) necha usulda tanlanadi?",
+  "options": [
+   "36",
+   "30",
+   "31",
+   "15"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 257,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "A harfi 3 marta va B harfi 2 marta qatnashgan soʻzning harflarini almashtirib nechta turli tartib hosil qilinadi?",
+  "options": [
+   "10",
+   "8",
+   "120",
+   "12"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 258,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "A harfi 4 marta va B harfi 2 marta qatnashgan soʻzning harflarini almashtirib nechta turli tartib hosil qilinadi?",
+  "options": [
+   "17",
+   "15",
+   "720",
+   "13"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 259,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "«ALALA» soʻzining harflarini oʻrin almashtirib nechta turli yozuv hosil qilish mumkin?",
+  "options": [
+   "10",
+   "5",
+   "120",
+   "20"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 260,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "A harfi 4 marta va B harfi 3 marta qatnashgan soʻzning harflarini almashtirib nechta turli tartib hosil qilinadi?",
+  "options": [
+   "35",
+   "33",
+   "37",
+   "5040"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 261,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "4 ta turli kitob orasida ikkita belgilangan kitob yonma-yon turadigan tartiblar sonini toping.",
+  "options": [
+   "10",
+   "12",
+   "24",
+   "6"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 262,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "5 ta turli kitob bir qatorga teriladi. Ikki belgilangan kitob yonma-yon kelmasligi sharti bilan nechta tartib mavjud?",
+  "options": [
+   "72",
+   "48",
+   "120",
+   "96"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 263,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "6 ta turli kitob orasida ikkita belgilangan kitob yonma-yon turadigan tartiblar sonini toping.",
+  "options": [
+   "120",
+   "238",
+   "240",
+   "720"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 264,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "7 ta turli kitob orasida ikkita belgilangan kitob yonma-yon turadigan tartiblar sonini toping.",
+  "options": [
+   "5040",
+   "1438",
+   "1440",
+   "720"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 265,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "6 kishilik toʻgarakdan aynan 3 kishilik delegatsiya necha usulda tuziladi? Delegatsiyada vazifalar farqlanmaydi.",
+  "options": [
+   "26",
+   "120",
+   "20",
+   "18"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 266,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "7 kishilik toʻgarakdan aynan 3 kishilik delegatsiya necha usulda tuziladi? Delegatsiyada vazifalar farqlanmaydi.",
+  "options": [
+   "42",
+   "21",
+   "210",
+   "35"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 267,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "8 kishi orasidan 2 kishilik guruh tuziladi, lekin bir belgilangan kishi tanlanmaydi. Nechta guruh tuzish mumkin?",
+  "options": [
+   "21",
+   "14",
+   "42",
+   "28"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 268,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "9 kishilik toʻgarakdan aynan 3 kishilik delegatsiya necha usulda tuziladi? Delegatsiyada vazifalar farqlanmaydi.",
+  "options": [
+   "84",
+   "504",
+   "93",
+   "27"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 269,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "4 nafar turli odamni aylana stol atrofida aylantirish natijasida bir xil deb hisoblanadigan oʻtirish usullari sonini toping.",
+  "options": [
+   "12",
+   "7",
+   "6",
+   "24"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 270,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "5 nafar odam aylana stol atrofida oʻtiradi. Ikki belgilangan kishi yonma-yon oʻtirishi sharti bilan, aylantirish orqali oʻzaro mos keluvchi joylashuvlar bir xil deb olinsa, nechta usul mavjud?",
+  "options": [
+   "48",
+   "6",
+   "12",
+   "24"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 271,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "6 nafar turli odamni aylana stol atrofida aylantirish natijasida bir xil deb hisoblanadigan oʻtirish usullari sonini toping.",
+  "options": [
+   "121",
+   "720",
+   "120",
+   "360"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 272,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "7 nafar turli odamni aylana stol atrofida aylantirish natijasida bir xil deb hisoblanadigan oʻtirish usullari sonini toping.",
+  "options": [
+   "5040",
+   "720",
+   "2520",
+   "721"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 273,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "n ta elementdan k tasini tanlashda tanlangan elementlarning tartibi ahamiyatli boʻlsa, qanday amal ishlatiladi?",
+  "options": [
+   "Guruhlash",
+   "Faqat birlashma",
+   "Oʻrinlashtirish",
+   "Dekart koʻpaytmasi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 274,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "C(n,k) («n dan k boʻyicha») belgisida n ≥ k ≥ 0 boʻlganda qanday tanlovlar soni ifodalanadi?",
+  "options": [
+   "Takrorlashga ruxsat etilgan kodlar soni",
+   "n elementning barcha oʻrin almashtirishlari",
+   "n ta turli elementdan k tasini tartibsiz tanlash",
+   "Faqat k elementning oʻzaro joylashuvi"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 275,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "7 nafar oʻquvchidan 3 kishilik jamoa tuziladi. Aziz va Nodira bir jamoada boʻlishi sharti bilan nechta jamoa tuzish mumkin?",
+  "options": [
+   "5",
+   "15",
+   "10",
+   "7"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 276,
+  "topic": "Kombinatorika",
+  "level": 3,
+  "q": "8 kishidan 3 kishilik komissiya tuziladi. Ikki belgilangan odam bir vaqtda komissiyaga kirmasligi sharti bilan nechta komissiya tuziladi?",
+  "options": [
+   "56",
+   "50",
+   "52",
+   "48"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 277,
+  "topic": "Kombinatorika",
+  "level": 3,
+  "q": "5 ta turli kitob tokchaga teriladi. A kitob B kitobdan oldin joylashishi, C va D kitoblar yonma-yon turmasligi sharti bilan nechta tartib mavjud?",
+  "options": [
+   "48",
+   "24",
+   "60",
+   "36"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 278,
+  "topic": "Kombinatorika",
+  "level": 3,
+  "q": "6 nafar talabadan 3 kishilik guruh va qolganlardan guruh sardori tanlanadi. Sardor shu uch kishining ichidan tanlansa, nechta usul mavjud?",
+  "options": [
+   "120",
+   "40",
+   "20",
+   "60"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 279,
+  "topic": "Kombinatorika",
+  "level": 2,
+  "q": "8 ta turli kitob orasidan 3 tasi tanlanadi va tartib bilan joylanadi. Nechta natija mavjud?",
+  "options": [
+   "336",
+   "112",
+   "56",
+   "512"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 280,
+  "topic": "Kombinatorika",
+  "level": 1,
+  "q": "9 ta kishidan 2 ta turli lavozimga odam tanlanadi. Bitta odam ikkala lavozimni egallamasin. Nechta imkoniyat mavjud?",
+  "options": [
+   "81",
+   "72",
+   "36",
+   "18"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 281,
+  "topic": "Graflar",
+  "level": 2,
+  "q": "K₄ — har ikki turli uchi qirra bilan tutashtirilgan toʻliq oddiy graf. Undagi qirralar sonini toping.",
+  "options": [
+   "12",
+   "6",
+   "4",
+   "7"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 282,
+  "topic": "Graflar",
+  "level": 2,
+  "q": "Olti uchli oddiy sikl-grafga unda mavjud boʻlmagan bitta yangi qirra qoʻshildi. Grafda jami nechta qirra boʻladi?",
+  "options": [
+   "6",
+   "15",
+   "8",
+   "7"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 283,
+  "topic": "Graflar",
+  "level": 2,
+  "q": "8 ta uchli grafda 4 ta uch ajratilgan, qolgan 4 tasi esa har biri oʻzaro tutashgan. Grafdagi qirralar sonini toping.",
+  "options": [
+   "12",
+   "6",
+   "8",
+   "4"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 284,
+  "topic": "Graflar",
+  "level": 2,
+  "q": "P₅ — 5 ta uchi ketma-ket tutashtirilgan yoʻl-graf. U nechta qirraga ega?",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 285,
+  "topic": "Graflar",
+  "level": 2,
+  "q": "P₆ — 6 ta uchi ketma-ket tutashtirilgan yoʻl-graf. U nechta qirraga ega?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 286,
+  "topic": "Graflar",
+  "level": 2,
+  "q": "P₇ — yetti uchi ketma-ket tutashgan yoʻl-graf. Uning ikki chetki uchini tutashtiruvchi eng qisqa yoʻl nechta qirradan iborat?",
+  "options": [
+   "5",
+   "7",
+   "8",
+   "6"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 287,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "P₈ — 8 ta uchi ketma-ket tutashtirilgan yoʻl-graf. U nechta qirraga ega?",
+  "options": [
+   "9",
+   "7",
+   "6",
+   "8"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 288,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "C₄ — 4 ta uchdan tashkil topgan oddiy sikl-graf. Bu grafda nechta qirra bor?",
+  "options": [
+   "5",
+   "4",
+   "3",
+   "8"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 289,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Oddiy 5 uchli sikl-grafda boshlangʻich uchga qaytish uchun barcha qirralardan aynan bir martadan foydalanilsa, siklni aylanib chiqishning nechta yoʻnalishi bor?",
+  "options": [
+   "1",
+   "10",
+   "2",
+   "5"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 290,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "6 uchli sikl-grafdan bitta qirra olib tashlansa, qolgan grafda nechta qirra mavjud boʻladi?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "7"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 291,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "8 uchli oddiy sikl-grafga oldin qoʻshni boʻlmagan ikkita uchni tutashtiruvchi bitta qirra qoʻshildi. Yangi grafdagi qirralar sonini toping.",
+  "options": [
+   "8",
+   "7",
+   "9",
+   "10"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 292,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "2 ta va 3 ta uchli ikki ulushdan tashkil topgan toʻliq ikki ulushli grafda faqat turli ulushdagi uchlar qoʻshni. Undagi qirralar sonini toping.",
+  "options": [
+   "10",
+   "11",
+   "5",
+   "6"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 293,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "2 ta va 4 ta uchli ikki ulushdan tashkil topgan toʻliq ikki ulushli grafda faqat turli ulushdagi uchlar qoʻshni. Undagi qirralar sonini toping.",
+  "options": [
+   "7",
+   "8",
+   "15",
+   "6"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 294,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Toʻliq ikki ulushli grafning birinchi ulushida 3 ta, ikkinchi ulushida 4 ta uch bor. Birinchi ulushdagi ixtiyoriy uchning darajasi nechaga teng?",
+  "options": [
+   "3",
+   "12",
+   "7",
+   "4"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 295,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Toʻliq ikki ulushli grafda ulushlarning oʻlchamlari mos ravishda 3 va 5. Graf uchlarining eng kichik darajasi nechaga teng?",
+  "options": [
+   "15",
+   "8",
+   "5",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 296,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Oddiy yoʻnaltirilmagan graf uchlarining darajalari [2,2,2,2] koʻrinishida. Har bir qirra darajalar yigʻindisiga ikki marta qoʻshilishini hisobga olib, qirralar sonini toping.",
+  "options": [
+   "5",
+   "4",
+   "6",
+   "8"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 297,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Oddiy yoʻnaltirilmagan graf uchlarining darajalari [1,2,2,1] koʻrinishida. Har bir qirra darajalar yigʻindisiga ikki marta qoʻshilishini hisobga olib, qirralar sonini toping.",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 298,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Oddiy yoʻnaltirilmagan graf uchlarining darajalari [3,1,1,1] koʻrinishida. Har bir qirra darajalar yigʻindisiga ikki marta qoʻshilishini hisobga olib, qirralar sonini toping.",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 299,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Oddiy yoʻnaltirilmagan graf uchlarining darajalari [2,3,2,1] koʻrinishida. Har bir qirra darajalar yigʻindisiga ikki marta qoʻshilishini hisobga olib, qirralar sonini toping.",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "8"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 300,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "6 ta uchli bogʻlangan, siklsiz graf (daraxt) nechta qirraga ega?",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "10"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 301,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "8 ta uchli, 2 ta bogʻlanganlik komponentidan tashkil topgan va hech qanday siklga ega boʻlmagan grafda nechta qirra mavjud?",
+  "options": [
+   "5",
+   "6",
+   "8",
+   "7"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 302,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "5 ta uchli oddiy graf bogʻlangan va unda aynan 4 ta qirra mavjud. Bu graf qanday graf boʻlishi shart?",
+  "options": [
+   "Sikl-graf",
+   "Daraxt",
+   "Bogʻlanmagan graf",
+   "Toʻliq graf"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 303,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "9 ta uchli bogʻlangan, siklsiz graf (daraxt) nechta qirraga ega?",
+  "options": [
+   "9",
+   "8",
+   "7",
+   "16"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 304,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "4 ta uchga ega oddiy sikl-grafda har bir uchning darajasi nechaga teng?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 305,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "5 ta uchga ega oddiy sikl-grafda har bir uchning darajasi nechaga teng?",
+  "options": [
+   "1",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 306,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "6 ta uchga ega oddiy sikl-grafda har bir uchning darajasi nechaga teng?",
+  "options": [
+   "2",
+   "5",
+   "1",
+   "6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 307,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "7 ta uchga ega oddiy sikl-grafda har bir uchning darajasi nechaga teng?",
+  "options": [
+   "1",
+   "2",
+   "6",
+   "7"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 308,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "V = {a,b,c,d} uchlar toʻplamli grafda qirralar E = {ab, bc, cd} bilan berilgan. a uchning darajasi nechaga teng?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 309,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "V = {a,b,c,d} uchlar toʻplamli grafda qirralar E = {ab, ac, ad} bilan berilgan. a uchning darajasi nechaga teng?",
+  "options": [
+   "5",
+   "3",
+   "6",
+   "4"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 310,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "V = {a,b,c,d} uchlar toʻplamli grafda qirralar E = {ab, bc, ca} bilan berilgan. a uchning darajasi nechaga teng?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 311,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "V = {a,b,c,d} uchlar toʻplamli grafda qirralar E = {ab, bc, cd, da} bilan berilgan. a uchning darajasi nechaga teng?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 312,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Yoʻnaltirilmagan grafning uchlari {a,b,c,d}, qirralari esa {ab, cd}. Uning bogʻlanganlik komponentlari sonini toping.",
+  "options": [
+   "3",
+   "5",
+   "4",
+   "2"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 313,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Yoʻnaltirilmagan grafning uchlari {a,b,c,d}, qirralari esa {ab, bc}. Uning bogʻlanganlik komponentlari sonini toping.",
+  "options": [
+   "5",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 314,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Yoʻnaltirilmagan grafning uchlari {a,b,c,d}, qirralari esa {ab, bc, cd}. Uning bogʻlanganlik komponentlari sonini toping.",
+  "options": [
+   "1",
+   "2",
+   "4",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 315,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "Yoʻnaltirilmagan grafning uchlari {a,b,c,d}, qirralari esa {ab}. Uning bogʻlanganlik komponentlari sonini toping.",
+  "options": [
+   "4",
+   "5",
+   "6",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 316,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "5 ta uchli oddiy grafda qirralar soni eng koʻpi bilan nechta boʻlishi mumkin?",
+  "options": [
+   "20",
+   "25",
+   "11",
+   "10"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 317,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "6 ta uchli oddiy grafda qirralar soni eng koʻpi bilan nechta boʻlishi mumkin?",
+  "options": [
+   "15",
+   "16",
+   "36",
+   "30"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 318,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "7 ta uchli oddiy grafda qirralar soni eng koʻpi bilan nechta boʻlishi mumkin?",
+  "options": [
+   "49",
+   "42",
+   "22",
+   "21"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 319,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "8 ta uchli oddiy grafda qirralar soni eng koʻpi bilan nechta boʻlishi mumkin?",
+  "options": [
+   "56",
+   "28",
+   "29",
+   "64"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 320,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "4 ta uchni bitta bogʻlangan grafga birlashtirish uchun eng kamida nechta qirra kerak?",
+  "options": [
+   "6",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 321,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "5 ta uchni bitta bogʻlangan grafga birlashtirish uchun eng kamida nechta qirra kerak?",
+  "options": [
+   "10",
+   "3",
+   "5",
+   "4"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 322,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "6 ta uchni bitta bogʻlangan grafga birlashtirish uchun eng kamida nechta qirra kerak?",
+  "options": [
+   "6",
+   "4",
+   "5",
+   "15"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 323,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "7 ta uchni bitta bogʻlangan grafga birlashtirish uchun eng kamida nechta qirra kerak?",
+  "options": [
+   "6",
+   "5",
+   "7",
+   "21"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 324,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "v₀,v₁,…,v₃ ketma-ketlikda har bir qoʻshni juft uch qirra bilan tutashgan. Bu ketma-ketlik nimani ifodalaydi?",
+  "options": [
+   "Grafning barcha qirralari",
+   "Grafdagi yurish",
+   "Uchlarning darajalari",
+   "Faqat ajratilgan uchlar toʻplami"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 325,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "v₀,v₁,…,v₄ ketma-ketlikda har bir qoʻshni juft uch qirra bilan tutashgan. Bu ketma-ketlik nimani ifodalaydi?",
+  "options": [
+   "Uchlarning darajalari",
+   "Faqat ajratilgan uchlar toʻplami",
+   "Grafning barcha qirralari",
+   "Grafdagi yurish"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 326,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "v₀,v₁,…,v₅ ketma-ketlikda har bir qoʻshni juft uch qirra bilan tutashgan. Bu ketma-ketlik nimani ifodalaydi?",
+  "options": [
+   "Grafning barcha qirralari",
+   "Faqat ajratilgan uchlar toʻplami",
+   "Uchlarning darajalari",
+   "Grafdagi yurish"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 327,
+  "topic": "Graflar",
+  "level": 1,
+  "q": "v₀,v₁,…,v₆ ketma-ketlikda har bir qoʻshni juft uch qirra bilan tutashgan. Bu ketma-ketlik nimani ifodalaydi?",
+  "options": [
+   "Uchlarning darajalari",
+   "Grafning barcha qirralari",
+   "Faqat ajratilgan uchlar toʻplami",
+   "Grafdagi yurish"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 328,
+  "topic": "Graflar",
+  "level": 2,
+  "q": "5 ta uchli, bogʻlangan grafda 5 ta qirra bor. Grafda aynan bitta sikl mavjud boʻlsa, bir qirrani shu sikldan olib tashlaganda nechta qirra qoladi?",
+  "options": [
+   "3",
+   "6",
+   "5",
+   "4"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 329,
+  "topic": "Graflar",
+  "level": 2,
+  "q": "A,B,C,D,E uchlari va AB,BC,CD,DA,CE qirralari berilgan grafda C uchining darajasi nechaga teng?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 330,
+  "topic": "Graflar",
+  "level": 3,
+  "q": "Oddiy grafda 10 ta uch va 14 ta qirra bor. Darajasi 3 boʻlgan 6 ta uch va darajasi 2 boʻlgan 3 ta uch mavjud. Qolgan bitta uchning darajasini toping.",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "4"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 331,
+  "topic": "Graflar",
+  "level": 3,
+  "q": "A,B,C,D,E,F uchli grafda qirralar AB,BC,CA,CD,DE,EF,FD va BF mavjud. CD va BF qirralari oʻchirilsa, nechta bogʻlanganlik komponenti qoladi?",
+  "options": [
+   "1",
+   "3",
+   "2",
+   "4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 332,
+  "topic": "Graflar",
+  "level": 3,
+  "q": "7 ta uchli bogʻlangan grafning 8 ta qirrasi bor. Grafni biror qirralarni olib tashlab siklsiz va bogʻlangan qilish uchun eng kamida nechta qirra olib tashlash zarur?",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 333,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Yoʻnaltirilgan graf yoylari a → b, a → c, b → c boʻlsa, a uchning chiqish darajasi (undan chiquvchi yoylar soni) nechaga teng?",
+  "options": [
+   "5",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 334,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Yoʻnaltirilgan graf yoylari a → b, b → c, c → d boʻlsa, b uchning chiqish darajasi (undan chiquvchi yoylar soni) nechaga teng?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 335,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Yoʻnaltirilgan graf yoylari a → b, a → c, a → d boʻlsa, a uchning chiqish darajasi (undan chiquvchi yoylar soni) nechaga teng?",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 336,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Yoʻnaltirilgan grafda a → b, b → a, c → a yoylar berilgan. a uchning kirish darajasi nechaga teng?",
+  "options": [
+   "2",
+   "4",
+   "5",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 337,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Yoʻnaltirilgan grafda a → b, b → c, c → d yoylar berilgan. d uchning kirish darajasi nechaga teng?",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "1"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 338,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "5 ta uchdan iborat ildizli daraxtda jami nechta qirra mavjud?",
+  "options": [
+   "5",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 339,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "6 ta uchdan iborat ildizli daraxtda jami nechta qirra mavjud?",
+  "options": [
+   "5",
+   "6",
+   "4",
+   "7"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 340,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "8 ta uchdan iborat ildizli daraxtda jami nechta qirra mavjud?",
+  "options": [
+   "9",
+   "6",
+   "8",
+   "7"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 341,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Bitta ildiz va uning bevosita 2 ta farzand uchidan iborat daraxtda nechta barg (farzandsiz uch) bor?",
+  "options": [
+   "3",
+   "4",
+   "1",
+   "2"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 342,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Bitta ildiz va uning bevosita 4 ta farzand uchidan iborat daraxtda nechta barg (farzandsiz uch) bor?",
+  "options": [
+   "3",
+   "8",
+   "4",
+   "5"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 343,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Bitta ildiz va uning bevosita 5 ta farzand uchidan iborat daraxtda nechta barg (farzandsiz uch) bor?",
+  "options": [
+   "4",
+   "6",
+   "5",
+   "10"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 344,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizli daraxtda ildiz 0-sathda joylashgan. Ildizning bevosita farzandi qaysi sathda joylashadi?",
+  "options": [
+   "2",
+   "1",
+   "0",
+   "3"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 345,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizli daraxtda 1 ta ildiz, uning 3 ta farzandi va bu farzandlarning jami 4 ta farzandi bor. Boshqa uch yoʻq. Barglar va ichki uchlarni qoʻshib, daraxtda nechta uch mavjud?",
+  "options": [
+   "8",
+   "7",
+   "9",
+   "10"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 346,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizdan 3 ta qirra orqali erishiladigan uchning sathi nechaga teng? Ildiz 0-sath deb olingan.",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "6"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 347,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizdan 4 ta qirra orqali erishiladigan uchning sathi nechaga teng? Ildiz 0-sath deb olingan.",
+  "options": [
+   "8",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 348,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizdan 5 ta qirra orqali erishiladigan uchning sathi nechaga teng? Ildiz 0-sath deb olingan.",
+  "options": [
+   "6",
+   "10",
+   "4",
+   "5"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 349,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizdan 6 ta qirra orqali erishiladigan uchning sathi nechaga teng? Ildiz 0-sath deb olingan.",
+  "options": [
+   "12",
+   "5",
+   "7",
+   "6"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 350,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizli daraxtda har bir uchning (ildizdan boshqa) yagona ota uchi bor. Agar jami 3 ta uch boʻlsa, nechta ota–farzand bogʻlanishi mavjud?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 351,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizli daraxtda har bir uchning (ildizdan boshqa) yagona ota uchi bor. Agar jami 4 ta uch boʻlsa, nechta ota–farzand bogʻlanishi mavjud?",
+  "options": [
+   "6",
+   "4",
+   "3",
+   "2"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 352,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizli daraxtda har bir uchning (ildizdan boshqa) yagona ota uchi bor. Agar jami 5 ta uch boʻlsa, nechta ota–farzand bogʻlanishi mavjud?",
+  "options": [
+   "3",
+   "8",
+   "5",
+   "4"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 353,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizli daraxtda har bir uchning (ildizdan boshqa) yagona ota uchi bor. Agar jami 6 ta uch boʻlsa, nechta ota–farzand bogʻlanishi mavjud?",
+  "options": [
+   "5",
+   "6",
+   "10",
+   "4"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 354,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "v dan w ga yoʻnaltirilgan yoy v → w bilan yozilgan. Ushbu yoyga mos xulosa qaysinisi?",
+  "options": [
+   "Yoyning yoʻnalishi aniqlanmagan",
+   "Yoy w dan chiqib v ga kiradi",
+   "v va w orasida hech qanday bogʻlanish yoʻq",
+   "Yoy v dan chiqadi va w ga kiradi"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 355,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizli daraxtning ildizi 0-sathda. v uch 2-sathda, uning yagona farzandi w boʻlsa, w ning sathi nechchi?",
+  "options": [
+   "4",
+   "3",
+   "1",
+   "2"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 356,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Yoʻnaltirilgan grafda a → b, b → c, c → d yoylar bor. a dan d ga ketma-ket yoʻnaltirilgan yoylar orqali boriladigan yurish uzunligi nechta yoy?",
+  "options": [
+   "2",
+   "3",
+   "4",
+   "1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 357,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 1,
+  "q": "Ildizli daraxtning ildizidan b uchiga 3 ta qirra, b dan c uchiga yana 2 ta qirra boʻlsa, c uchining sathi nechchi? Ildiz 0-sathda.",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "6"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 358,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 2,
+  "q": "Ildizli daraxtda ildizning 3 ta farzandi bor. Ularning har biri yana 2 tadan farzandga ega, boshqa uch yoʻq. Daraxtda nechta uch bor?",
+  "options": [
+   "9",
+   "10",
+   "13",
+   "7"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 359,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 2,
+  "q": "Ildizli daraxtda 15 ta uch boʻlib, 6 tasi ichki uch (kamida bir farzandga ega). Barglar sonini toping.",
+  "options": [
+   "6",
+   "8",
+   "9",
+   "10"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 360,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 2,
+  "q": "Yoʻnaltirilgan grafda jami 9 ta yoy mavjud. Barcha uchlarning kirish darajalari yigʻindisi nechaga teng?",
+  "options": [
+   "9",
+   "10",
+   "8",
+   "18"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 361,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 2,
+  "q": "Ildizli daraxtda ildizning 2 ta farzandi, ularning har birining 3 tadan farzandi bor. Qolgan uchlar barg. Nechta qirra mavjud?",
+  "options": [
+   "8",
+   "7",
+   "9",
+   "6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 362,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 2,
+  "q": "Ildizli daraxtning 18 ta uchi bor. Ulardan 7 tasi ichki uch boʻlsa, barglar soni nechta?",
+  "options": [
+   "11",
+   "7",
+   "12",
+   "10"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 363,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 3,
+  "q": "Ildizli daraxtda har bir ichki uchning aynan 2 ta farzandi bor. Agar ichki uchlar soni 6 ta boʻlsa, barglar sonini aniqlang.",
+  "options": [
+   "6",
+   "8",
+   "7",
+   "12"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 364,
+  "topic": "Yo‘naltirilgan graflar va daraxtlar",
+  "level": 3,
+  "q": "Ildizli daraxtda ildizning 3 ta farzandi bor, ulardan birining 2 ta farzandi, ikkinchisining 1 ta farzandi, uchinchisining esa 3 ta farzandi bor. Boshqa uch yoʻq. Daraxtning nechta qirrasi bor?",
+  "options": [
+   "10",
+   "8",
+   "9",
+   "12"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 365,
+  "topic": "Modulli arifmetika",
+  "level": 2,
+  "q": "a mod m yozuvi a ni m ga boʻlgandagi qoldiqni bildiradi. 17 mod 5 ni toping.",
+  "options": [
+   "4",
+   "5",
+   "3",
+   "2"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 366,
+  "topic": "Modulli arifmetika",
+  "level": 2,
+  "q": "a mod m yozuvi a ni m ga boʻlgandagi qoldiqni bildiradi. 26 mod 6 ni toping.",
+  "options": [
+   "4",
+   "3",
+   "6",
+   "2"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 367,
+  "topic": "Modulli arifmetika",
+  "level": 2,
+  "q": "a mod m yozuvi boʻlish qoldigʻi. 31 sonini 6 ga boʻlgandagi qoldiqni toping.",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "5"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 368,
+  "topic": "Modulli arifmetika",
+  "level": 2,
+  "q": "a mod m yozuvi a ni m ga boʻlgandagi qoldiqni bildiradi. 50 mod 8 ni toping.",
+  "options": [
+   "8",
+   "4",
+   "2",
+   "3"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 369,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "Bu yerda a mod m — boʻlish qoldigʻi. (7+9) mod 5 ni toping.",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 370,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "Bu yerda a mod m — boʻlish qoldigʻi. (12+8) mod 7 ni toping.",
+  "options": [
+   "9",
+   "8",
+   "7",
+   "6"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 371,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "Bu yerda a mod m — boʻlish qoldigʻi. (15+11) mod 6 ni toping.",
+  "options": [
+   "2",
+   "4",
+   "3",
+   "5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 372,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "Bu yerda a mod m — boʻlish qoldigʻi. (19+13) mod 8 ni toping.",
+  "options": [
+   "7",
+   "2",
+   "0",
+   "1"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 373,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "4⋅5 koʻpaytma 7 ga boʻlinganda qanday qoldiq qoladi?",
+  "options": [
+   "9",
+   "6",
+   "7",
+   "8"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 374,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "3⋅8 koʻpaytma 5 ga boʻlinganda qanday qoldiq qoladi?",
+  "options": [
+   "5",
+   "6",
+   "7",
+   "4"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 375,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "6⋅7 koʻpaytma 9 ga boʻlinganda qanday qoldiq qoladi?",
+  "options": [
+   "7",
+   "6",
+   "8",
+   "9"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 376,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "7⋅8 koʻpaytma 11 ga boʻlinganda qanday qoldiq qoladi?",
+  "options": [
+   "10",
+   "2",
+   "1",
+   "3"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 377,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "a ≡ b (mod m) belgisi a va b sonlari m ga boʻlinganda bir xil qoldiq berishini anglatadi. 17 ≡ 2 (mod 5) taqqoslama uchun nima toʻgʻri?",
+  "options": [
+   "Qoldiq har doim m ga teng",
+   "Taqqoslama yolgʻon",
+   "Tenglama haqiqiy sonlarda yechilmaydi",
+   "Taqqoslama rost"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 378,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "a ≡ b (mod m) bir xil qoldiqni anglatadi. 29 ≡ 4 (mod 6) taqqoslamani baholang.",
+  "options": [
+   "Rost, ikkala son musbat",
+   "Rost, 29−4 juft",
+   "Yolgʻon, chunki 29 ning qoldigʻi 5, 4 ning qoldigʻi 4",
+   "Rost, ikkala qoldiq ham 4"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 379,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "8 moduli boʻyicha 19 soni bilan bir sinfda boʻlgan eng kichik nomanfiy sonni toping.",
+  "options": [
+   "2",
+   "5",
+   "3",
+   "1"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 380,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "m = 7 boʻlganda, a ≡ 2 (mod 7) ni qanoatlantiradigan qaysi son berilgan?",
+  "options": [
+   "16",
+   "17",
+   "14",
+   "20"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 381,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "24 soatlik vaqt hisobida soat 9 : 00 dan 7 soat oʻtgach soat nechchi boʻladi? Javobni soatning butun sonli qiymatida yozing.",
+  "options": [
+   "4",
+   "16",
+   "18",
+   "17"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 382,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "24 soatlik vaqt hisobida soat 11 : 00 dan 6 soat oʻtgach soat nechchi boʻladi? Javobni soatning butun sonli qiymatida yozing.",
+  "options": [
+   "19",
+   "18",
+   "17",
+   "5"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 383,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "24 soatlik vaqt hisobida soat 20 : 00 dan 9 soat oʻtgach soat nechchi boʻladi? Javobni soatning butun sonli qiymatida yozing.",
+  "options": [
+   "6",
+   "17",
+   "5",
+   "7"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 384,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "24 soatlik vaqt hisobida soat 22 : 00 dan 8 soat oʻtgach soat nechchi boʻladi? Javobni soatning butun sonli qiymatida yozing.",
+  "options": [
+   "8",
+   "7",
+   "18",
+   "6"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 385,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "Hafta kunlari dushanbadan yakshanbagacha mos ravishda 0,1,…,6 bilan belgilangan. Bugun 2-kun boʻlsa, 10 kundan soʻng kunning raqami nechchi boʻladi?",
+  "options": [
+   "1",
+   "0",
+   "6",
+   "5"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 386,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "Hafta kunlari dushanbadan yakshanbagacha mos ravishda 0,1,…,6 bilan belgilangan. Bugun 1-kun boʻlsa, 14 kundan soʻng kunning raqami nechchi boʻladi?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "1"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 387,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "Hafta kunlari dushanbadan yakshanbagacha mos ravishda 0,1,…,6 bilan belgilangan. Bugun 5-kun boʻlsa, 9 kundan soʻng kunning raqami nechchi boʻladi?",
+  "options": [
+   "3",
+   "1",
+   "0",
+   "2"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 388,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "Hafta kunlari dushanbadan yakshanbagacha mos ravishda 0,1,…,6 bilan belgilangan. Bugun 6-kun boʻlsa, 16 kundan soʻng kunning raqami nechchi boʻladi?",
+  "options": [
+   "4",
+   "2",
+   "3",
+   "1"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 389,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "24 sonini 5 ga boʻlganda hosil boʻladigan qoldiqni aniqlang.",
+  "options": [
+   "6",
+   "4",
+   "5",
+   "7"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 390,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "28 sonini 6 ga boʻlganda hosil boʻladigan qoldiqni aniqlang.",
+  "options": [
+   "4",
+   "6",
+   "7",
+   "5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 391,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "43 sonini 9 ga boʻlganda hosil boʻladigan qoldiqni aniqlang.",
+  "options": [
+   "4",
+   "7",
+   "8",
+   "9"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 392,
+  "topic": "Modulli arifmetika",
+  "level": 1,
+  "q": "55 sonini 7 ga boʻlganda hosil boʻladigan qoldiqni aniqlang.",
+  "options": [
+   "7",
+   "8",
+   "6",
+   "9"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 393,
+  "topic": "Modulli arifmetika",
+  "level": 2,
+  "q": "Hafta kunlari dushanbadan yakshanbagacha mos ravishda 0,1,…,6 bilan belgilangan. 7 kunlik haftada bugun payshanba boʻlsa, 100 kundan keyin haftaning qaysi kuni boʻladi?",
+  "options": [
+   "5",
+   "2",
+   "3",
+   "4"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 394,
+  "topic": "Modulli arifmetika",
+  "level": 3,
+  "q": "a ≡ 4 (mod 9), b ≡ 7 (mod 9) (yaʼni 9 ga boʻlgandagi qoldiqlar 4 va 7) boʻlsa, (3a+2b) mod 9 ni toping.",
+  "options": [
+   "5",
+   "7",
+   "6",
+   "8"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 395,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "2 ta mustaqil tanga bir martadan tashlansa, har biri gerb yoki raqam tomoni bilan tushishi mumkin. Teng imkoniyatli natijalar soni nechta?",
+  "options": [
+   "6",
+   "4",
+   "7",
+   "2"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 396,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "3 ta mustaqil tanga bir martadan tashlansa, har biri gerb yoki raqam tomoni bilan tushishi mumkin. Teng imkoniyatli natijalar soni nechta?",
+  "options": [
+   "8",
+   "4",
+   "10",
+   "6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 397,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "4 ta tanga tashlanadi. Kamida bir marta gerb tushish ehtimolini toping; barcha 16 natija teng imkoniyatli.",
+  "options": [
+   "15/16",
+   "8/16",
+   "1/16",
+   "4/16"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 398,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "5 ta tanga mustaqil tashlanganda hammasi raqam tomoni bilan tushish ehtimoli qanday?",
+  "options": [
+   "1/2",
+   "1/32",
+   "1/16",
+   "5/32"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 399,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Adolatli olti yoqli kubik bir marta tashlandi. X ≤ 2 hodisasiga mos qulay natijalar soni nechta?",
+  "options": [
+   "2",
+   "1",
+   "3",
+   "4"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 400,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Adolatli oʻyin kubigi tashlanganda tub son (2,3,5) tushish ehtimolini toping.",
+  "options": [
+   "1/2",
+   "1/3",
+   "2/3",
+   "1/6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 401,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Adolatli olti yoqli kubik bir marta tashlanganda 4 ga karrali son tushish ehtimolini toping.",
+  "options": [
+   "1/6",
+   "1/2",
+   "1/3",
+   "2/3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 402,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Adolatli olti yoqli kubik bir marta tashlandi. X ≤ 5 hodisasiga mos qulay natijalar soni nechta?",
+  "options": [
+   "6",
+   "5",
+   "4",
+   "1"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 403,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "3 ta tanga mustaqil tashlanganda aynan 1 marta gerb tushish ehtimoli nechaga teng? Barcha 2³ natija teng imkoniyatli.",
+  "options": [
+   "3/8",
+   "1/8",
+   "4/8",
+   "5/8"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 404,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "4 ta tanga mustaqil tashlanganda aynan 1 marta gerb tushish ehtimoli nechaga teng? Barcha 2⁴ natija teng imkoniyatli.",
+  "options": [
+   "5/16",
+   "1/16",
+   "4/16",
+   "12/16"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 405,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "4 ta tanga mustaqil tashlanganda aynan 2 marta gerb tushish ehtimoli nechaga teng? Barcha 2⁴ natija teng imkoniyatli.",
+  "options": [
+   "10/16",
+   "1/16",
+   "6/16",
+   "7/16"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 406,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "5 ta tanga mustaqil tashlanganda aynan 2 marta gerb tushish ehtimoli nechaga teng? Barcha 2⁵ natija teng imkoniyatli.",
+  "options": [
+   "1/32",
+   "10/32",
+   "11/32",
+   "22/32"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 407,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Qutida 2 ta qizil va 3 ta koʻk shar bor. Bir shar tasodifiy tanlansa, uning qizil boʻlish ehtimolini toping.",
+  "options": [
+   "3/5",
+   "1/5",
+   "2/6",
+   "2/5"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 408,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Qutida 3 ta qizil va 5 ta koʻk shar bor. Bir shar tasodifiy tanlansa, uning qizil boʻlish ehtimolini toping.",
+  "options": [
+   "3/9",
+   "3/8",
+   "5/8",
+   "1/8"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 409,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Qutida 4 ta qizil va 3 ta koʻk shar bor. Bir shar tasodifiy tanlansa, uning qizil boʻlish ehtimolini toping.",
+  "options": [
+   "3/7",
+   "1/7",
+   "4/8",
+   "4/7"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 410,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Qutida 5 ta qizil va 4 ta koʻk shar bor. Bir shar tasodifiy tanlansa, uning qizil boʻlish ehtimolini toping.",
+  "options": [
+   "4/9",
+   "5/10",
+   "5/9",
+   "1/9"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 411,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Biri 3 xil, ikkinchisi 4 xil teng imkoniyatli natijaga ega ikkita mustaqil tajriba oʻtkazilsa, juft natijalar soni nechta?",
+  "options": [
+   "8",
+   "13",
+   "7",
+   "12"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 412,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Biri 4 xil, ikkinchisi 5 xil teng imkoniyatli natijaga ega ikkita mustaqil tajriba oʻtkazilsa, juft natijalar soni nechta?",
+  "options": [
+   "21",
+   "9",
+   "20",
+   "15"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 413,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Ikki alohida qutining birinchisida 3 ta oq va 2 ta qora, ikkinchisida 2 ta oq va 3 ta qora shar bor. Har biridan bittadan shar olinganda ikkalasi oq boʻlish ehtimolini toping.",
+  "options": [
+   "12/25",
+   "9/25",
+   "6/25",
+   "5/25"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 414,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Biri 6 xil, ikkinchisi 5 xil teng imkoniyatli natijaga ega ikkita mustaqil tajriba oʻtkazilsa, juft natijalar soni nechta?",
+  "options": [
+   "11",
+   "31",
+   "25",
+   "30"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 415,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Adolatli 6 yoqli kubik tashlanganda X > 1 hodisasiga mos qulay natijalar soni nechta?",
+  "options": [
+   "1",
+   "4",
+   "6",
+   "5"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 416,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Adolatli 6 yoqli kubik tashlanganda X > 2 hodisasiga mos qulay natijalar soni nechta?",
+  "options": [
+   "4",
+   "3",
+   "2",
+   "5"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 417,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Adolatli 6 yoqli kubik tashlanganda X > 3 hodisasiga mos qulay natijalar soni nechta?",
+  "options": [
+   "4",
+   "2",
+   "5",
+   "3"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 418,
+  "topic": "Ehtimollar",
+  "level": 1,
+  "q": "Adolatli 6 yoqli kubik tashlanganda X > 4 hodisasiga mos qulay natijalar soni nechta?",
+  "options": [
+   "2",
+   "4",
+   "1",
+   "3"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 419,
+  "topic": "Ehtimollar",
+  "level": 2,
+  "q": "Qutida 2 ta qizil, 2 ta koʻk shar bor. Qaytarmasdan ketma-ket 2 ta shar olinganda ikkalasi qizil boʻlish ehtimolini toping.",
+  "options": [
+   "4/16",
+   "2/12",
+   "1/12",
+   "2/4"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 420,
+  "topic": "Ehtimollar",
+  "level": 2,
+  "q": "Qutida 3 ta qizil, 2 ta koʻk shar bor. Qaytarmasdan ketma-ket 2 ta shar olinganda ikkalasi qizil boʻlish ehtimolini toping.",
+  "options": [
+   "2/20",
+   "9/25",
+   "3/5",
+   "6/20"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 421,
+  "topic": "Ehtimollar",
+  "level": 2,
+  "q": "Qutida 3 ta qizil, 3 ta koʻk shar bor. Qaytarmasdan ketma-ket 2 ta shar olinganda ikkalasi qizil boʻlish ehtimolini toping.",
+  "options": [
+   "6/30",
+   "1/30",
+   "9/36",
+   "3/6"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 422,
+  "topic": "Ehtimollar",
+  "level": 2,
+  "q": "Qutida 4 ta qizil, 2 ta koʻk shar bor. Qaytarmasdan ketma-ket 2 ta shar olinganda ikkalasi qizil boʻlish ehtimolini toping.",
+  "options": [
+   "16/36",
+   "12/30",
+   "4/6",
+   "2/30"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 423,
+  "topic": "Ehtimollar",
+  "level": 3,
+  "q": "Ikkita adolatli kubik tashlanganda ularning yigʻindisi kamida 10 boʻlishi va kamida bittasining qiymati juft boʻlishi ehtimolini toping. 36 ta tartibli natija teng imkoniyatli.",
+  "options": [
+   "5/36",
+   "4/36",
+   "8/36",
+   "6/36"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 424,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 2,
+  "q": "Chiziqli algoritmda bajariladigan amallar soni kirish hajmi n ga teng. n = 20 boʻlsa, qancha amal bajariladi?",
+  "options": [
+   "40",
+   "400",
+   "20",
+   "21"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 425,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 2,
+  "q": "Chiziqli algoritmda bajariladigan amallar soni kirish hajmi n ga teng. n = 80 boʻlsa, qancha amal bajariladi?",
+  "options": [
+   "81",
+   "80",
+   "160",
+   "6400"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 426,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 2,
+  "q": "T(n) = 5n+4 amal bajaradigan algoritm uchun n = 10 boʻlsa, T(n) ni hisoblang.",
+  "options": [
+   "59",
+   "45",
+   "54",
+   "50"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 427,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 2,
+  "q": "Ikki ichma-ich siklning har biri n martadan ishlaydi, tana qismi har bir juftlikda bir marta bajariladi. n = 5 boʻlganda tana necha marta bajariladi?",
+  "options": [
+   "25",
+   "5",
+   "10",
+   "30"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 428,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Ikki ichma-ich siklning har biri n martadan ishlaydi, tana qismi har bir juftlikda bir marta bajariladi. n = 8 boʻlganda tana necha marta bajariladi?",
+  "options": [
+   "16",
+   "64",
+   "72",
+   "8"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 429,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Ikki ichma-ich siklning har biri n martadan ishlaydi, tana qismi har bir juftlikda bir marta bajariladi. n = 10 boʻlganda tana necha marta bajariladi?",
+  "options": [
+   "110",
+   "20",
+   "10",
+   "100"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 430,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Tashqi sikl 5 marta, ichki sikl esa tashqi siklning i-qadamida aynan i marta ishlaydi (i = 1,2,3,4,5). Asosiy amal necha marta bajariladi?",
+  "options": [
+   "15",
+   "20",
+   "25",
+   "10"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 431,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Bajariladigan amallar soni kirish hajmidan qatʼi nazar 10 ga teng boʻlgan algoritmning asimptotik oʻsish tartibi qaysinisi?",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(n³)",
+   "O(n²)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 432,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "T(n) = 5n+100 formula bajariladigan amallar sonini ifodalaydi. Katta n lar uchun mos oʻsish tartibi qaysinisi?",
+  "options": [
+   "O(n)",
+   "O(1)",
+   "O(n³)",
+   "O(n²)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 433,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "T(n) = 3n²+7n+9 amallar sonining katta n lar uchun oʻsish tartibi qaysinisi?",
+  "options": [
+   "O(n²)",
+   "O(1)",
+   "O(n)",
+   "O(n³)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 434,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Bajariladigan amallar soni kirish hajmidan qatʼi nazar 100 ga teng boʻlgan algoritmning asimptotik oʻsish tartibi qaysinisi?",
+  "options": [
+   "O(n²)",
+   "O(n)",
+   "O(n³)",
+   "O(1)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 435,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "T(n) = n²+n amallar soni berilgan. n = 6 uchun T(n) ni hisoblang.",
+  "options": [
+   "72",
+   "36",
+   "42",
+   "30"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 436,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "T(n) = n²+n amallar soni berilgan. n = 8 uchun T(n) ni hisoblang.",
+  "options": [
+   "64",
+   "56",
+   "128",
+   "72"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 437,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "T(n) = n²+n amallar soni berilgan. n = 10 uchun T(n) ni hisoblang.",
+  "options": [
+   "100",
+   "200",
+   "90",
+   "110"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 438,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "T(n) = n²+n amallar soni berilgan. n = 12 uchun T(n) ni hisoblang.",
+  "options": [
+   "156",
+   "132",
+   "288",
+   "144"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 439,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "n qiymati 6 dan 12 ga ortganda n² amallar soni necha marta ortadi?",
+  "options": [
+   "16",
+   "4",
+   "8",
+   "2"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 440,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Chiziqli algoritm amallar soni kirish hajmi n ga mutanosib. n ikki marta ortsa, amallar soni necha marta ortadi?",
+  "options": [
+   "8",
+   "2",
+   "1",
+   "4"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 441,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "n qiymati 20 dan 40 ga ortganda n² amallar soni necha marta ortadi?",
+  "options": [
+   "16",
+   "4",
+   "8",
+   "2"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 442,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "n qiymati 50 dan 100 ga ortganda n² amallar soni necha marta ortadi?",
+  "options": [
+   "8",
+   "16",
+   "2",
+   "4"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 443,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Siklning i-qadamida i ta amal bajariladi, bunda i = 1,2,3,4. Jami nechta amal bajariladi?",
+  "options": [
+   "10",
+   "8",
+   "4",
+   "16"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 444,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Algoritmda tashqi sikl n marta, ichki sikl har bir tashqi qadamda 3 marta ishlaydi. n = 6 boʻlsa, asosiy amal jami necha marta bajariladi?",
+  "options": [
+   "6",
+   "36",
+   "37",
+   "18"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 445,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Tashqi sikl 8 marta, har birida ichki sikl 16 marta ishlaydi. Har bir ichki iteratsiya bitta amal bajarsa, jami amallar soni nechta?",
+  "options": [
+   "128",
+   "24",
+   "64",
+   "256"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 446,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Algoritmda tashqi sikl n marta, ichki sikl har bir tashqi qadamda 3 marta ishlaydi. n = 10 boʻlsa, asosiy amal jami necha marta bajariladi?",
+  "options": [
+   "10",
+   "30",
+   "100",
+   "60"
+  ],
+  "answer": 1
+ },
+ {
+  "id": 447,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Massivning i-indeksli elementiga toʻgʻridan toʻgʻri murojaat qilish uchun bajariladigan amallar soni n ga bogʻliq boʻlmasa, qaysi belgilash mos?",
+  "options": [
+   "O(1)",
+   "O(n)",
+   "O(n²)",
+   "O(2ⁿ)"
+  ],
+  "answer": 0
+ },
+ {
+  "id": 448,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Bitta sikl n marta ishlasa va har safar oʻzgarmas ish bajarilsa, vaqt murakkabligi odatda qanday baholanadi?",
+  "options": [
+   "O(n³)",
+   "O(n²)",
+   "O(1)",
+   "O(n)"
+  ],
+  "answer": 3
+ },
+ {
+  "id": 449,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 1,
+  "q": "Oʻzaro ichma-ich joylashgan ikkita n martalik siklning umumiy oʻsish tartibi qaysinisi?",
+  "options": [
+   "O(n)",
+   "O(n³)",
+   "O(n²)",
+   "O(1)"
+  ],
+  "answer": 2
+ },
+ {
+  "id": 450,
+  "topic": "Algoritmlar murakkabligi",
+  "level": 3,
+  "q": "Algoritmda birinchi sikl i = 1 dan 12 gacha har gal i ta, undan keyingi ikki ichma-ich sikl esa 12 martadan ishlaydi. Har bir takrorlanishda bitta amal bajarilsa, jami necha amal bajariladi?",
+  "options": [
+   "234",
+   "222",
+   "156",
+   "144"
+  ],
+  "answer": 1
+ }
+]

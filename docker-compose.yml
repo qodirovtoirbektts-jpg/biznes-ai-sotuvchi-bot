@@ -1,9 +1,11 @@
 services:
   bot:
     build: .
-    container_name: sotuvchi_ai_bot
+    container_name: diskret_quiz_bot
     restart: unless-stopped
     env_file:
       - .env
+    environment:
+      - DATABASE_URL=sqlite+aiosqlite:////app/storage/quiz.db
     volumes:
-      - ./sotuvchi.db:/app/sotuvchi.db
+      - ./storage:/app/storage

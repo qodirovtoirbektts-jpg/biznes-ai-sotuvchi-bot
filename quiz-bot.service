@@ -1,0 +1,14 @@
+[Unit]
+Description=Diskret matematika test (Telegram quiz bot)
+After=network.target
+
+[Service]
+Type=simple
+WorkingDirectory=/opt/quiz_bot
+ExecStart=/opt/quiz_bot/.venv/bin/python run.py
+Restart=always
+RestartSec=5
+EnvironmentFile=/opt/quiz_bot/.env
+
+[Install]
+WantedBy=multi-user.target

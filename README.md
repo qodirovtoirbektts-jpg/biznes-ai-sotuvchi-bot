@@ -1,155 +1,93 @@
-# 🚀 Biznes AI Sotuvchi — Telegram Savdo & Maslahatchi Boti
+# Diskret matematika test — Telegram quiz bot
 
-Ushbu loyiha har qanday savdo yoki xizmat koʻrsatish biznesi uchun moʻljallangan universal **Telegram AI Sotuvchi Maslahatchi** boti hisoblanadi. Bot mahsulotlarni taqdim etadi, savat va buyurtmalarni boshqaradi, mijozlarning erkin matnli va ovozli savollariga **Google Gemini AI** orqali professional sotuvchi sifatida javob beradi hamda adminlarga real vaqtda buyurtmalarni nazorat qilish imkonini beradi.
+Diskret matematika (2-kurs) fanidan yakuniy testga tayyorlanish uchun Telegram bot. Bazada 450 ta savol bor, ular «Diskret matematika 2-kurs testlar» PDF faylidan olingan (tuzuvchi: Erkin Aliyev).
 
----
+Savollar Telegram'ning quiz-soʻrovnomasi koʻrinishida keladi: variant bosilishi bilan toʻgʻri javob yashil, xatosi qizil boʻlib koʻrinadi va keyingi savol oʻzi yuboriladi. Test oxirida ball, baho va sarflangan vaqt chiqadi.
 
-## 🌟 Asosiy Imkoniyatlar
+## Imkoniyatlar
 
-1. **🤖 Aqlli AI Sotuvchi (Gemini 1.5 Flash / Smart Heuristic Fallback):**
-   - Mijozning mahsulotlar boʻyicha savollariga, narx soʻrovlariga, tavsiya talablariga professional sotuvchi sifatida javob beradi.
-   - Javoblar ichidan mos tovarlarni avtomatik aniqlab, bir bosishda savatga qoʻshish inline tugmalarini chiqaradi.
-   - Ovozli xabarlarni (`.ogg` audio) toʻgʻridan-toʻgʻri tahlil qilib, matnga oʻgiradi va sotuv taklifini beradi.
-   - Gemini API kaliti kiritilmagan holatda ham aqlli kalit soʻzlar va koʻp tilli sinonimlar asosida toʻxtovsiz ishlaydi.
+- **Aralash test**: barcha mavzulardan 10, 20, 30, 50 ta yoki hamma 450 ta savol.
+- **Mavzu boʻyicha test**: 11 ta mavzudan biri (toʻplamlar, akslantirishlar, munosabatlar, mulohazalar mantiqi, isbotlash usullari, kombinatorika, graflar, yoʻnaltirilgan graflar va daraxtlar, modulli arifmetika, ehtimollar, algoritmlar murakkabligi).
+- **Oʻrta va qiyin savollar**: PDF'da `??` va `???` bilan belgilangan savollargina.
+- **Xatolar ustida ishlash**: xato qilingan har bir savol saqlanadi va qayta beriladi. Toʻgʻri javob berilsa, roʻyxatdan oʻchadi. Koʻp xato qilingan savol birinchi keladi.
+- **Natijalar**: ishlangan testlar, umumiy foiz va oxirgi 5 ta test.
+- Variantlar har safar aralashtiriladi, shuning uchun javobni joyidan emas, mazmunidan eslab qolishga toʻgʻri keladi.
+- Har bir savolga vaqt berish mumkin (`QUESTION_TIME`). Vaqt tugasa, savol xato hisoblanadi.
+- Baho OTMlardagi 100 ballik tizim boʻyicha: 86% dan — aʼlo, 71% — yaxshi, 56% — qoniqarli.
 
-2. **🛍 Interaktiv Katalog va Mahsulotlar:**
-   - Kategoriyalar va mahsulot kartochkalari (rasm, tavsif, narx, mavjudlik soni).
-   - Har bir tovar ostida `[➕ Savatga qoʻshish]`, `[➖ / ➕ Miqdor]`, va `[💬 AI dan ushbu mahsulot haqida soʻrash]` tugmalari.
+## Savollar bazasi haqida
 
-3. **🛒 Savat va Buyurtmani Rasmiylashtirish (Checkout FSM):**
-   - Savat tarkibini interaktiv oʻzgartirish (qoʻshish, ayirish, oʻchirish, tozalash).
-   - Qulay buyurtma berish bosqichlari:
-     - Ism kiritish
-     - Telefon raqamni kontakt tugmasi yoki matn orqali yuborish
-     - Yetkazib berish manzilini matn yoki Telegram geolokatsiyasi orqali yuborish
-     - Toʻlov usulini tanlash (Naqd, Click, Payme)
-   - Avtomatik noyob buyurtma raqami yaratilishi (`#261028-4821`).
+PDF'da toʻgʻri javoblar belgilanmagan edi, shuning uchun har bir savol qoʻlda yechib chiqilgan. Javoblar `tools/build.py` ichidagi `ANSWERS` roʻyxatida turibdi. PDF'dan matn chiqarilganda ustki va pastki indekslar (x², f⁻¹, Aᶜ, K₄, P₅, kasrlar) yoʻqolib qolgan edi, ular ham shu faylda qoʻlda tiklangan.
 
-4. **👑 Qulay Admin Paneli (`/admin`):**
-   - Yangi buyurtma tushishi bilan barcha adminlarga darhol buyurtma tafsilotlari va xaridor geolokatsiyasi yetib boradi.
-   - Inline holat boshqaruvi: `[✅ Qabul qilish]`, `[🚚 Yetkazilmoqda]`, `[🏁 Bajarildi]`, `[❌ Bekor qilish]`. Holat oʻzgarganda xaridorga Telegram orqali darhol bildirishnoma boradi.
-   - Yangi mahsulot qoʻshish (FSM orqali tovar nomi, narxi, tavsifi va rasmini kiritish).
-   - Kunlik va umumiy savdo statistikasi (buyurtmalar soni va jami tushum).
-   - AI sotuvchi yoʻriqnomasini (System Prompt) Telegram ichidan oʻzgartirish.
+Agar biror javob xato deb topilsa:
 
-5. **🌐 Koʻp Tillilik (i18n):**
-   - Oʻzbekcha (Lotin) 🇺🇿
-   - Ўзбекча (Кирилл) 🇺🇿
-   - Русский 🇷🇺
+1. `tools/build.py` dagi `ANSWERS` roʻyxatida shu savolning raqamini toʻgʻrilang (savol `id` si minus 1, variantlar 0 dan sanaladi).
+2. Bazani qayta yigʻing: `python tools/build.py tools/raw.json`
+3. Testlarni ishga tushiring: `pytest`
 
----
+`tools/extract.py` — PDF'dan `raw.json` ni qayta chiqarish uchun (PyMuPDF kerak, bot ishlashi uchun shart emas).
 
-## 🛠 Texnologiyalar
-
-- **Python:** 3.12+
-- **Telegram Bot Framework:** `aiogram 3.17+`
-- **Database:** SQLite (Async SQLAlchemy 2.0 + `aiosqlite`)
-- **AI Integratsiya:** Google Gemini Generative AI (`google-generativeai`)
-- **Konfiguratsiya:** `pydantic-settings`, `.env`
-- **Testlash:** `pytest`, `pytest-asyncio`
-- **Deploy:** Docker, Docker Compose, Systemd service
-
----
-
-## 📁 Loyiha Tuzilmasi
+## Loyiha tuzilmasi
 
 ```
-d:/Telegram bot 2/
-├── bot/
-│   ├── config.py             # Pydantic sozlamalar (.env yuklanishi)
-│   ├── database/
-│   │   ├── base.py           # DeclarativeBase
-│   │   ├── models.py         # User, Category, Product, CartItem, Order, OrderItem modellar
-│   │   ├── session.py        # Async engine va session fabrikasi
-│   │   └── seed.py           # Boshlangʻich mahsulotlar va toifalar
-│   ├── handlers/
-│   │   ├── common.py         # /start, /til, doʻkon haqida, bogʻlanish
-│   │   ├── catalog.py        # Mahsulotlar katalogi va tovar kartalari
-│   │   ├── cart.py           # Savat boshqaruvi
-│   │   ├── checkout.py       # Buyurtma rasmiylashtirish FSM
-│   │   ├── orders.py         # Xaridorning oʻz buyurtmalari
-│   │   ├── voice.py          # Ovozli xabarlarni AI bilan ishlash
-│   │   ├── ai_chat.py        # Erkin matnli savollar va AI sotuvchi javoblari
-│   │   └── admin.py          # Admin paneli, buyurtma statuslari, statistika
-│   ├── keyboards/
-│   │   ├── reply.py          # Asosiy menyu, kontakt, lokatsiya tugmalari
-│   │   └── inline.py         # Tillar, toifalar, savat, admin amallari tugmalari
-│   ├── middlewares/
-│   │   └── user_middleware.py # Foydalanuvchini roʻyxatga olish va DB sessiyasi
-│   ├── services/
-│   │   ├── catalog_service.py # Katalog CRUD
-│   │   ├── cart_service.py   # Savat hisob-kitoblari
-│   │   ├── order_service.py  # Buyurtma yaratish va statistika
-│   │   └── gemini_sales.py   # Gemini AI sotuvchi va ovozli xabar tahlili
-│   └── utils/
-│       ├── i18n.py           # 3 tildagi matnlar va tarjimalar
-│       └── formatters.py     # Narxlar, cheklar va buyurtma formatlari
-├── tests/
-│   ├── test_models.py        # Baza modellari testi
-│   ├── test_cart_order.py    # Savat va buyurtma sikli testi
-│   └── test_sales_ai.py      # AI sotuvchi mantiqiy testi
-├── .env                      # Muhit oʻzgaruvchilari (maxfiy)
-├── .env.example              # Namunaviy konfiguratsiya
-├── Dockerfile                # Docker tasviri
-├── docker-compose.yml        # Docker compose sozlamasi
-├── requirements.txt          # Python kutubxonalari
-├── run.py                    # Ishga tushirish fayli
-└── sotuvchi.service          # VPS systemd servisi
+bot/
+  config.py              sozlamalar (.env)
+  texts.py               botdagi barcha matnlar
+  database/              SQLite: foydalanuvchilar, natijalar, xatolar
+  handlers/
+    quiz.py              test tanlash, soʻrovnomalar, javoblar, yakun
+    common.py            /start, yordam, natijalar, /admin
+  keyboards/menu.py      menyu va inline tugmalar
+  middlewares/           foydalanuvchini bazaga yozish
+  quiz/
+    bank.py              savollar bazasi (data/questions.json)
+    engine.py            test holati, variantlarni aralashtirish
+  services/progress.py   natija va xatolarni saqlash
+data/questions.json      450 ta savol javoblari bilan
+tools/                   PDF'dan bazani tayyorlash skriptlari
+tests/                   pytest testlari
+run.py                   ishga tushirish (Render uchun health server bilan)
 ```
 
----
+## Ishga tushirish
 
-## ⚙️ Oʻrnatish va Ishga Tushirish
-
-### 1. Virtual muhitni faollashtirish va kutubxonalarni oʻrnatish:
 ```powershell
 python -m venv .venv
 .\.venv\Scripts\pip.exe install -r requirements.txt
-```
-
-### 2. Sozlamalar (`.env`):
-`.env` faylida quyidagi maʼlumotlar saqlanadi:
-```env
-BOT_TOKEN=BotFather_bergan_token
-ADMIN_IDS=SIZNING_TELEGRAM_IDINGIZ
-GEMINI_API_KEY=SIZNING_GEMINI_API_KALITINGIZ
-GEMINI_MODEL=gemini-2.5-flash
-DATABASE_URL=sqlite+aiosqlite:///sotuvchi.db
-STORE_NAME=Biznes AI Doʻkoni
-STORE_DESCRIPTION=Universal internet doʻkoni va professional xizmatlar markazi
-STORE_PHONE=+998901234567
-DELIVERY_PRICE=20000
-```
-> **Eslatma:** Agar siz oʻzingizning Telegram ID raqamingizni bilmasangiz, Telegramda `@userinfobot` ga `/start` yuborib bilib oling va `ADMIN_IDS` ga yozing.
-
-### 3. Testlarni tekshirish:
-```powershell
-.\.venv\Scripts\pytest.exe -v
-```
-
-### 4. Botni ishga tushirish:
-```powershell
+copy .env.example .env   # BOT_TOKEN ni yozing
+.\.venv\Scripts\pytest.exe
 .\.venv\Scripts\python.exe run.py
 ```
 
----
+`.env` dagi sozlamalar:
 
-## 🐳 Docker Orqali Ishga Tushirish
+| Oʻzgaruvchi | Vazifasi |
+|---|---|
+| `BOT_TOKEN` | BotFather bergan token |
+| `ADMIN_IDS` | `/admin` statistikasini koʻra oladiganlar, vergul bilan |
+| `DATABASE_URL` | standart: `sqlite+aiosqlite:///quiz.db` |
+| `QUESTION_TIME` | har bir savolga vaqt, soniyada (5–600). `0` — cheklanmagan |
 
-Serverda yoki konteynerda ishga tushirish uchun:
-```bash
-docker compose up -d --build
-```
+Oʻz Telegram ID'ingizni bilish uchun `@userinfobot` ga yozing.
 
----
+## Render'ga joylash
 
-## 📱 Botdan Foydalanish
+`render.yaml` tayyor: bepul web-servis, `/health` manzili va oʻzini 10 daqiqada bir chaqiradigan keep-alive bor. Render'da `BOT_TOKEN` va `ADMIN_IDS` ni kiritish kifoya.
 
-1. Telegramda botni oching: **`@Ai_sotuvchii_bot`**
-2. `/start` buyrugʻini bering.
-3. Asosiy menyudan:
-   - **`🛍 Mahsulotlar katalogi`**: Toifalarni koʻrish, mahsulotlarni tanlash va savatga solish.
-   - **`🛒 Savat`**: Tanlangan tovarlar sonini boshqarish va buyurtma berish.
-   - **`💬 AI Maslahatchi`**: Doʻkonda qanday tovarlar borligi, qaysi birini tanlash afzalligi haqida yozish yoki ovozli xabar yuborish.
-   - **`📦 Buyurtmalarim`**: Buyurtmangiz holati (`Yangi`, `Qabul qilindi`, `Yetkazilmoqda`, `Bajarildi`) ni tekshirish.
-   - **`⚙️ Admin Panel`**: (Adminlar uchun) Buyurtmalarni boshqarish, yangi tovar qoʻshish va statistika.
+Eslatma: Render bepul tarifida disk doimiy emas, qayta deploy qilinganda SQLite fayli (natijalar va xatolar roʻyxati) tozalanadi. Savollar bazasi bunga bogʻliq emas.
+
+Docker orqali: `docker compose up -d --build` (baza `storage/` papkasida saqlanadi).
+
+## Buyruqlar
+
+| Buyruq | Vazifasi |
+|---|---|
+| `/start` | bosh menyu |
+| `/test` | aralash test |
+| `/mavzu` | mavzu boʻyicha test |
+| `/xatolar` | xatolar ustida ishlash |
+| `/natijalar` | natijalarim |
+| `/stop` | joriy testni toʻxtatish |
+| `/admin` | bot statistikasi (faqat adminlar) |
+
+Bot ishga tushganda buyruqlar roʻyxatini, nomini va tavsifini Telegram'da oʻzi yangilaydi.
