@@ -12,7 +12,6 @@ Savollar Telegram'ning quiz-soʻrovnomasi koʻrinishida keladi: variant bosilish
 - **Xatolar ustida ishlash**: xato qilingan har bir savol saqlanadi va qayta beriladi. Toʻgʻri javob berilsa, roʻyxatdan oʻchadi. Koʻp xato qilingan savol birinchi keladi.
 - **Natijalar**: ishlangan testlar, umumiy foiz va oxirgi 5 ta test.
 - Variantlar har safar aralashtiriladi, shuning uchun javobni joyidan emas, mazmunidan eslab qolishga toʻgʻri keladi.
-- Har bir savolga vaqt berish mumkin (`QUESTION_TIME`). Vaqt tugasa, savol xato hisoblanadi.
 - Baho OTMlardagi 100 ballik tizim boʻyicha: 86% dan — aʼlo, 71% — yaxshi, 56% — qoniqarli.
 
 ## Savollar bazasi haqida
@@ -46,14 +45,15 @@ bot/
 data/questions.json      450 ta savol javoblari bilan
 tools/                   PDF'dan bazani tayyorlash skriptlari
 tests/                   pytest testlari
-run.py                   ishga tushirish (Render uchun health server bilan)
+api/webhook.py           Vercel serverless funksiyasi (webhook)
+run.py                   polling rejimida ishga tushirish (VPS, Docker, Render)
 ```
 
 ## Ishga tushirish
 
 ```powershell
 python -m venv .venv
-.\.venv\Scripts\pip.exe install -r requirements.txt
+.\.venv\Scripts\pip.exe install -r requirements-dev.txt
 copy .env.example .env   # BOT_TOKEN ni yozing
 .\.venv\Scripts\pytest.exe
 .\.venv\Scripts\python.exe run.py
@@ -65,18 +65,27 @@ copy .env.example .env   # BOT_TOKEN ni yozing
 |---|---|
 | `BOT_TOKEN` | BotFather bergan token |
 | `ADMIN_IDS` | `/admin` statistikasini koʻra oladiganlar, vergul bilan |
-| `DATABASE_URL` | standart: `sqlite+aiosqlite:///quiz.db` |
-| `QUESTION_TIME` | har bir savolga vaqt, soniyada (5–600). `0` — cheklanmagan |
+| `DATABASE_URL` | standart: `sqlite+aiosqlite:///quiz.db`. Postgres manzili ham boʻladi (`postgresql://...`) |
+| `WEBHOOK_SECRET` | faqat Vercel rejimi uchun: Telegram soʻrovlarini tekshiruvchi maxfiy kalit |
 
 Oʻz Telegram ID'ingizni bilish uchun `@userinfobot` ga yozing.
 
-## Render'ga joylash
+## Vercel'da ishlashi (asosiy)
 
-`render.yaml` tayyor: bepul web-servis, `/health` manzili va oʻzini 10 daqiqada bir chaqiradigan keep-alive bor. Render'da `BOT_TOKEN` va `ADMIN_IDS` ni kiritish kifoya.
+Bot `https://diskret-quiz-bot.vercel.app` da webhook orqali ishlaydi, kompyuter oʻchiq boʻlsa ham. Telegram har bir xabarni `api/webhook.py` funksiyasiga yuboradi.
 
-Eslatma: Render bepul tarifida disk doimiy emas, qayta deploy qilinganda SQLite fayli (natijalar va xatolar roʻyxati) tozalanadi. Savollar bazasi bunga bogʻliq emas.
+- Vercel muhit oʻzgaruvchilari: `BOT_TOKEN`, `WEBHOOK_SECRET`, doimiy baza uchun `DATABASE_URL` (Neon Postgres).
+- Joriy test holati ham bazada saqlanadi, shuning uchun har bir xabar alohida ishlansa ham test uzilmaydi.
+- Doimiy baza ulanmagan boʻlsa, bot `/tmp` dagi vaqtinchalik SQLite bilan ishlaydi: test ishlaydi, lekin natijalar va xatolar roʻyxati vaqti-vaqti bilan tozalanib turadi.
+- Kod oʻzgarsa: `vercel deploy --prod`. Webhook manzilini qayta oʻrnatish: `python tools/set_webhook.py https://diskret-quiz-bot.vercel.app`.
+- Holatni tekshirish: brauzerda `https://diskret-quiz-bot.vercel.app/` — `"db"` maydoni qaysi baza ulanganini koʻrsatadi.
 
-Docker orqali: `docker compose up -d --build` (baza `storage/` papkasida saqlanadi).
+## Polling rejimi (VPS, Docker, Render)
+
+`run.py` botni oddiy polling bilan ishga tushiradi. Webhook oʻrnatilgan boʻlsa, uni buzmaslik uchun ishga tushmaydi (majburlash: `FORCE_POLLING=1`, bunda Vercel webhook'i oʻchadi).
+
+- Render: `render.yaml` tayyor (bepul web-servis, `/health`, keep-alive).
+- Docker: `docker compose up -d --build` (baza `storage/` papkasida saqlanadi).
 
 ## Buyruqlar
 

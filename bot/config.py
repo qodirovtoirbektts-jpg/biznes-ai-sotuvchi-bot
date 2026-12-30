@@ -1,3 +1,4 @@
+import os
 from pathlib import Path
 from typing import List
 
@@ -5,16 +6,18 @@ from pydantic import Field, field_validator
 from pydantic_settings import BaseSettings, SettingsConfigDict
 
 PROJECT_ROOT = Path(__file__).resolve().parent.parent
+DEFAULT_DB = "sqlite+aiosqlite:///quiz.db"
 
 
 class Settings(BaseSettings):
     BOT_TOKEN: str = Field(default="")
     ADMIN_IDS: List[int] = Field(default_factory=list)
-    DATABASE_URL: str = Field(default="sqlite+aiosqlite:///quiz.db")
+    DATABASE_URL: str = Field(default=DEFAULT_DB)
+    # Neon/Vercel integratsiyasi beradigan toʻgʻridan-toʻgʻri (pooler'siz) manzil
+    DATABASE_URL_UNPOOLED: str = Field(default="")
+    # Telegram webhook soʻrovlarini tekshirish uchun maxfiy kalit (Vercel rejimi)
+    WEBHOOK_SECRET: str = Field(default="")
     QUESTIONS_PATH: str = Field(default=str(PROJECT_ROOT / "data" / "questions.json"))
-    # Har bir savolga beriladigan vaqt (soniya). 0 — vaqt cheklanmagan.
-    # Telegram 5 dan 600 soniyagacha ruxsat beradi.
-    QUESTION_TIME: int = Field(default=0)
 
     @field_validator("ADMIN_IDS", mode="before")
     @classmethod
@@ -25,12 +28,13 @@ class Settings(BaseSettings):
             return [v]
         return v or []
 
-    @field_validator("QUESTION_TIME")
-    @classmethod
-    def clamp_question_time(cls, v: int) -> int:
-        if v <= 0:
-            return 0
-        return max(5, min(v, 600))
+    @property
+    def database_url(self) -> str:
+        url = self.DATABASE_URL_UNPOOLED or self.DATABASE_URL
+        if url == DEFAULT_DB and os.getenv("VERCEL"):
+            # Vercel'da faqat /tmp yoziladi. Bu vaqtinchalik zaxira: doimiy baza ulanmagan boʻlsa.
+            return "sqlite+aiosqlite:////tmp/quiz.db"
+        return url
 
     model_config = SettingsConfigDict(env_file=".env", env_file_encoding="utf-8", extra="ignore")
 

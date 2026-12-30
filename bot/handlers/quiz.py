@@ -1,20 +1,20 @@
-import asyncio
 import logging
 import random
 from html import escape
-from typing import List, Optional
+from typing import List
 
 from aiogram import Bot, F, Router
 from aiogram.filters import Command
 from aiogram.types import CallbackQuery, Message, PollAnswer
 
 from bot import texts
-from bot.config import settings
+from bot.database.models import QuizState
 from bot.keyboards import menu
 from bot.keyboards.menu import ActionCb, CountCb, TopicCb
 from bot.quiz.bank import get_bank
-from bot.quiz.engine import QuizSession, build_poll_texts, quiz_manager, shuffle_options, utc_now
+from bot.quiz.engine import build_poll_texts, shuffle_options, utc_now
 from bot.services.progress import progress
+from bot.services.quiz_store import quiz_store
 
 router = Router(name="quiz")
 log = logging.getLogger(__name__)
@@ -88,7 +88,7 @@ async def on_count(call: CallbackQuery, callback_data: CountCb, bot: Bot) -> Non
     bank = get_bank()
     user_id = call.from_user.id
     source = callback_data.source
-    keep_order = False  # True boʻlsa, roʻyxat aralashtirilmaydi
+    keep_order = False  # True boʻlsa, roʻyxat boshidan olinadi (koʻp xato qilinganlari)
 
     if source == "all":
         title, ids = "Aralash test", bank.ids()
@@ -96,9 +96,9 @@ async def on_count(call: CallbackQuery, callback_data: CountCb, bot: Bot) -> Non
         title, ids = "Oʻrta va qiyin savollar", bank.ids(min_level=2)
     elif source == "mis":
         title, ids = "Xatolar ustida ishlash", await progress.mistake_ids(user_id)
-        keep_order = True  # koʻp xato qilinganlari oldin
+        keep_order = True
     elif source == "wrong":
-        title, ids = "Xatolarni qayta ishlash", quiz_manager.last_wrong.get(user_id, [])
+        title, ids = "Xatolarni qayta ishlash", await quiz_store.last_wrong(user_id)
     elif source.startswith("t") and source[1:].isdigit() and int(source[1:]) < len(bank.topics):
         topic = bank.topics[int(source[1:])]
         title, ids = topic, bank.ids(topic=topic)
@@ -128,20 +128,18 @@ async def on_count(call: CallbackQuery, callback_data: CountCb, bot: Bot) -> Non
 # ---------- test jarayoni ----------
 
 async def begin_quiz(bot: Bot, user_id: int, chat_id: int, title: str, ids: List[int]) -> None:
-    old = quiz_manager.get(user_id)
+    old = await quiz_store.get(user_id)
     if old:
         await _close_poll(bot, old)
-    session = quiz_manager.start(user_id, chat_id, title, ids)
-    await bot.send_message(
-        chat_id, texts.quiz_started(title, session.total, settings.QUESTION_TIME), reply_markup=menu.quiz_menu()
-    )
-    await send_current(bot, session)
+    state = await quiz_store.start(user_id, chat_id, title, ids)
+    await bot.send_message(chat_id, texts.quiz_started(title, state.total), reply_markup=menu.quiz_menu())
+    await send_current(bot, state)
 
 
-async def send_current(bot: Bot, s: QuizSession) -> None:
+async def send_current(bot: Bot, s: QuizState) -> None:
     question = get_bank().get(s.current_id)
     options, correct = shuffle_options(question, _rng)
-    pre, poll_text = build_poll_texts(question, s.index + 1, s.total)
+    pre, poll_text = build_poll_texts(question, s.position + 1, s.total)
     if pre:
         await bot.send_message(s.chat_id, pre)
     msg = await bot.send_poll(
@@ -151,40 +149,11 @@ async def send_current(bot: Bot, s: QuizSession) -> None:
         type="quiz",
         correct_option_id=correct,
         is_anonymous=False,
-        open_period=settings.QUESTION_TIME or None,
     )
-    s.poll_message_id = msg.message_id
-    quiz_manager.bind_poll(s, msg.poll.id, correct)
-    if settings.QUESTION_TIME:
-        s.timeout_task = asyncio.create_task(_timeout(bot, s, msg.poll.id))
+    await quiz_store.bind_poll(s.user_id, s.position, msg.poll.id, msg.message_id, correct)
 
 
-async def _timeout(bot: Bot, s: QuizSession, poll_id: str) -> None:
-    await asyncio.sleep(settings.QUESTION_TIME + 2)
-    if quiz_manager.by_poll(poll_id) is not s:
-        return
-    s.timeout_task = None  # oʻzimizni oʻzimiz bekor qilmaslik uchun
-    await bot.send_message(s.chat_id, texts.TIME_IS_UP)
-    await advance(bot, s, chosen=None)
-
-
-async def advance(bot: Bot, s: QuizSession, chosen: Optional[int]) -> None:
-    # holat await'dan oldin oʻzgaradi — ikki marta hisoblanib qolmaydi
-    qid = s.current_id
-    is_correct = chosen is not None and chosen == s.poll_correct
-    quiz_manager.release_poll(s.poll_id)
-    s.register_answer(is_correct)
-    try:
-        await progress.record_answer(s.user_id, qid, is_correct)
-    except Exception:
-        log.exception("Javobni saqlab boʻlmadi")
-    if s.finished:
-        await finish(bot, s, stopped=False)
-    else:
-        await send_current(bot, s)
-
-
-async def _close_poll(bot: Bot, s: QuizSession) -> None:
+async def _close_poll(bot: Bot, s: QuizState) -> None:
     if s.poll_id and s.poll_message_id:
         try:
             await bot.stop_poll(chat_id=s.chat_id, message_id=s.poll_message_id)
@@ -192,38 +161,48 @@ async def _close_poll(bot: Bot, s: QuizSession) -> None:
             pass
 
 
-async def finish(bot: Bot, s: QuizSession, stopped: bool) -> None:
+async def finish(bot: Bot, s: QuizState, stopped: bool) -> None:
     if stopped:
         await _close_poll(bot, s)
-    quiz_manager.stop(s.user_id)
-    quiz_manager.last_wrong[s.user_id] = list(s.wrong_ids)
-    answered = s.index
+    await quiz_store.stop(s.user_id)
+    wrong = list(s.wrong_ids)
+    await quiz_store.set_last_wrong(s.user_id, wrong)
+    answered = s.position
     if answered:
         try:
             await progress.save_result(s.user_id, s.title, s.total, answered, s.correct, s.started_at)
         except Exception:
             log.exception("Natijani saqlab boʻlmadi")
+    started = s.started_at if s.started_at.tzinfo else s.started_at.replace(tzinfo=utc_now().tzinfo)
     await bot.send_message(
         s.chat_id,
-        texts.result(s.title, s.total, answered, s.correct, utc_now() - s.started_at, stopped),
+        texts.result(s.title, s.total, answered, s.correct, utc_now() - started, stopped),
         reply_markup=menu.main_menu(),
     )
-    await bot.send_message(s.chat_id, texts.NEXT_STEP, reply_markup=menu.after_result(len(s.wrong_ids)))
+    await bot.send_message(s.chat_id, texts.NEXT_STEP, reply_markup=menu.after_result(len(wrong)))
 
 
 @router.poll_answer()
 async def on_poll_answer(answer: PollAnswer, bot: Bot) -> None:
-    s = quiz_manager.by_poll(answer.poll_id)
-    if s is None or answer.user is None or answer.user.id != s.user_id or not answer.option_ids:
+    if answer.user is None or not answer.option_ids:
         return
-    s.cancel_timer()
-    await advance(bot, s, chosen=answer.option_ids[0])
+    result = await quiz_store.answer(answer.poll_id, answer.user.id, answer.option_ids[0])
+    if result is None:
+        return
+    try:
+        await progress.record_answer(answer.user.id, result.question_id, result.is_correct)
+    except Exception:
+        log.exception("Javobni saqlab boʻlmadi")
+    if result.state.finished:
+        await finish(bot, result.state, stopped=False)
+    else:
+        await send_current(bot, result.state)
 
 
 @router.message(Command("stop"))
 @router.message(F.text == texts.BTN_STOP)
 async def cmd_stop(message: Message, bot: Bot) -> None:
-    s = quiz_manager.get(message.from_user.id)
+    s = await quiz_store.get(message.from_user.id)
     if s is None:
         await message.answer(texts.NO_ACTIVE_QUIZ, reply_markup=menu.main_menu())
         return

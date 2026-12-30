@@ -1,3 +1,8 @@
+"""Botni polling rejimida ishga tushirish (oʻz kompyuter, VPS, Docker yoki Render).
+
+Asosiy joylashuv — Vercel (webhook, api/webhook.py). Agar webhook oʻrnatilgan boʻlsa,
+bu skript uni buzmaslik uchun ishga tushmaydi; majburlash uchun: FORCE_POLLING=1.
+"""
 import asyncio
 import logging
 import os
@@ -5,17 +10,11 @@ import sys
 
 import aiohttp
 from aiohttp import web
-from aiogram import Bot, Dispatcher
-from aiogram.client.default import DefaultBotProperties
-from aiogram.enums import ParseMode
-from aiogram.fsm.storage.memory import MemoryStorage
-from aiogram.types import BotCommand
 
 from bot import texts
+from bot.app import ALLOWED_UPDATES, create_bot, create_dispatcher, setup_bot_profile
 from bot.config import settings
 from bot.database.session import init_db
-from bot.handlers import setup_routers
-from bot.middlewares.user_middleware import UserMiddleware
 from bot.quiz.bank import get_bank
 
 logging.basicConfig(
@@ -24,16 +23,6 @@ logging.basicConfig(
     handlers=[logging.StreamHandler(sys.stdout)],
 )
 logger = logging.getLogger("quiz_bot")
-
-COMMANDS = [
-    BotCommand(command="start", description="Bosh menyu"),
-    BotCommand(command="test", description="Aralash test"),
-    BotCommand(command="mavzu", description="Mavzu boʻyicha test"),
-    BotCommand(command="xatolar", description="Xatolar ustida ishlash"),
-    BotCommand(command="natijalar", description="Natijalarim"),
-    BotCommand(command="stop", description="Testni toʻxtatish"),
-    BotCommand(command="help", description="Yordam"),
-]
 
 
 async def health_handler(request: web.Request) -> web.Response:
@@ -71,41 +60,25 @@ async def keep_alive_pinger() -> None:
         await asyncio.sleep(600)
 
 
-async def setup_bot_profile(bot: Bot) -> None:
-    """Buyruqlar, nom va tavsifni Telegram'da yangilaydi (eski sotuvchi bot matnlari oʻrniga)."""
-    try:
-        await bot.set_my_commands(COMMANDS)
-        me = await bot.get_me()
-        if me.first_name != texts.BOT_NAME:
-            await bot.set_my_name(name=texts.BOT_NAME)
-        await bot.set_my_short_description(short_description=texts.SHORT_DESCRIPTION)
-        await bot.set_my_description(description=texts.DESCRIPTION)
-    except Exception as exc:  # cheklovga tushsa ham bot ishlayveradi
-        logger.warning("Bot profilini yangilab boʻlmadi: %s", exc)
-
-
 async def main() -> None:
     if not settings.BOT_TOKEN:
         logger.error("BOT_TOKEN berilmagan (.env yoki muhit oʻzgaruvchisi).")
         return
 
+    bot = create_bot()
+    hook = await bot.get_webhook_info()
+    if hook.url and os.getenv("FORCE_POLLING") != "1":
+        logger.error(
+            "Bot hozir webhook orqali ishlayapti (%s). Polling uni oʻchirib qoʻyadi. "
+            "Baribir ishga tushirish uchun FORCE_POLLING=1 qiling.", hook.url,
+        )
+        await bot.session.close()
+        return
+
     bank = get_bank()
     logger.info("Savollar yuklandi: %s ta, %s ta mavzu", len(bank), len(bank.topics))
     await init_db()
-
-    bot = Bot(token=settings.BOT_TOKEN, default=DefaultBotProperties(parse_mode=ParseMode.HTML))
-    dp = Dispatcher(storage=MemoryStorage())
-
-    @dp.error()
-    async def on_error(event) -> bool:
-        logger.error("Ushlanmagan xato: %s", event.exception, exc_info=event.exception)
-        return True
-
-    user_mw = UserMiddleware()
-    dp.message.outer_middleware(user_mw)
-    dp.callback_query.outer_middleware(user_mw)
-    dp.poll_answer.outer_middleware(user_mw)
-    dp.include_router(setup_routers())
+    dp = create_dispatcher()
 
     web_runner = None
     port = os.getenv("PORT")
@@ -121,7 +94,7 @@ async def main() -> None:
     try:
         while True:
             try:
-                await dp.start_polling(bot, allowed_updates=dp.resolve_used_update_types())
+                await dp.start_polling(bot, allowed_updates=ALLOWED_UPDATES)
                 break
             except (KeyboardInterrupt, SystemExit):
                 break

@@ -17,5 +17,5 @@ services:
         sync: false
       - key: ADMIN_IDS
         sync: false
-      - key: QUESTION_TIME
-        value: "0"
+      - key: FORCE_POLLING
+        value: "1"

@@ -1,0 +1,14 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "regions": ["fra1"],
+  "functions": {
+    "api/webhook.py": {
+      "includeFiles": "{bot,data}/**",
+      "maxDuration": 60
+    }
+  },
+  "rewrites": [
+    { "source": "/", "destination": "/api/webhook" },
+    { "source": "/health", "destination": "/api/webhook" }
+  ]
+}

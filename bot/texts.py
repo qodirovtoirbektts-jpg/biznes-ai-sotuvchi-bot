@@ -55,7 +55,6 @@ NO_MISTAKES = (
 )
 MISTAKES_CLEARED = "Xatolar roʻyxati tozalandi."
 NO_ACTIVE_QUIZ = "Hozir faol test yoʻq. Menyudan test turini tanlang."
-TIME_IS_UP = "Vaqt tugadi, bu savol xato deb hisoblandi."
 NEXT_STEP = "Keyingi qadam:"
 
 
@@ -70,10 +69,9 @@ def choose_count_mistakes(count: int) -> str:
     )
 
 
-def quiz_started(title: str, total: int, seconds: int) -> str:
-    timer = f" Har bir savolga {seconds} soniya beriladi." if seconds else ""
+def quiz_started(title: str, total: int) -> str:
     return (
-        f"<b>{escape(title)}</b>: {total} ta savol.{timer}\n"
+        f"<b>{escape(title)}</b>: {total} ta savol.\n"
         f"Toʻxtatish uchun pastdagi «{BTN_STOP}» tugmasini bosing."
     )
 

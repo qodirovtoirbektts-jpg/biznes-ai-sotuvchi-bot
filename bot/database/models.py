@@ -1,7 +1,7 @@
 from datetime import datetime, timezone
 from typing import Optional
 
-from sqlalchemy import BigInteger, Boolean, DateTime, ForeignKey, Integer, String
+from sqlalchemy import JSON, BigInteger, Boolean, DateTime, ForeignKey, Integer, String
 from sqlalchemy.orm import Mapped, mapped_column
 
 from bot.database.base import Base
@@ -18,7 +18,43 @@ class User(Base):
     username: Mapped[Optional[str]] = mapped_column(String(64), nullable=True)
     full_name: Mapped[str] = mapped_column(String(255), default="")
     is_admin: Mapped[bool] = mapped_column(Boolean, default=False)
+    # oxirgi tugagan testdagi xato savollar («shu testdagi xatolarni qayta ishlash» uchun)
+    last_wrong: Mapped[list] = mapped_column(JSON, default=list)
     created_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
+
+
+class QuizState(Base):
+    """Foydalanuvchining hozir ketayotgan testi (bittadan koʻp boʻlmaydi).
+
+    Bazada turgani uchun bot qayta ishga tushsa yoki serverless (Vercel) rejimida
+    har bir xabar alohida jarayonda ishlansa ham test davom etadi.
+    """
+
+    __tablename__ = "quiz_states"
+
+    user_id: Mapped[int] = mapped_column(BigInteger, ForeignKey("users.id", ondelete="CASCADE"), primary_key=True)
+    chat_id: Mapped[int] = mapped_column(BigInteger)
+    title: Mapped[str] = mapped_column(String(128))
+    question_ids: Mapped[list] = mapped_column(JSON)
+    position: Mapped[int] = mapped_column(Integer, default=0)
+    correct: Mapped[int] = mapped_column(Integer, default=0)
+    wrong_ids: Mapped[list] = mapped_column(JSON, default=list)
+    started_at: Mapped[datetime] = mapped_column(DateTime(timezone=True), default=utc_now)
+    poll_id: Mapped[Optional[str]] = mapped_column(String(64), nullable=True, index=True)
+    poll_message_id: Mapped[Optional[int]] = mapped_column(BigInteger, nullable=True)
+    poll_correct: Mapped[int] = mapped_column(Integer, default=-1)
+
+    @property
+    def total(self) -> int:
+        return len(self.question_ids)
+
+    @property
+    def current_id(self) -> Optional[int]:
+        return self.question_ids[self.position] if self.position < self.total else None
+
+    @property
+    def finished(self) -> bool:
+        return self.position >= self.total
 
 
 class QuizResult(Base):
