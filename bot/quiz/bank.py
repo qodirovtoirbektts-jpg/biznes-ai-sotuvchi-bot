@@ -25,6 +25,7 @@ class Question:
     text: str
     options: Tuple[str, ...]
     answer: int  # options ichidagi toʻgʻri javob indeksi
+    explanation: str = ""  # quiz tushuntirishi (💡), 200 belgigacha
 
 
 class QuestionBank:
@@ -48,6 +49,7 @@ class QuestionBank:
                     text=item["q"],
                     options=tuple(item["options"]),
                     answer=item["answer"],
+                    explanation=item.get("e", ""),
                 )
                 for item in raw
             ),

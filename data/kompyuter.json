@@ -1,0 +1,6302 @@
+[
+ {
+  "id": 10001,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "Protsessor nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "tasvirni ekranda ko‘rsatadi",
+   "fayllarni uzoq muddat saqlaydi",
+   "hisoblashlarni bajaradi",
+   "ishlayotgan dastur ma’lumotlarini vaqtincha saqlaydi"
+  ],
+  "answer": 2,
+  "e": "Protsessor — hisoblashlarni bajaradi."
+ },
+ {
+  "id": 10002,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "RAM nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "fayllarni uzoq muddat saqlaydi",
+   "matn kiritadi",
+   "tasvirni ekranda ko‘rsatadi",
+   "ishlayotgan dastur ma’lumotlarini vaqtincha saqlaydi"
+  ],
+  "answer": 3,
+  "e": "RAM — ishlayotgan dastur ma’lumotlarini vaqtincha saqlaydi."
+ },
+ {
+  "id": 10003,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "Monitor nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ovozni chiqaradi",
+   "qog‘ozdagi tasvirni raqamlashtiradi",
+   "tasvirni ekranda ko‘rsatadi",
+   "hisoblashlarni bajaradi"
+  ],
+  "answer": 2,
+  "e": "Monitor — tasvirni ekranda ko‘rsatadi."
+ },
+ {
+  "id": 10004,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "Klaviatura nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ekrandagi ko‘rsatkichni boshqaradi",
+   "qog‘ozdagi tasvirni raqamlashtiradi",
+   "matn kiritadi",
+   "fayllarni uzoq muddat saqlaydi"
+  ],
+  "answer": 2,
+  "e": "Klaviatura — matn kiritadi."
+ },
+ {
+  "id": 10005,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "Sichqoncha nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ekrandagi ko‘rsatkichni boshqaradi",
+   "ovozni kiritadi",
+   "hisoblashlarni bajaradi",
+   "qog‘ozga chop etadi"
+  ],
+  "answer": 0,
+  "e": "Sichqoncha — ekrandagi ko‘rsatkichni boshqaradi."
+ },
+ {
+  "id": 10006,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "Printer nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ekrandagi ko‘rsatkichni boshqaradi",
+   "qog‘ozga chop etadi",
+   "ishlayotgan dastur ma’lumotlarini vaqtincha saqlaydi",
+   "fayllarni uzoq muddat saqlaydi"
+  ],
+  "answer": 1,
+  "e": "Printer — qog‘ozga chop etadi."
+ },
+ {
+  "id": 10007,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "SSD nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "fayllarni uzoq muddat saqlaydi",
+   "hisoblashlarni bajaradi",
+   "ishlayotgan dastur ma’lumotlarini vaqtincha saqlaydi",
+   "ovozni kiritadi"
+  ],
+  "answer": 0,
+  "e": "SSD — fayllarni uzoq muddat saqlaydi."
+ },
+ {
+  "id": 10008,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "Mikrofon nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ovozni chiqaradi",
+   "ekrandagi ko‘rsatkichni boshqaradi",
+   "hisoblashlarni bajaradi",
+   "ovozni kiritadi"
+  ],
+  "answer": 3,
+  "e": "Mikrofon — ovozni kiritadi."
+ },
+ {
+  "id": 10009,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "Karnay nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qog‘ozdagi tasvirni raqamlashtiradi",
+   "ovozni chiqaradi",
+   "fayllarni uzoq muddat saqlaydi",
+   "ekrandagi ko‘rsatkichni boshqaradi"
+  ],
+  "answer": 1,
+  "e": "Karnay — ovozni chiqaradi."
+ },
+ {
+  "id": 10010,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 1,
+  "q": "Skaner nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "hisoblashlarni bajaradi",
+   "qog‘ozdagi tasvirni raqamlashtiradi",
+   "qog‘ozga chop etadi",
+   "ishlayotgan dastur ma’lumotlarini vaqtincha saqlaydi"
+  ],
+  "answer": 1,
+  "e": "Skaner — qog‘ozdagi tasvirni raqamlashtiradi."
+ },
+ {
+  "id": 10011,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Abak nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "hisoblash uchun qadimgi sanoq vositasi",
+   "juda katta hisoblashlarni bajaradi",
+   "uchinchi avlod kompyuterlarining asosiy elementi",
+   "birinchi avlod kompyuterlarining asosiy elementi"
+  ],
+  "answer": 0,
+  "e": "Abak — hisoblash uchun qadimgi sanoq vositasi."
+ },
+ {
+  "id": 10012,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Mexanik kalkulyator nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "mexanik qismlar yordamida hisoblaydi",
+   "juda katta hisoblashlarni bajaradi",
+   "teshiklar orqali axborot ifodalaydi",
+   "ikkinchi avlod kompyuterlarining asosiy elementi"
+  ],
+  "answer": 0,
+  "e": "Mexanik kalkulyator — mexanik qismlar yordamida hisoblaydi."
+ },
+ {
+  "id": 10013,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Elektron lampa nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ikkinchi avlod kompyuterlarining asosiy elementi",
+   "to‘rtinchi avlod kompyuterlarining asosiy elementi",
+   "birinchi avlod kompyuterlarining asosiy elementi",
+   "mexanik qismlar yordamida hisoblaydi"
+  ],
+  "answer": 2,
+  "e": "Elektron lampa — birinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10014,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Tranzistor nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ikkinchi avlod kompyuterlarining asosiy elementi",
+   "teshiklar orqali axborot ifodalaydi",
+   "to‘rtinchi avlod kompyuterlarining asosiy elementi",
+   "bir kishining kundalik ishlari uchun mo‘ljallangan"
+  ],
+  "answer": 0,
+  "e": "Tranzistor — ikkinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10015,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Integral sxema nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bir kishining kundalik ishlari uchun mo‘ljallangan",
+   "ikkinchi avlod kompyuterlarining asosiy elementi",
+   "hisoblash uchun qadimgi sanoq vositasi",
+   "uchinchi avlod kompyuterlarining asosiy elementi"
+  ],
+  "answer": 3,
+  "e": "Integral sxema — uchinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10016,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Mikroprotsessor nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ko‘chma kompyuter hisoblanadi",
+   "uchinchi avlod kompyuterlarining asosiy elementi",
+   "to‘rtinchi avlod kompyuterlarining asosiy elementi",
+   "mexanik qismlar yordamida hisoblaydi"
+  ],
+  "answer": 2,
+  "e": "Mikroprotsessor — to‘rtinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10017,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Perfokarta nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bir kishining kundalik ishlari uchun mo‘ljallangan",
+   "mexanik qismlar yordamida hisoblaydi",
+   "teshiklar orqali axborot ifodalaydi",
+   "ko‘chma kompyuter hisoblanadi"
+  ],
+  "answer": 2,
+  "e": "Perfokarta — teshiklar orqali axborot ifodalaydi."
+ },
+ {
+  "id": 10018,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Shaxsiy kompyuter nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bir kishining kundalik ishlari uchun mo‘ljallangan",
+   "juda katta hisoblashlarni bajaradi",
+   "uchinchi avlod kompyuterlarining asosiy elementi",
+   "to‘rtinchi avlod kompyuterlarining asosiy elementi"
+  ],
+  "answer": 0,
+  "e": "Shaxsiy kompyuter — bir kishining kundalik ishlari uchun mo‘ljallangan."
+ },
+ {
+  "id": 10019,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Noutbuk nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "to‘rtinchi avlod kompyuterlarining asosiy elementi",
+   "ikkinchi avlod kompyuterlarining asosiy elementi",
+   "ko‘chma kompyuter hisoblanadi",
+   "mexanik qismlar yordamida hisoblaydi"
+  ],
+  "answer": 2,
+  "e": "Noutbuk — ko‘chma kompyuter hisoblanadi."
+ },
+ {
+  "id": 10020,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 1,
+  "q": "Superkompyuter nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "juda katta hisoblashlarni bajaradi",
+   "to‘rtinchi avlod kompyuterlarining asosiy elementi",
+   "birinchi avlod kompyuterlarining asosiy elementi",
+   "mexanik qismlar yordamida hisoblaydi"
+  ],
+  "answer": 0,
+  "e": "Superkompyuter — juda katta hisoblashlarni bajaradi."
+ },
+ {
+  "id": 10021,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "Ona plata nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kompyuter qismlarini birlashtiradi",
+   "grafik ma’lumotlarni qayta ishlaydi",
+   "video tasvirni kiritadi",
+   "kompyuter resurslarini boshqaradi"
+  ],
+  "answer": 0,
+  "e": "Ona plata — kompyuter qismlarini birlashtiradi."
+ },
+ {
+  "id": 10022,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "Quvvat bloki nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kompyuterni tarmoqqa ulaydi",
+   "tizimning qurilma bilan ishlashini ta’minlaydi",
+   "kompyuter qismlarini birlashtiradi",
+   "qismlarni elektr energiyasi bilan ta’minlaydi"
+  ],
+  "answer": 3,
+  "e": "Quvvat bloki — qismlarni elektr energiyasi bilan ta’minlaydi."
+ },
+ {
+  "id": 10023,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "Videokarta nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qismlarni elektr energiyasi bilan ta’minlaydi",
+   "kompyuterni tarmoqqa ulaydi",
+   "grafik ma’lumotlarni qayta ishlaydi",
+   "qizigan qismlarni sovitadi"
+  ],
+  "answer": 2,
+  "e": "Videokarta — grafik ma’lumotlarni qayta ishlaydi."
+ },
+ {
+  "id": 10024,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "Sovutgich nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "tok uzilganda vaqtincha quvvat beradi",
+   "qizigan qismlarni sovitadi",
+   "ichki qismlarni himoya qiladi",
+   "kompyuter qismlarini birlashtiradi"
+  ],
+  "answer": 1,
+  "e": "Sovutgich — qizigan qismlarni sovitadi."
+ },
+ {
+  "id": 10025,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "Operatsion tizim nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ichki qismlarni himoya qiladi",
+   "qismlarni elektr energiyasi bilan ta’minlaydi",
+   "kompyuter resurslarini boshqaradi",
+   "qizigan qismlarni sovitadi"
+  ],
+  "answer": 2,
+  "e": "Operatsion tizim — kompyuter resurslarini boshqaradi."
+ },
+ {
+  "id": 10026,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "Korpus nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kompyuter qismlarini birlashtiradi",
+   "tok uzilganda vaqtincha quvvat beradi",
+   "kompyuterni tarmoqqa ulaydi",
+   "ichki qismlarni himoya qiladi"
+  ],
+  "answer": 3,
+  "e": "Korpus — ichki qismlarni himoya qiladi."
+ },
+ {
+  "id": 10027,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "Tarmoq kartasi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kompyuter qismlarini birlashtiradi",
+   "qizigan qismlarni sovitadi",
+   "qismlarni elektr energiyasi bilan ta’minlaydi",
+   "kompyuterni tarmoqqa ulaydi"
+  ],
+  "answer": 3,
+  "e": "Tarmoq kartasi — kompyuterni tarmoqqa ulaydi."
+ },
+ {
+  "id": 10028,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "Veb-kamera nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qismlarni elektr energiyasi bilan ta’minlaydi",
+   "video tasvirni kiritadi",
+   "grafik ma’lumotlarni qayta ishlaydi",
+   "tizimning qurilma bilan ishlashini ta’minlaydi"
+  ],
+  "answer": 1,
+  "e": "Veb-kamera — video tasvirni kiritadi."
+ },
+ {
+  "id": 10029,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "UPS nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "tok uzilganda vaqtincha quvvat beradi",
+   "qismlarni elektr energiyasi bilan ta’minlaydi",
+   "kompyuterni tarmoqqa ulaydi",
+   "kompyuter resurslarini boshqaradi"
+  ],
+  "answer": 0,
+  "e": "UPS — tok uzilganda vaqtincha quvvat beradi."
+ },
+ {
+  "id": 10030,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 1,
+  "q": "Drayver nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kompyuterni tarmoqqa ulaydi",
+   "ichki qismlarni himoya qiladi",
+   "tizimning qurilma bilan ishlashini ta’minlaydi",
+   "qizigan qismlarni sovitadi"
+  ],
+  "answer": 2,
+  "e": "Drayver — tizimning qurilma bilan ishlashini ta’minlaydi."
+ },
+ {
+  "id": 10031,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "Ma’lumotlar shinasi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "raqamli tasvir va ovozni uzatadi",
+   "tashqi qurilmalarni ulash interfeysi",
+   "boshqaruv signallarini uzatadi",
+   "ma’lumotlarni uzatadi"
+  ],
+  "answer": 3,
+  "e": "Ma’lumotlar shinasi — ma’lumotlarni uzatadi."
+ },
+ {
+  "id": 10032,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "Manzil shinasi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "raqamli tasvir va ovozni uzatadi",
+   "ma’lumotlarni uzatadi",
+   "disklarni ulash interfeysi",
+   "xotira manzilini uzatadi"
+  ],
+  "answer": 3,
+  "e": "Manzil shinasi — xotira manzilini uzatadi."
+ },
+ {
+  "id": 10033,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "Boshqaruv shinasi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "boshqaruv signallarini uzatadi",
+   "simsiz tarmoq aloqasini ta’minlaydi",
+   "kengaytirish kartalarini ulash interfeysi",
+   "ma’lumotlarni uzatadi"
+  ],
+  "answer": 0,
+  "e": "Boshqaruv shinasi — boshqaruv signallarini uzatadi."
+ },
+ {
+  "id": 10034,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "USB nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "boshqaruv signallarini uzatadi",
+   "raqamli tasvir va ovozni uzatadi",
+   "tashqi qurilmalarni ulash interfeysi",
+   "simsiz tarmoq aloqasini ta’minlaydi"
+  ],
+  "answer": 2,
+  "e": "USB — tashqi qurilmalarni ulash interfeysi."
+ },
+ {
+  "id": 10035,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "HDMI nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ma’lumotlarni uzatadi",
+   "yaqin masofada simsiz aloqa qiladi",
+   "tashqi qurilmalarni ulash interfeysi",
+   "raqamli tasvir va ovozni uzatadi"
+  ],
+  "answer": 3,
+  "e": "HDMI — raqamli tasvir va ovozni uzatadi."
+ },
+ {
+  "id": 10036,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "Ethernet nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "simsiz tarmoq aloqasini ta’minlaydi",
+   "simli tarmoq aloqasini ta’minlaydi",
+   "yaqin masofada simsiz aloqa qiladi",
+   "tashqi qurilmalarni ulash interfeysi"
+  ],
+  "answer": 1,
+  "e": "Ethernet — simli tarmoq aloqasini ta’minlaydi."
+ },
+ {
+  "id": 10037,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "Wi-Fi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "xotira manzilini uzatadi",
+   "tashqi qurilmalarni ulash interfeysi",
+   "simsiz tarmoq aloqasini ta’minlaydi",
+   "ma’lumotlarni uzatadi"
+  ],
+  "answer": 2,
+  "e": "Wi-Fi — simsiz tarmoq aloqasini ta’minlaydi."
+ },
+ {
+  "id": 10038,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "Bluetooth nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kengaytirish kartalarini ulash interfeysi",
+   "tashqi qurilmalarni ulash interfeysi",
+   "yaqin masofada simsiz aloqa qiladi",
+   "raqamli tasvir va ovozni uzatadi"
+  ],
+  "answer": 2,
+  "e": "Bluetooth — yaqin masofada simsiz aloqa qiladi."
+ },
+ {
+  "id": 10039,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "SATA nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "raqamli tasvir va ovozni uzatadi",
+   "tashqi qurilmalarni ulash interfeysi",
+   "disklarni ulash interfeysi",
+   "boshqaruv signallarini uzatadi"
+  ],
+  "answer": 2,
+  "e": "SATA — disklarni ulash interfeysi."
+ },
+ {
+  "id": 10040,
+  "topic": "Shinalar va interfeyslar",
+  "level": 1,
+  "q": "PCI Express nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "disklarni ulash interfeysi",
+   "xotira manzilini uzatadi",
+   "ma’lumotlarni uzatadi",
+   "kengaytirish kartalarini ulash interfeysi"
+  ],
+  "answer": 3,
+  "e": "PCI Express — kengaytirish kartalarini ulash interfeysi."
+ },
+ {
+  "id": 10041,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "Bit nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "1000 baytga teng o‘nlik birlik",
+   "doimiy xotira turi",
+   "axborotning eng kichik ikkilik birligi",
+   "protsessor ichidagi kichik tezkor xotira"
+  ],
+  "answer": 2,
+  "e": "Bit — axborotning eng kichik ikkilik birligi."
+ },
+ {
+  "id": 10042,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "Bayt nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "protsessor ichidagi kichik tezkor xotira",
+   "doimiy xotira turi",
+   "axborotning eng kichik ikkilik birligi",
+   "8 bitdan iborat birlik"
+  ],
+  "answer": 3,
+  "e": "Bayt — 8 bitdan iborat birlik."
+ },
+ {
+  "id": 10043,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "RAM nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "1000 kilobaytga teng o‘nlik birlik",
+   "davriy yangilanish talab qiladigan xotira",
+   "vaqtinchalik tezkor xotira",
+   "protsessor ichidagi kichik tezkor xotira"
+  ],
+  "answer": 2,
+  "e": "RAM — vaqtinchalik tezkor xotira."
+ },
+ {
+  "id": 10044,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "ROM nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "axborotning eng kichik ikkilik birligi",
+   "davriy yangilanish talab qiladigan xotira",
+   "protsessor ichidagi kichik tezkor xotira",
+   "doimiy xotira turi"
+  ],
+  "answer": 3,
+  "e": "ROM — doimiy xotira turi."
+ },
+ {
+  "id": 10045,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "Registr nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "axborotning eng kichik ikkilik birligi",
+   "protsessor ichidagi kichik tezkor xotira",
+   "1000 megabaytga teng o‘nlik birlik",
+   "davriy yangilanish talab qiladigan xotira"
+  ],
+  "answer": 1,
+  "e": "Registr — protsessor ichidagi kichik tezkor xotira."
+ },
+ {
+  "id": 10046,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "DRAM nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "1000 baytga teng o‘nlik birlik",
+   "8 bitdan iborat birlik",
+   "davriy yangilanish talab qiladigan xotira",
+   "axborotning eng kichik ikkilik birligi"
+  ],
+  "answer": 2,
+  "e": "DRAM — davriy yangilanish talab qiladigan xotira."
+ },
+ {
+  "id": 10047,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "SRAM nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "axborotning eng kichik ikkilik birligi",
+   "davriy yangilanish talab qilmaydigan tezkor xotira",
+   "1000 baytga teng o‘nlik birlik",
+   "doimiy xotira turi"
+  ],
+  "answer": 1,
+  "e": "SRAM — davriy yangilanish talab qilmaydigan tezkor xotira."
+ },
+ {
+  "id": 10048,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "Kilobayt nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "davriy yangilanish talab qiladigan xotira",
+   "1000 baytga teng o‘nlik birlik",
+   "8 bitdan iborat birlik",
+   "davriy yangilanish talab qilmaydigan tezkor xotira"
+  ],
+  "answer": 1,
+  "e": "Kilobayt — 1000 baytga teng o‘nlik birlik."
+ },
+ {
+  "id": 10049,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "Megabayt nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "doimiy xotira turi",
+   "davriy yangilanish talab qiladigan xotira",
+   "1000 kilobaytga teng o‘nlik birlik",
+   "vaqtinchalik tezkor xotira"
+  ],
+  "answer": 2,
+  "e": "Megabayt — 1000 kilobaytga teng o‘nlik birlik."
+ },
+ {
+  "id": 10050,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 1,
+  "q": "Gigabayt nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "davriy yangilanish talab qiladigan xotira",
+   "1000 baytga teng o‘nlik birlik",
+   "davriy yangilanish talab qilmaydigan tezkor xotira",
+   "1000 megabaytga teng o‘nlik birlik"
+  ],
+  "answer": 3,
+  "e": "Gigabayt — 1000 megabaytga teng o‘nlik birlik."
+ },
+ {
+  "id": 10051,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "Kesh nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "tez-tez kerak bo‘ladigan ma’lumotlarni saqlaydi",
+   "kerakli ma’lumot keshda topilmasligi",
+   "kesh saqlay oladigan ma’lumot miqdori",
+   "L1 va L3 orasidagi kesh darajasi"
+  ],
+  "answer": 0,
+  "e": "Kesh — tez-tez kerak bo‘ladigan ma’lumotlarni saqlaydi."
+ },
+ {
+  "id": 10052,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "L1 nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "odatda eng kichik va tez kesh darajasi",
+   "birgalikda saqlanadigan ma’lumotlar bo‘lagi",
+   "tez-tez kerak bo‘ladigan ma’lumotlarni saqlaydi",
+   "odatda bir nechta yadroga umumiy kesh"
+  ],
+  "answer": 0,
+  "e": "L1 — odatda eng kichik va tez kesh darajasi."
+ },
+ {
+  "id": 10053,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "L2 nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "odatda bir nechta yadroga umumiy kesh",
+   "L1 va L3 orasidagi kesh darajasi",
+   "yaqinda ishlatilgan qiymat yana kerak bo‘lishi",
+   "yonma-yon manzillar ishlatilishi"
+  ],
+  "answer": 1,
+  "e": "L2 — L1 va L3 orasidagi kesh darajasi."
+ },
+ {
+  "id": 10054,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "L3 nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kerakli ma’lumot keshda topilmasligi",
+   "kesh saqlay oladigan ma’lumot miqdori",
+   "birgalikda saqlanadigan ma’lumotlar bo‘lagi",
+   "odatda bir nechta yadroga umumiy kesh"
+  ],
+  "answer": 3,
+  "e": "L3 — odatda bir nechta yadroga umumiy kesh."
+ },
+ {
+  "id": 10055,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "Keshga tegish nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kerakli ma’lumot keshda topilishi",
+   "kesh saqlay oladigan ma’lumot miqdori",
+   "birgalikda saqlanadigan ma’lumotlar bo‘lagi",
+   "odatda eng kichik va tez kesh darajasi"
+  ],
+  "answer": 0,
+  "e": "Keshga tegish — kerakli ma’lumot keshda topilishi."
+ },
+ {
+  "id": 10056,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "Keshga tegmaslik nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kerakli ma’lumot keshda topilmasligi",
+   "odatda bir nechta yadroga umumiy kesh",
+   "odatda eng kichik va tez kesh darajasi",
+   "birgalikda saqlanadigan ma’lumotlar bo‘lagi"
+  ],
+  "answer": 0,
+  "e": "Keshga tegmaslik — kerakli ma’lumot keshda topilmasligi."
+ },
+ {
+  "id": 10057,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "Kesh bloki nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "tez-tez kerak bo‘ladigan ma’lumotlarni saqlaydi",
+   "birgalikda saqlanadigan ma’lumotlar bo‘lagi",
+   "kerakli ma’lumot keshda topilishi",
+   "yonma-yon manzillar ishlatilishi"
+  ],
+  "answer": 1,
+  "e": "Kesh bloki — birgalikda saqlanadigan ma’lumotlar bo‘lagi."
+ },
+ {
+  "id": 10058,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "Vaqt bo‘yicha lokallik nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "yaqinda ishlatilgan qiymat yana kerak bo‘lishi",
+   "birgalikda saqlanadigan ma’lumotlar bo‘lagi",
+   "kerakli ma’lumot keshda topilmasligi",
+   "tez-tez kerak bo‘ladigan ma’lumotlarni saqlaydi"
+  ],
+  "answer": 0,
+  "e": "Vaqt bo‘yicha lokallik — yaqinda ishlatilgan qiymat yana kerak bo‘lishi."
+ },
+ {
+  "id": 10059,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "Fazo bo‘yicha lokallik nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "L1 va L3 orasidagi kesh darajasi",
+   "yonma-yon manzillar ishlatilishi",
+   "yaqinda ishlatilgan qiymat yana kerak bo‘lishi",
+   "kerakli ma’lumot keshda topilishi"
+  ],
+  "answer": 1,
+  "e": "Fazo bo‘yicha lokallik — yonma-yon manzillar ishlatilishi."
+ },
+ {
+  "id": 10060,
+  "topic": "Kesh xotira",
+  "level": 1,
+  "q": "Kesh hajmi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kerakli ma’lumot keshda topilmasligi",
+   "kesh saqlay oladigan ma’lumot miqdori",
+   "yonma-yon manzillar ishlatilishi",
+   "odatda eng kichik va tez kesh darajasi"
+  ],
+  "answer": 1,
+  "e": "Kesh hajmi — kesh saqlay oladigan ma’lumot miqdori."
+ },
+ {
+  "id": 10061,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "HDD nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "optik disk turi",
+   "CDdan kattaroq sig‘imli odatiy optik disk",
+   "magnit plastinalarda fayl saqlaydi",
+   "kichik ko‘chma saqlash vositasi"
+  ],
+  "answer": 2,
+  "e": "HDD — magnit plastinalarda fayl saqlaydi."
+ },
+ {
+  "id": 10062,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "SSD nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "optik disk turi",
+   "harakatlanuvchi qismsiz fayl saqlaydi",
+   "magnit plastinalarda fayl saqlaydi",
+   "kichik ko‘chma saqlash vositasi"
+  ],
+  "answer": 1,
+  "e": "SSD — harakatlanuvchi qismsiz fayl saqlaydi."
+ },
+ {
+  "id": 10063,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "USB fleshka nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "harakatlanuvchi qismsiz fayl saqlaydi",
+   "ko‘chma elektron xotira",
+   "kichik ko‘chma saqlash vositasi",
+   "ketma-ket saqlash vositasi"
+  ],
+  "answer": 1,
+  "e": "USB fleshka — ko‘chma elektron xotira."
+ },
+ {
+  "id": 10064,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "CD nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ko‘chma elektron xotira",
+   "optik disk turi",
+   "ketma-ket saqlash vositasi",
+   "CDdan kattaroq sig‘imli odatiy optik disk"
+  ],
+  "answer": 1,
+  "e": "CD — optik disk turi."
+ },
+ {
+  "id": 10065,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "DVD nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ko‘chma elektron xotira",
+   "CDdan kattaroq sig‘imli odatiy optik disk",
+   "kichik ko‘chma saqlash vositasi",
+   "ketma-ket saqlash vositasi"
+  ],
+  "answer": 1,
+  "e": "DVD — CDdan kattaroq sig‘imli odatiy optik disk."
+ },
+ {
+  "id": 10066,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "Blu-ray nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ko‘chma elektron xotira",
+   "ketma-ket saqlash vositasi",
+   "CDdan kattaroq sig‘imli odatiy optik disk",
+   "yuqori sig‘imli optik disk turi"
+  ],
+  "answer": 3,
+  "e": "Blu-ray — yuqori sig‘imli optik disk turi."
+ },
+ {
+  "id": 10067,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "Xotira kartasi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kichik ko‘chma saqlash vositasi",
+   "optik disk turi",
+   "ma’lumotning qo‘shimcha nusxasi",
+   "harakatlanuvchi qismsiz fayl saqlaydi"
+  ],
+  "answer": 0,
+  "e": "Xotira kartasi — kichik ko‘chma saqlash vositasi."
+ },
+ {
+  "id": 10068,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "Magnit lenta nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ketma-ket saqlash vositasi",
+   "diskka sig‘adigan ma’lumot miqdori",
+   "magnit plastinalarda fayl saqlaydi",
+   "optik disk turi"
+  ],
+  "answer": 0,
+  "e": "Magnit lenta — ketma-ket saqlash vositasi."
+ },
+ {
+  "id": 10069,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "Zaxira nusxa nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ma’lumotning qo‘shimcha nusxasi",
+   "kichik ko‘chma saqlash vositasi",
+   "CDdan kattaroq sig‘imli odatiy optik disk",
+   "harakatlanuvchi qismsiz fayl saqlaydi"
+  ],
+  "answer": 0,
+  "e": "Zaxira nusxa — ma’lumotning qo‘shimcha nusxasi."
+ },
+ {
+  "id": 10070,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 1,
+  "q": "Disk sig‘imi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "yuqori sig‘imli optik disk turi",
+   "magnit plastinalarda fayl saqlaydi",
+   "ma’lumotning qo‘shimcha nusxasi",
+   "diskka sig‘adigan ma’lumot miqdori"
+  ],
+  "answer": 3,
+  "e": "Disk sig‘imi — diskka sig‘adigan ma’lumot miqdori."
+ },
+ {
+  "id": 10071,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "Virtual xotira nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "dasturlarga virtual manzil maydonini beradi",
+   "virtual xotiraning belgilangan o‘lchamli bo‘lagi",
+   "diskdagi vaqtinchalik xotira maydoni",
+   "manzil tarjimalarini keshlaydi"
+  ],
+  "answer": 0,
+  "e": "Virtual xotira — dasturlarga virtual manzil maydonini beradi."
+ },
+ {
+  "id": 10072,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "Sahifa nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "virtual sahifani fizik kadrga moslaydi",
+   "virtual xotiraning belgilangan o‘lchamli bo‘lagi",
+   "dastur foydalanadigan manzil",
+   "manzillarni apparat darajasida tarjima qiladi"
+  ],
+  "answer": 1,
+  "e": "Sahifa — virtual xotiraning belgilangan o‘lchamli bo‘lagi."
+ },
+ {
+  "id": 10073,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "Sahifa jadvali nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "virtual sahifani fizik kadrga moslaydi",
+   "dasturlarga virtual manzil maydonini beradi",
+   "diskdagi vaqtinchalik xotira maydoni",
+   "manzillarni apparat darajasida tarjima qiladi"
+  ],
+  "answer": 0,
+  "e": "Sahifa jadvali — virtual sahifani fizik kadrga moslaydi."
+ },
+ {
+  "id": 10074,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "Fizik manzil nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "virtual xotiraning belgilangan o‘lchamli bo‘lagi",
+   "RAMdagi haqiqiy joy manzili",
+   "diskdagi vaqtinchalik xotira maydoni",
+   "kerakli sahifa RAMda mavjud bo‘lmaganda yuz beradigan hodisa"
+  ],
+  "answer": 1,
+  "e": "Fizik manzil — RAMdagi haqiqiy joy manzili."
+ },
+ {
+  "id": 10075,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "Virtual manzil nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "dastur foydalanadigan manzil",
+   "RAMning sahifaga mos o‘lchamli bo‘lagi",
+   "diskdagi vaqtinchalik xotira maydoni",
+   "kerakli sahifa RAMda mavjud bo‘lmaganda yuz beradigan hodisa"
+  ],
+  "answer": 0,
+  "e": "Virtual manzil — dastur foydalanadigan manzil."
+ },
+ {
+  "id": 10076,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "Swap nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "diskdagi vaqtinchalik xotira maydoni",
+   "dastur foydalanadigan manzil",
+   "virtual sahifani fizik kadrga moslaydi",
+   "virtual xotiraning belgilangan o‘lchamli bo‘lagi"
+  ],
+  "answer": 0,
+  "e": "Swap — diskdagi vaqtinchalik xotira maydoni."
+ },
+ {
+  "id": 10077,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "Sahifa xatosi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "RAMdagi haqiqiy joy manzili",
+   "dastur foydalanadigan manzil",
+   "virtual sahifani fizik kadrga moslaydi",
+   "kerakli sahifa RAMda mavjud bo‘lmaganda yuz beradigan hodisa"
+  ],
+  "answer": 3,
+  "e": "Sahifa xatosi — kerakli sahifa RAMda mavjud bo‘lmaganda yuz beradigan hodisa."
+ },
+ {
+  "id": 10078,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "MMU nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "manzillarni apparat darajasida tarjima qiladi",
+   "manzil tarjimalarini keshlaydi",
+   "RAMdagi haqiqiy joy manzili",
+   "kerakli sahifa RAMda mavjud bo‘lmaganda yuz beradigan hodisa"
+  ],
+  "answer": 0,
+  "e": "MMU — manzillarni apparat darajasida tarjima qiladi."
+ },
+ {
+  "id": 10079,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "TLB nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "manzillarni apparat darajasida tarjima qiladi",
+   "manzil tarjimalarini keshlaydi",
+   "RAMdagi haqiqiy joy manzili",
+   "dastur foydalanadigan manzil"
+  ],
+  "answer": 1,
+  "e": "TLB — manzil tarjimalarini keshlaydi."
+ },
+ {
+  "id": 10080,
+  "topic": "Virtual xotira",
+  "level": 1,
+  "q": "Fizik kadr nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "virtual xotiraning belgilangan o‘lchamli bo‘lagi",
+   "manzillarni apparat darajasida tarjima qiladi",
+   "RAMning sahifaga mos o‘lchamli bo‘lagi",
+   "dastur foydalanadigan manzil"
+  ],
+  "answer": 2,
+  "e": "Fizik kadr — RAMning sahifaga mos o‘lchamli bo‘lagi."
+ },
+ {
+  "id": 10081,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "ALU nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "buyruq kodini talqin qiladi",
+   "vaqt signallarini hosil qiladi",
+   "arifmetik va mantiqiy amallarni bajaradi",
+   "buyruqlarni bajaruvchi hisoblash birligi"
+  ],
+  "answer": 2,
+  "e": "ALU — arifmetik va mantiqiy amallarni bajaradi."
+ },
+ {
+  "id": 10082,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "Boshqaruv qurilmasi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "amal natijasining belgilarini saqlaydi",
+   "vaqt signallarini hosil qiladi",
+   "arifmetik va mantiqiy amallarni bajaradi",
+   "buyruqlar bajarilishini boshqaradi"
+  ],
+  "answer": 3,
+  "e": "Boshqaruv qurilmasi — buyruqlar bajarilishini boshqaradi."
+ },
+ {
+  "id": 10083,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "Dastur hisoblagichi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "vaqt signallarini hosil qiladi",
+   "buyruq kodini talqin qiladi",
+   "keyingi buyruq manzilini saqlaydi",
+   "issiqlikni tarqatadi"
+  ],
+  "answer": 2,
+  "e": "Dastur hisoblagichi — keyingi buyruq manzilini saqlaydi."
+ },
+ {
+  "id": 10084,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "Buyruq registri nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "arifmetik va mantiqiy amallarni bajaradi",
+   "buyruqlar bajarilishini boshqaradi",
+   "joriy buyruqni saqlaydi",
+   "buyruq kodini talqin qiladi"
+  ],
+  "answer": 2,
+  "e": "Buyruq registri — joriy buyruqni saqlaydi."
+ },
+ {
+  "id": 10085,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "Takt generatori nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "amal natijasining belgilarini saqlaydi",
+   "arifmetik va mantiqiy amallarni bajaradi",
+   "vaqt signallarini hosil qiladi",
+   "issiqlikni tarqatadi"
+  ],
+  "answer": 2,
+  "e": "Takt generatori — vaqt signallarini hosil qiladi."
+ },
+ {
+  "id": 10086,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "Yadro nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "buyruqlarni bajaruvchi hisoblash birligi",
+   "suzuvchi nuqtali sonlar bilan hisoblaydi",
+   "keyingi buyruq manzilini saqlaydi",
+   "amal natijasining belgilarini saqlaydi"
+  ],
+  "answer": 0,
+  "e": "Yadro — buyruqlarni bajaruvchi hisoblash birligi."
+ },
+ {
+  "id": 10087,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "FPU nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "suzuvchi nuqtali sonlar bilan hisoblaydi",
+   "amal natijasining belgilarini saqlaydi",
+   "issiqlikni tarqatadi",
+   "buyruqlar bajarilishini boshqaradi"
+  ],
+  "answer": 0,
+  "e": "FPU — suzuvchi nuqtali sonlar bilan hisoblaydi."
+ },
+ {
+  "id": 10088,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "Dekoder nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "joriy buyruqni saqlaydi",
+   "buyruq kodini talqin qiladi",
+   "vaqt signallarini hosil qiladi",
+   "suzuvchi nuqtali sonlar bilan hisoblaydi"
+  ],
+  "answer": 1,
+  "e": "Dekoder — buyruq kodini talqin qiladi."
+ },
+ {
+  "id": 10089,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "Holat registri nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "arifmetik va mantiqiy amallarni bajaradi",
+   "vaqt signallarini hosil qiladi",
+   "amal natijasining belgilarini saqlaydi",
+   "buyruq kodini talqin qiladi"
+  ],
+  "answer": 2,
+  "e": "Holat registri — amal natijasining belgilarini saqlaydi."
+ },
+ {
+  "id": 10090,
+  "topic": "Protsessor tuzilishi",
+  "level": 1,
+  "q": "Issiqlik radiatori nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "buyruqlarni bajaruvchi hisoblash birligi",
+   "amal natijasining belgilarini saqlaydi",
+   "vaqt signallarini hosil qiladi",
+   "issiqlikni tarqatadi"
+  ],
+  "answer": 3,
+  "e": "Issiqlik radiatori — issiqlikni tarqatadi."
+ },
+ {
+  "id": 10091,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "ADD nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "shartsiz o‘tish buyrug‘i",
+   "qo‘shish buyrug‘i",
+   "mantiqiy VA amali",
+   "qiymatni ko‘chirish buyrug‘i"
+  ],
+  "answer": 1,
+  "e": "ADD — qo‘shish buyrug‘i."
+ },
+ {
+  "id": 10092,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "SUB nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ayirish buyrug‘i",
+   "ko‘paytirish buyrug‘i",
+   "qiymatni ko‘chirish buyrug‘i",
+   "mantiqiy VA amali"
+  ],
+  "answer": 0,
+  "e": "SUB — ayirish buyrug‘i."
+ },
+ {
+  "id": 10093,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "MUL nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qo‘shish buyrug‘i",
+   "ko‘paytirish buyrug‘i",
+   "mantiqiy VA amali",
+   "ayirish buyrug‘i"
+  ],
+  "answer": 1,
+  "e": "MUL — ko‘paytirish buyrug‘i."
+ },
+ {
+  "id": 10094,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "DIV nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bo‘lish buyrug‘i",
+   "qo‘shish buyrug‘i",
+   "mantiqiy VA amali",
+   "mantiqiy YOKI amali"
+  ],
+  "answer": 0,
+  "e": "DIV — bo‘lish buyrug‘i."
+ },
+ {
+  "id": 10095,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "MOV nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qiymatni ko‘chirish buyrug‘i",
+   "bo‘lish buyrug‘i",
+   "mantiqiy YOKI amali",
+   "mantiqiy VA amali"
+  ],
+  "answer": 0,
+  "e": "MOV — qiymatni ko‘chirish buyrug‘i."
+ },
+ {
+  "id": 10096,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "CMP nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qiymatlarni taqqoslash buyrug‘i",
+   "mantiqiy YOKI amali",
+   "bo‘lish buyrug‘i",
+   "qo‘shish buyrug‘i"
+  ],
+  "answer": 0,
+  "e": "CMP — qiymatlarni taqqoslash buyrug‘i."
+ },
+ {
+  "id": 10097,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "JMP nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "mantiqiy YOKI amali",
+   "ayirish buyrug‘i",
+   "ko‘paytirish buyrug‘i",
+   "shartsiz o‘tish buyrug‘i"
+  ],
+  "answer": 3,
+  "e": "JMP — shartsiz o‘tish buyrug‘i."
+ },
+ {
+  "id": 10098,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "AND nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ayirish buyrug‘i",
+   "shartsiz o‘tish buyrug‘i",
+   "mantiqiy VA amali",
+   "bitni teskarilash amali"
+  ],
+  "answer": 2,
+  "e": "AND — mantiqiy VA amali."
+ },
+ {
+  "id": 10099,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "OR nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "mantiqiy YOKI amali",
+   "shartsiz o‘tish buyrug‘i",
+   "ko‘paytirish buyrug‘i",
+   "qiymatni ko‘chirish buyrug‘i"
+  ],
+  "answer": 0,
+  "e": "OR — mantiqiy YOKI amali."
+ },
+ {
+  "id": 10100,
+  "topic": "Mashina buyruqlari",
+  "level": 1,
+  "q": "NOT nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "shartsiz o‘tish buyrug‘i",
+   "bitni teskarilash amali",
+   "qiymatlarni taqqoslash buyrug‘i",
+   "ko‘paytirish buyrug‘i"
+  ],
+  "answer": 1,
+  "e": "NOT — bitni teskarilash amali."
+ },
+ {
+  "id": 10101,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "Amal kodi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "amal bajariladigan qiymat",
+   "manzil indeks yordamida hisoblanadi",
+   "buyruq egallaydigan bitlar soni",
+   "buyruq bajaradigan amalni bildiradi"
+  ],
+  "answer": 3,
+  "e": "Amal kodi — buyruq bajaradigan amalni bildiradi."
+ },
+ {
+  "id": 10102,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "Operand nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qiymat buyruqning o‘zida beriladi",
+   "buyruq bajaradigan amalni bildiradi",
+   "manzil joriy buyruq manziliga nisbatan hisoblanadi",
+   "amal bajariladigan qiymat"
+  ],
+  "answer": 3,
+  "e": "Operand — amal bajariladigan qiymat."
+ },
+ {
+  "id": 10103,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "Bevosita qiymatli manzillash nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "operand registrda joylashadi",
+   "qiymat buyruqning o‘zida beriladi",
+   "amal bajariladigan qiymat",
+   "buyruq bajaradigan amalni bildiradi"
+  ],
+  "answer": 1,
+  "e": "Bevosita qiymatli manzillash — qiymat buyruqning o‘zida beriladi."
+ },
+ {
+  "id": 10104,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "Registrli manzillash nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "manzil indeks yordamida hisoblanadi",
+   "operand registrda joylashadi",
+   "xotira manzili buyruqda beriladi",
+   "buyruq egallaydigan bitlar soni"
+  ],
+  "answer": 1,
+  "e": "Registrli manzillash — operand registrda joylashadi."
+ },
+ {
+  "id": 10105,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "To‘g‘ri manzillash nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "amal bajariladigan qiymat",
+   "buyruq egallaydigan bitlar soni",
+   "qiymat buyruqning o‘zida beriladi",
+   "xotira manzili buyruqda beriladi"
+  ],
+  "answer": 3,
+  "e": "To‘g‘ri manzillash — xotira manzili buyruqda beriladi."
+ },
+ {
+  "id": 10106,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "Bilvosita manzillash nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "operand registrda joylashadi",
+   "manzil joriy buyruq manziliga nisbatan hisoblanadi",
+   "operand manzili boshqa joydan olinadi",
+   "xotira manzili buyruqda beriladi"
+  ],
+  "answer": 2,
+  "e": "Bilvosita manzillash — operand manzili boshqa joydan olinadi."
+ },
+ {
+  "id": 10107,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "Indeksli manzillash nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "amal bajariladigan qiymat",
+   "manzil joriy buyruq manziliga nisbatan hisoblanadi",
+   "xotira manzili buyruqda beriladi",
+   "manzil indeks yordamida hisoblanadi"
+  ],
+  "answer": 3,
+  "e": "Indeksli manzillash — manzil indeks yordamida hisoblanadi."
+ },
+ {
+  "id": 10108,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "Nisbiy manzillash nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "buyruqning manzilni ifodalovchi qismi",
+   "operand manzili boshqa joydan olinadi",
+   "manzil joriy buyruq manziliga nisbatan hisoblanadi",
+   "manzil indeks yordamida hisoblanadi"
+  ],
+  "answer": 2,
+  "e": "Nisbiy manzillash — manzil joriy buyruq manziliga nisbatan hisoblanadi."
+ },
+ {
+  "id": 10109,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "Buyruq uzunligi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "manzil indeks yordamida hisoblanadi",
+   "buyruq bajaradigan amalni bildiradi",
+   "buyruq egallaydigan bitlar soni",
+   "manzil joriy buyruq manziliga nisbatan hisoblanadi"
+  ],
+  "answer": 2,
+  "e": "Buyruq uzunligi — buyruq egallaydigan bitlar soni."
+ },
+ {
+  "id": 10110,
+  "topic": "Buyruq formati va manzillash",
+  "level": 1,
+  "q": "Manzil maydoni nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "manzil joriy buyruq manziliga nisbatan hisoblanadi",
+   "buyruqning manzilni ifodalovchi qismi",
+   "buyruq egallaydigan bitlar soni",
+   "operand manzili boshqa joydan olinadi"
+  ],
+  "answer": 1,
+  "e": "Manzil maydoni — buyruqning manzilni ifodalovchi qismi."
+ },
+ {
+  "id": 10111,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "Algoritm nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "masalani yechish qadamlari ketma-ketligi",
+   "elementlar to‘plamini saqlaydi",
+   "dastur xatolarini izlash vositasi",
+   "kod yozish qoidalari"
+  ],
+  "answer": 0,
+  "e": "Algoritm — masalani yechish qadamlari ketma-ketligi."
+ },
+ {
+  "id": 10112,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "O‘zgaruvchi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "dastur kodini boshqa bajariladigan shaklga tarjima qiladi",
+   "dastur kodini bajarish jarayonida talqin qiladi",
+   "qiymat saqlovchi nomlangan element",
+   "elementlar to‘plamini saqlaydi"
+  ],
+  "answer": 2,
+  "e": "O‘zgaruvchi — qiymat saqlovchi nomlangan element."
+ },
+ {
+  "id": 10113,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "Shart operatori nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "shartga qarab amal tanlaydi",
+   "kod yozish qoidalari",
+   "muayyan vazifani bajaruvchi kod bo‘lagi",
+   "dastur kodini bajarish jarayonida talqin qiladi"
+  ],
+  "answer": 0,
+  "e": "Shart operatori — shartga qarab amal tanlaydi."
+ },
+ {
+  "id": 10114,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "Sikl nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "muayyan vazifani bajaruvchi kod bo‘lagi",
+   "dastur kodini boshqa bajariladigan shaklga tarjima qiladi",
+   "amallarni takrorlaydi",
+   "masalani yechish qadamlari ketma-ketligi"
+  ],
+  "answer": 2,
+  "e": "Sikl — amallarni takrorlaydi."
+ },
+ {
+  "id": 10115,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "Funksiya nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "muayyan vazifani bajaruvchi kod bo‘lagi",
+   "dastur kodini bajarish jarayonida talqin qiladi",
+   "amallarni takrorlaydi",
+   "dastur kodini boshqa bajariladigan shaklga tarjima qiladi"
+  ],
+  "answer": 0,
+  "e": "Funksiya — muayyan vazifani bajaruvchi kod bo‘lagi."
+ },
+ {
+  "id": 10116,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "Massiv nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "dastur xatolarini izlash vositasi",
+   "masalani yechish qadamlari ketma-ketligi",
+   "elementlar to‘plamini saqlaydi",
+   "muayyan vazifani bajaruvchi kod bo‘lagi"
+  ],
+  "answer": 2,
+  "e": "Massiv — elementlar to‘plamini saqlaydi."
+ },
+ {
+  "id": 10117,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "Kompilyator nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "dastur kodini boshqa bajariladigan shaklga tarjima qiladi",
+   "muayyan vazifani bajaruvchi kod bo‘lagi",
+   "kod yozish qoidalari",
+   "dastur kodini bajarish jarayonida talqin qiladi"
+  ],
+  "answer": 0,
+  "e": "Kompilyator — dastur kodini boshqa bajariladigan shaklga tarjima qiladi."
+ },
+ {
+  "id": 10118,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "Interpretator nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "dastur xatolarini izlash vositasi",
+   "kod yozish qoidalari",
+   "dastur kodini boshqa bajariladigan shaklga tarjima qiladi",
+   "dastur kodini bajarish jarayonida talqin qiladi"
+  ],
+  "answer": 3,
+  "e": "Interpretator — dastur kodini bajarish jarayonida talqin qiladi."
+ },
+ {
+  "id": 10119,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "Sintaksis nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "kod yozish qoidalari",
+   "dastur kodini boshqa bajariladigan shaklga tarjima qiladi",
+   "elementlar to‘plamini saqlaydi",
+   "amallarni takrorlaydi"
+  ],
+  "answer": 0,
+  "e": "Sintaksis — kod yozish qoidalari."
+ },
+ {
+  "id": 10120,
+  "topic": "Dasturlash asoslari",
+  "level": 1,
+  "q": "Debagger nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "dastur xatolarini izlash vositasi",
+   "amallarni takrorlaydi",
+   "dastur kodini bajarish jarayonida talqin qiladi",
+   "elementlar to‘plamini saqlaydi"
+  ],
+  "answer": 0,
+  "e": "Debagger — dastur xatolarini izlash vositasi."
+ },
+ {
+  "id": 10121,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "Klaviatura nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qog‘ozga chiqarish qurilmasi",
+   "qurilma ulanish nuqtasi",
+   "matn kiritish qurilmasi",
+   "kiritish va chiqarish vazifasini bajaradi"
+  ],
+  "answer": 2,
+  "e": "Klaviatura — matn kiritish qurilmasi."
+ },
+ {
+  "id": 10122,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "Monitor nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qurilma ulanish nuqtasi",
+   "ovoz kiritish qurilmasi",
+   "tasvir chiqarish qurilmasi",
+   "protsessorga hodisa haqida signal beradi"
+  ],
+  "answer": 2,
+  "e": "Monitor — tasvir chiqarish qurilmasi."
+ },
+ {
+  "id": 10123,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "Mikrofon nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "uzatilayotgan ma’lumotni vaqtincha saqlaydi",
+   "protsessorga hodisa haqida signal beradi",
+   "ovoz kiritish qurilmasi",
+   "kiritish va chiqarish vazifasini bajaradi"
+  ],
+  "answer": 2,
+  "e": "Mikrofon — ovoz kiritish qurilmasi."
+ },
+ {
+  "id": 10124,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "Printer nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "qog‘oz hujjatni raqamlashtiradi",
+   "qog‘ozga chiqarish qurilmasi",
+   "ovoz kiritish qurilmasi",
+   "kiritish va chiqarish vazifasini bajaradi"
+  ],
+  "answer": 1,
+  "e": "Printer — qog‘ozga chiqarish qurilmasi."
+ },
+ {
+  "id": 10125,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "Skaner nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "ovoz kiritish qurilmasi",
+   "qurilma ulanish nuqtasi",
+   "uzatilayotgan ma’lumotni vaqtincha saqlaydi",
+   "qog‘oz hujjatni raqamlashtiradi"
+  ],
+  "answer": 3,
+  "e": "Skaner — qog‘oz hujjatni raqamlashtiradi."
+ },
+ {
+  "id": 10126,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "Sensorli ekran nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "matn kiritish qurilmasi",
+   "ovoz kiritish qurilmasi",
+   "uzatilayotgan ma’lumotni vaqtincha saqlaydi",
+   "kiritish va chiqarish vazifasini bajaradi"
+  ],
+  "answer": 3,
+  "e": "Sensorli ekran — kiritish va chiqarish vazifasini bajaradi."
+ },
+ {
+  "id": 10127,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "Uzilish nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "uzatilayotgan ma’lumotni vaqtincha saqlaydi",
+   "qog‘ozga chiqarish qurilmasi",
+   "protsessorga hodisa haqida signal beradi",
+   "qurilma ulanish nuqtasi"
+  ],
+  "answer": 2,
+  "e": "Uzilish — protsessorga hodisa haqida signal beradi."
+ },
+ {
+  "id": 10128,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "DMA nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "matn kiritish qurilmasi",
+   "uzatilayotgan ma’lumotni vaqtincha saqlaydi",
+   "qog‘oz hujjatni raqamlashtiradi",
+   "ma’lumotni protsessorning doimiy ishtirokisiz uzatadi"
+  ],
+  "answer": 3,
+  "e": "DMA — ma’lumotni protsessorning doimiy ishtirokisiz uzatadi."
+ },
+ {
+  "id": 10129,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "Bufer nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "uzatilayotgan ma’lumotni vaqtincha saqlaydi",
+   "qurilma ulanish nuqtasi",
+   "matn kiritish qurilmasi",
+   "tasvir chiqarish qurilmasi"
+  ],
+  "answer": 0,
+  "e": "Bufer — uzatilayotgan ma’lumotni vaqtincha saqlaydi."
+ },
+ {
+  "id": 10130,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 1,
+  "q": "Port nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "tasvir chiqarish qurilmasi",
+   "qurilma ulanish nuqtasi",
+   "qog‘ozga chiqarish qurilmasi",
+   "matn kiritish qurilmasi"
+  ],
+  "answer": 1,
+  "e": "Port — qurilma ulanish nuqtasi."
+ },
+ {
+  "id": 10131,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "Chastota nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bir soniyadagi taktlar soni",
+   "eski vaqtning yangi vaqtga nisbati",
+   "quvvat o‘lchov birligi",
+   "bir taktda o‘rtacha bajarilgan buyruqlar soni"
+  ],
+  "answer": 0,
+  "e": "Chastota — bir soniyadagi taktlar soni."
+ },
+ {
+  "id": 10132,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "Gers nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "vaqt birligida uzatilgan ma’lumot miqdori",
+   "bir soniyadagi taktlar soni",
+   "quvvat o‘lchov birligi",
+   "chastota o‘lchov birligi"
+  ],
+  "answer": 3,
+  "e": "Gers — chastota o‘lchov birligi."
+ },
+ {
+  "id": 10133,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "Bajarilish vaqti nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "samaradorlikni sinash dasturi yoki testi",
+   "chastota o‘lchov birligi",
+   "dastur ishlashi uchun ketgan vaqt",
+   "vaqt birligida uzatilgan ma’lumot miqdori"
+  ],
+  "answer": 2,
+  "e": "Bajarilish vaqti — dastur ishlashi uchun ketgan vaqt."
+ },
+ {
+  "id": 10134,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "CPI nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bir buyruqqa o‘rtacha taktlar soni",
+   "dastur ishlashi uchun ketgan vaqt",
+   "bir soniyadagi taktlar soni",
+   "bir taktda o‘rtacha bajarilgan buyruqlar soni"
+  ],
+  "answer": 0,
+  "e": "CPI — bir buyruqqa o‘rtacha taktlar soni."
+ },
+ {
+  "id": 10135,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "IPC nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bir taktda o‘rtacha bajarilgan buyruqlar soni",
+   "vaqt birligida uzatilgan ma’lumot miqdori",
+   "chastota o‘lchov birligi",
+   "bir soniyadagi taktlar soni"
+  ],
+  "answer": 0,
+  "e": "IPC — bir taktda o‘rtacha bajarilgan buyruqlar soni."
+ },
+ {
+  "id": 10136,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "O‘tkazuvchanlik nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "chastota o‘lchov birligi",
+   "vaqt birligida uzatilgan ma’lumot miqdori",
+   "javob olishgacha ketgan vaqt",
+   "samaradorlikni sinash dasturi yoki testi"
+  ],
+  "answer": 1,
+  "e": "O‘tkazuvchanlik — vaqt birligida uzatilgan ma’lumot miqdori."
+ },
+ {
+  "id": 10137,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "Kechikish nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bir taktda o‘rtacha bajarilgan buyruqlar soni",
+   "javob olishgacha ketgan vaqt",
+   "chastota o‘lchov birligi",
+   "eski vaqtning yangi vaqtga nisbati"
+  ],
+  "answer": 1,
+  "e": "Kechikish — javob olishgacha ketgan vaqt."
+ },
+ {
+  "id": 10138,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "Tezlashuv nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "dastur ishlashi uchun ketgan vaqt",
+   "bir taktda o‘rtacha bajarilgan buyruqlar soni",
+   "bir soniyadagi taktlar soni",
+   "eski vaqtning yangi vaqtga nisbati"
+  ],
+  "answer": 3,
+  "e": "Tezlashuv — eski vaqtning yangi vaqtga nisbati."
+ },
+ {
+  "id": 10139,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "Benchmark nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "samaradorlikni sinash dasturi yoki testi",
+   "bir taktda o‘rtacha bajarilgan buyruqlar soni",
+   "eski vaqtning yangi vaqtga nisbati",
+   "bir soniyadagi taktlar soni"
+  ],
+  "answer": 0,
+  "e": "Benchmark — samaradorlikni sinash dasturi yoki testi."
+ },
+ {
+  "id": 10140,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 1,
+  "q": "Vatt nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bir taktda o‘rtacha bajarilgan buyruqlar soni",
+   "quvvat o‘lchov birligi",
+   "javob olishgacha ketgan vaqt",
+   "eski vaqtning yangi vaqtga nisbati"
+  ],
+  "answer": 1,
+  "e": "Vatt — quvvat o‘lchov birligi."
+ },
+ {
+  "id": 10141,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Konveyer nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "buyruq bosqichlarini ustma-ust bajarish usuli",
+   "buyruqni xotiradan o‘qish bosqichi",
+   "o‘tish yo‘nalishi noma’lum bo‘lganda yuz beradi",
+   "bir resursga bir vaqtda talab bo‘lganda yuz beradi"
+  ],
+  "answer": 0,
+  "e": "Konveyer — buyruq bosqichlarini ustma-ust bajarish usuli."
+ },
+ {
+  "id": 10142,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Buyruqni olish nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bosqichning vaqtincha kutishi",
+   "buyruq bosqichlarini ustma-ust bajarish usuli",
+   "buyruq ma’nosini aniqlash bosqichi",
+   "buyruqni xotiradan o‘qish bosqichi"
+  ],
+  "answer": 3,
+  "e": "Buyruqni olish — buyruqni xotiradan o‘qish bosqichi."
+ },
+ {
+  "id": 10143,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Dekodlash nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "buyruq amalini amalga oshirish bosqichi",
+   "buyruq ma’nosini aniqlash bosqichi",
+   "buyruq bosqichlarini ustma-ust bajarish usuli",
+   "hisoblash natijasini registrga saqlash bosqichi"
+  ],
+  "answer": 1,
+  "e": "Dekodlash — buyruq ma’nosini aniqlash bosqichi."
+ },
+ {
+  "id": 10144,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Bajarish nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "buyruq amalini amalga oshirish bosqichi",
+   "bosqichning vaqtincha kutishi",
+   "bir resursga bir vaqtda talab bo‘lganda yuz beradi",
+   "buyruq bosqichlarini ustma-ust bajarish usuli"
+  ],
+  "answer": 0,
+  "e": "Bajarish — buyruq amalini amalga oshirish bosqichi."
+ },
+ {
+  "id": 10145,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Natijani yozish nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "natijani bevosita keyingi bosqichga berish usuli",
+   "o‘tish yo‘nalishi noma’lum bo‘lganda yuz beradi",
+   "bosqichning vaqtincha kutishi",
+   "hisoblash natijasini registrga saqlash bosqichi"
+  ],
+  "answer": 3,
+  "e": "Natijani yozish — hisoblash natijasini registrga saqlash bosqichi."
+ },
+ {
+  "id": 10146,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Ma’lumot xatari nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bir resursga bir vaqtda talab bo‘lganda yuz beradi",
+   "buyruq oldingi natijaga bog‘liq bo‘lganda yuz beradi",
+   "bosqichning vaqtincha kutishi",
+   "buyruq ma’nosini aniqlash bosqichi"
+  ],
+  "answer": 1,
+  "e": "Ma’lumot xatari — buyruq oldingi natijaga bog‘liq bo‘lganda yuz beradi."
+ },
+ {
+  "id": 10147,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Boshqaruv xatari nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "buyruq ma’nosini aniqlash bosqichi",
+   "o‘tish yo‘nalishi noma’lum bo‘lganda yuz beradi",
+   "bosqichning vaqtincha kutishi",
+   "buyruqni xotiradan o‘qish bosqichi"
+  ],
+  "answer": 1,
+  "e": "Boshqaruv xatari — o‘tish yo‘nalishi noma’lum bo‘lganda yuz beradi."
+ },
+ {
+  "id": 10148,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Tuzilmaviy xatar nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "buyruq bosqichlarini ustma-ust bajarish usuli",
+   "bir resursga bir vaqtda talab bo‘lganda yuz beradi",
+   "o‘tish yo‘nalishi noma’lum bo‘lganda yuz beradi",
+   "buyruq oldingi natijaga bog‘liq bo‘lganda yuz beradi"
+  ],
+  "answer": 1,
+  "e": "Tuzilmaviy xatar — bir resursga bir vaqtda talab bo‘lganda yuz beradi."
+ },
+ {
+  "id": 10149,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Konveyer to‘xtashi nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "bosqichning vaqtincha kutishi",
+   "buyruq amalini amalga oshirish bosqichi",
+   "buyruq oldingi natijaga bog‘liq bo‘lganda yuz beradi",
+   "hisoblash natijasini registrga saqlash bosqichi"
+  ],
+  "answer": 0,
+  "e": "Konveyer to‘xtashi — bosqichning vaqtincha kutishi."
+ },
+ {
+  "id": 10150,
+  "topic": "Buyruqlar konveyeri",
+  "level": 1,
+  "q": "Natijani uzatish nima yoki qanday vazifani bajaradi?",
+  "options": [
+   "natijani bevosita keyingi bosqichga berish usuli",
+   "buyruq amalini amalga oshirish bosqichi",
+   "buyruq ma’nosini aniqlash bosqichi",
+   "buyruq bosqichlarini ustma-ust bajarish usuli"
+  ],
+  "answer": 0,
+  "e": "Natijani uzatish — natijani bevosita keyingi bosqichga berish usuli."
+ },
+ {
+  "id": 10151,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: hisoblashlarni bajaradi?",
+  "options": [
+   "RAM",
+   "Protsessor",
+   "Monitor",
+   "Karnay"
+  ],
+  "answer": 1,
+  "e": "Protsessor — hisoblashlarni bajaradi."
+ },
+ {
+  "id": 10152,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ishlayotgan dastur ma’lumotlarini vaqtincha saqlaydi?",
+  "options": [
+   "Printer",
+   "Protsessor",
+   "RAM",
+   "Skaner"
+  ],
+  "answer": 2,
+  "e": "RAM — ishlayotgan dastur ma’lumotlarini vaqtincha saqlaydi."
+ },
+ {
+  "id": 10153,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: tasvirni ekranda ko‘rsatadi?",
+  "options": [
+   "Monitor",
+   "Karnay",
+   "Protsessor",
+   "RAM"
+  ],
+  "answer": 0,
+  "e": "Monitor — tasvirni ekranda ko‘rsatadi."
+ },
+ {
+  "id": 10154,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: matn kiritadi?",
+  "options": [
+   "Printer",
+   "Klaviatura",
+   "Skaner",
+   "Sichqoncha"
+  ],
+  "answer": 1,
+  "e": "Klaviatura — matn kiritadi."
+ },
+ {
+  "id": 10155,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ekrandagi ko‘rsatkichni boshqaradi?",
+  "options": [
+   "Klaviatura",
+   "Sichqoncha",
+   "Monitor",
+   "Karnay"
+  ],
+  "answer": 1,
+  "e": "Sichqoncha — ekrandagi ko‘rsatkichni boshqaradi."
+ },
+ {
+  "id": 10156,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qog‘ozga chop etadi?",
+  "options": [
+   "Printer",
+   "Sichqoncha",
+   "RAM",
+   "Mikrofon"
+  ],
+  "answer": 0,
+  "e": "Printer — qog‘ozga chop etadi."
+ },
+ {
+  "id": 10157,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: fayllarni uzoq muddat saqlaydi?",
+  "options": [
+   "SSD",
+   "Protsessor",
+   "Printer",
+   "Sichqoncha"
+  ],
+  "answer": 0,
+  "e": "SSD — fayllarni uzoq muddat saqlaydi."
+ },
+ {
+  "id": 10158,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ovozni kiritadi?",
+  "options": [
+   "Mikrofon",
+   "Karnay",
+   "Monitor",
+   "Sichqoncha"
+  ],
+  "answer": 0,
+  "e": "Mikrofon — ovozni kiritadi."
+ },
+ {
+  "id": 10159,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ovozni chiqaradi?",
+  "options": [
+   "Skaner",
+   "Klaviatura",
+   "Karnay",
+   "SSD"
+  ],
+  "answer": 2,
+  "e": "Karnay — ovozni chiqaradi."
+ },
+ {
+  "id": 10160,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qog‘ozdagi tasvirni raqamlashtiradi?",
+  "options": [
+   "Klaviatura",
+   "SSD",
+   "Skaner",
+   "Karnay"
+  ],
+  "answer": 2,
+  "e": "Skaner — qog‘ozdagi tasvirni raqamlashtiradi."
+ },
+ {
+  "id": 10161,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: hisoblash uchun qadimgi sanoq vositasi?",
+  "options": [
+   "Shaxsiy kompyuter",
+   "Abak",
+   "Integral sxema",
+   "Noutbuk"
+  ],
+  "answer": 1,
+  "e": "Abak — hisoblash uchun qadimgi sanoq vositasi."
+ },
+ {
+  "id": 10162,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: mexanik qismlar yordamida hisoblaydi?",
+  "options": [
+   "Perfokarta",
+   "Shaxsiy kompyuter",
+   "Tranzistor",
+   "Mexanik kalkulyator"
+  ],
+  "answer": 3,
+  "e": "Mexanik kalkulyator — mexanik qismlar yordamida hisoblaydi."
+ },
+ {
+  "id": 10163,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: birinchi avlod kompyuterlarining asosiy elementi?",
+  "options": [
+   "Noutbuk",
+   "Elektron lampa",
+   "Abak",
+   "Superkompyuter"
+  ],
+  "answer": 1,
+  "e": "Elektron lampa — birinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10164,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ikkinchi avlod kompyuterlarining asosiy elementi?",
+  "options": [
+   "Tranzistor",
+   "Shaxsiy kompyuter",
+   "Mexanik kalkulyator",
+   "Noutbuk"
+  ],
+  "answer": 0,
+  "e": "Tranzistor — ikkinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10165,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: uchinchi avlod kompyuterlarining asosiy elementi?",
+  "options": [
+   "Integral sxema",
+   "Perfokarta",
+   "Mexanik kalkulyator",
+   "Shaxsiy kompyuter"
+  ],
+  "answer": 0,
+  "e": "Integral sxema — uchinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10166,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: to‘rtinchi avlod kompyuterlarining asosiy elementi?",
+  "options": [
+   "Abak",
+   "Superkompyuter",
+   "Integral sxema",
+   "Mikroprotsessor"
+  ],
+  "answer": 3,
+  "e": "Mikroprotsessor — to‘rtinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10167,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: teshiklar orqali axborot ifodalaydi?",
+  "options": [
+   "Tranzistor",
+   "Superkompyuter",
+   "Mexanik kalkulyator",
+   "Perfokarta"
+  ],
+  "answer": 3,
+  "e": "Perfokarta — teshiklar orqali axborot ifodalaydi."
+ },
+ {
+  "id": 10168,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: bir kishining kundalik ishlari uchun mo‘ljallangan?",
+  "options": [
+   "Noutbuk",
+   "Mikroprotsessor",
+   "Shaxsiy kompyuter",
+   "Elektron lampa"
+  ],
+  "answer": 2,
+  "e": "Shaxsiy kompyuter — bir kishining kundalik ishlari uchun mo‘ljallangan."
+ },
+ {
+  "id": 10169,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ko‘chma kompyuter hisoblanadi?",
+  "options": [
+   "Noutbuk",
+   "Elektron lampa",
+   "Mikroprotsessor",
+   "Abak"
+  ],
+  "answer": 0,
+  "e": "Noutbuk — ko‘chma kompyuter hisoblanadi."
+ },
+ {
+  "id": 10170,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: juda katta hisoblashlarni bajaradi?",
+  "options": [
+   "Elektron lampa",
+   "Superkompyuter",
+   "Tranzistor",
+   "Integral sxema"
+  ],
+  "answer": 1,
+  "e": "Superkompyuter — juda katta hisoblashlarni bajaradi."
+ },
+ {
+  "id": 10171,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kompyuter qismlarini birlashtiradi?",
+  "options": [
+   "Sovutgich",
+   "Ona plata",
+   "Drayver",
+   "Quvvat bloki"
+  ],
+  "answer": 1,
+  "e": "Ona plata — kompyuter qismlarini birlashtiradi."
+ },
+ {
+  "id": 10172,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qismlarni elektr energiyasi bilan ta’minlaydi?",
+  "options": [
+   "Quvvat bloki",
+   "UPS",
+   "Sovutgich",
+   "Videokarta"
+  ],
+  "answer": 0,
+  "e": "Quvvat bloki — qismlarni elektr energiyasi bilan ta’minlaydi."
+ },
+ {
+  "id": 10173,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: grafik ma’lumotlarni qayta ishlaydi?",
+  "options": [
+   "Tarmoq kartasi",
+   "Korpus",
+   "UPS",
+   "Videokarta"
+  ],
+  "answer": 3,
+  "e": "Videokarta — grafik ma’lumotlarni qayta ishlaydi."
+ },
+ {
+  "id": 10174,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qizigan qismlarni sovitadi?",
+  "options": [
+   "Sovutgich",
+   "Videokarta",
+   "Drayver",
+   "Ona plata"
+  ],
+  "answer": 0,
+  "e": "Sovutgich — qizigan qismlarni sovitadi."
+ },
+ {
+  "id": 10175,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kompyuter resurslarini boshqaradi?",
+  "options": [
+   "Sovutgich",
+   "Veb-kamera",
+   "Operatsion tizim",
+   "Korpus"
+  ],
+  "answer": 2,
+  "e": "Operatsion tizim — kompyuter resurslarini boshqaradi."
+ },
+ {
+  "id": 10176,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ichki qismlarni himoya qiladi?",
+  "options": [
+   "Korpus",
+   "UPS",
+   "Quvvat bloki",
+   "Drayver"
+  ],
+  "answer": 0,
+  "e": "Korpus — ichki qismlarni himoya qiladi."
+ },
+ {
+  "id": 10177,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kompyuterni tarmoqqa ulaydi?",
+  "options": [
+   "Drayver",
+   "Tarmoq kartasi",
+   "Operatsion tizim",
+   "Ona plata"
+  ],
+  "answer": 1,
+  "e": "Tarmoq kartasi — kompyuterni tarmoqqa ulaydi."
+ },
+ {
+  "id": 10178,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: video tasvirni kiritadi?",
+  "options": [
+   "Tarmoq kartasi",
+   "Ona plata",
+   "Veb-kamera",
+   "UPS"
+  ],
+  "answer": 2,
+  "e": "Veb-kamera — video tasvirni kiritadi."
+ },
+ {
+  "id": 10179,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: tok uzilganda vaqtincha quvvat beradi?",
+  "options": [
+   "Sovutgich",
+   "UPS",
+   "Operatsion tizim",
+   "Drayver"
+  ],
+  "answer": 1,
+  "e": "UPS — tok uzilganda vaqtincha quvvat beradi."
+ },
+ {
+  "id": 10180,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: tizimning qurilma bilan ishlashini ta’minlaydi?",
+  "options": [
+   "Ona plata",
+   "Quvvat bloki",
+   "Drayver",
+   "Videokarta"
+  ],
+  "answer": 2,
+  "e": "Drayver — tizimning qurilma bilan ishlashini ta’minlaydi."
+ },
+ {
+  "id": 10181,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ma’lumotlarni uzatadi?",
+  "options": [
+   "Ma’lumotlar shinasi",
+   "USB",
+   "PCI Express",
+   "Boshqaruv shinasi"
+  ],
+  "answer": 0,
+  "e": "Ma’lumotlar shinasi — ma’lumotlarni uzatadi."
+ },
+ {
+  "id": 10182,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: xotira manzilini uzatadi?",
+  "options": [
+   "Manzil shinasi",
+   "USB",
+   "Boshqaruv shinasi",
+   "HDMI"
+  ],
+  "answer": 0,
+  "e": "Manzil shinasi — xotira manzilini uzatadi."
+ },
+ {
+  "id": 10183,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: boshqaruv signallarini uzatadi?",
+  "options": [
+   "Boshqaruv shinasi",
+   "Ethernet",
+   "USB",
+   "Bluetooth"
+  ],
+  "answer": 0,
+  "e": "Boshqaruv shinasi — boshqaruv signallarini uzatadi."
+ },
+ {
+  "id": 10184,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: tashqi qurilmalarni ulash interfeysi?",
+  "options": [
+   "SATA",
+   "Ma’lumotlar shinasi",
+   "USB",
+   "Manzil shinasi"
+  ],
+  "answer": 2,
+  "e": "USB — tashqi qurilmalarni ulash interfeysi."
+ },
+ {
+  "id": 10185,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: raqamli tasvir va ovozni uzatadi?",
+  "options": [
+   "Wi-Fi",
+   "PCI Express",
+   "HDMI",
+   "Ma’lumotlar shinasi"
+  ],
+  "answer": 2,
+  "e": "HDMI — raqamli tasvir va ovozni uzatadi."
+ },
+ {
+  "id": 10186,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: simli tarmoq aloqasini ta’minlaydi?",
+  "options": [
+   "Ethernet",
+   "PCI Express",
+   "USB",
+   "Manzil shinasi"
+  ],
+  "answer": 0,
+  "e": "Ethernet — simli tarmoq aloqasini ta’minlaydi."
+ },
+ {
+  "id": 10187,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: simsiz tarmoq aloqasini ta’minlaydi?",
+  "options": [
+   "Ethernet",
+   "Wi-Fi",
+   "Ma’lumotlar shinasi",
+   "Bluetooth"
+  ],
+  "answer": 1,
+  "e": "Wi-Fi — simsiz tarmoq aloqasini ta’minlaydi."
+ },
+ {
+  "id": 10188,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: yaqin masofada simsiz aloqa qiladi?",
+  "options": [
+   "HDMI",
+   "Bluetooth",
+   "Ethernet",
+   "PCI Express"
+  ],
+  "answer": 1,
+  "e": "Bluetooth — yaqin masofada simsiz aloqa qiladi."
+ },
+ {
+  "id": 10189,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: disklarni ulash interfeysi?",
+  "options": [
+   "Bluetooth",
+   "HDMI",
+   "SATA",
+   "Ethernet"
+  ],
+  "answer": 2,
+  "e": "SATA — disklarni ulash interfeysi."
+ },
+ {
+  "id": 10190,
+  "topic": "Shinalar va interfeyslar",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kengaytirish kartalarini ulash interfeysi?",
+  "options": [
+   "Ma’lumotlar shinasi",
+   "SATA",
+   "PCI Express",
+   "Boshqaruv shinasi"
+  ],
+  "answer": 2,
+  "e": "PCI Express — kengaytirish kartalarini ulash interfeysi."
+ },
+ {
+  "id": 10191,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: axborotning eng kichik ikkilik birligi?",
+  "options": [
+   "Bit",
+   "ROM",
+   "Registr",
+   "Gigabayt"
+  ],
+  "answer": 0,
+  "e": "Bit — axborotning eng kichik ikkilik birligi."
+ },
+ {
+  "id": 10192,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: 8 bitdan iborat birlik?",
+  "options": [
+   "SRAM",
+   "Kilobayt",
+   "ROM",
+   "Bayt"
+  ],
+  "answer": 3,
+  "e": "Bayt — 8 bitdan iborat birlik."
+ },
+ {
+  "id": 10193,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: vaqtinchalik tezkor xotira?",
+  "options": [
+   "SRAM",
+   "DRAM",
+   "RAM",
+   "Bit"
+  ],
+  "answer": 2,
+  "e": "RAM — vaqtinchalik tezkor xotira."
+ },
+ {
+  "id": 10194,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: doimiy xotira turi?",
+  "options": [
+   "Kilobayt",
+   "Megabayt",
+   "ROM",
+   "Registr"
+  ],
+  "answer": 2,
+  "e": "ROM — doimiy xotira turi."
+ },
+ {
+  "id": 10195,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: protsessor ichidagi kichik tezkor xotira?",
+  "options": [
+   "SRAM",
+   "Registr",
+   "Gigabayt",
+   "Bit"
+  ],
+  "answer": 1,
+  "e": "Registr — protsessor ichidagi kichik tezkor xotira."
+ },
+ {
+  "id": 10196,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: davriy yangilanish talab qiladigan xotira?",
+  "options": [
+   "Bit",
+   "DRAM",
+   "Megabayt",
+   "Bayt"
+  ],
+  "answer": 1,
+  "e": "DRAM — davriy yangilanish talab qiladigan xotira."
+ },
+ {
+  "id": 10197,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: davriy yangilanish talab qilmaydigan tezkor xotira?",
+  "options": [
+   "Bayt",
+   "SRAM",
+   "DRAM",
+   "Bit"
+  ],
+  "answer": 1,
+  "e": "SRAM — davriy yangilanish talab qilmaydigan tezkor xotira."
+ },
+ {
+  "id": 10198,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: 1000 baytga teng o‘nlik birlik?",
+  "options": [
+   "ROM",
+   "Registr",
+   "Kilobayt",
+   "Bayt"
+  ],
+  "answer": 2,
+  "e": "Kilobayt — 1000 baytga teng o‘nlik birlik."
+ },
+ {
+  "id": 10199,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: 1000 kilobaytga teng o‘nlik birlik?",
+  "options": [
+   "Bit",
+   "Gigabayt",
+   "Megabayt",
+   "RAM"
+  ],
+  "answer": 2,
+  "e": "Megabayt — 1000 kilobaytga teng o‘nlik birlik."
+ },
+ {
+  "id": 10200,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: 1000 megabaytga teng o‘nlik birlik?",
+  "options": [
+   "RAM",
+   "Bayt",
+   "DRAM",
+   "Gigabayt"
+  ],
+  "answer": 3,
+  "e": "Gigabayt — 1000 megabaytga teng o‘nlik birlik."
+ },
+ {
+  "id": 10201,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: tez-tez kerak bo‘ladigan ma’lumotlarni saqlaydi?",
+  "options": [
+   "Kesh bloki",
+   "Keshga tegmaslik",
+   "Kesh",
+   "Keshga tegish"
+  ],
+  "answer": 2,
+  "e": "Kesh — tez-tez kerak bo‘ladigan ma’lumotlarni saqlaydi."
+ },
+ {
+  "id": 10202,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: odatda eng kichik va tez kesh darajasi?",
+  "options": [
+   "Keshga tegmaslik",
+   "L1",
+   "Kesh",
+   "L2"
+  ],
+  "answer": 1,
+  "e": "L1 — odatda eng kichik va tez kesh darajasi."
+ },
+ {
+  "id": 10203,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: L1 va L3 orasidagi kesh darajasi?",
+  "options": [
+   "L1",
+   "L2",
+   "Keshga tegish",
+   "Fazo bo‘yicha lokallik"
+  ],
+  "answer": 1,
+  "e": "L2 — L1 va L3 orasidagi kesh darajasi."
+ },
+ {
+  "id": 10204,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: odatda bir nechta yadroga umumiy kesh?",
+  "options": [
+   "Keshga tegmaslik",
+   "Fazo bo‘yicha lokallik",
+   "Keshga tegish",
+   "L3"
+  ],
+  "answer": 3,
+  "e": "L3 — odatda bir nechta yadroga umumiy kesh."
+ },
+ {
+  "id": 10205,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kerakli ma’lumot keshda topilishi?",
+  "options": [
+   "Keshga tegish",
+   "Kesh",
+   "Fazo bo‘yicha lokallik",
+   "Kesh hajmi"
+  ],
+  "answer": 0,
+  "e": "Keshga tegish — kerakli ma’lumot keshda topilishi."
+ },
+ {
+  "id": 10206,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kerakli ma’lumot keshda topilmasligi?",
+  "options": [
+   "L1",
+   "Fazo bo‘yicha lokallik",
+   "Keshga tegmaslik",
+   "Kesh bloki"
+  ],
+  "answer": 2,
+  "e": "Keshga tegmaslik — kerakli ma’lumot keshda topilmasligi."
+ },
+ {
+  "id": 10207,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: birgalikda saqlanadigan ma’lumotlar bo‘lagi?",
+  "options": [
+   "Kesh bloki",
+   "L2",
+   "Kesh",
+   "Keshga tegmaslik"
+  ],
+  "answer": 0,
+  "e": "Kesh bloki — birgalikda saqlanadigan ma’lumotlar bo‘lagi."
+ },
+ {
+  "id": 10208,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: yaqinda ishlatilgan qiymat yana kerak bo‘lishi?",
+  "options": [
+   "Kesh bloki",
+   "Keshga tegish",
+   "Vaqt bo‘yicha lokallik",
+   "L3"
+  ],
+  "answer": 2,
+  "e": "Vaqt bo‘yicha lokallik — yaqinda ishlatilgan qiymat yana kerak bo‘lishi."
+ },
+ {
+  "id": 10209,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: yonma-yon manzillar ishlatilishi?",
+  "options": [
+   "L3",
+   "Kesh hajmi",
+   "Fazo bo‘yicha lokallik",
+   "Vaqt bo‘yicha lokallik"
+  ],
+  "answer": 2,
+  "e": "Fazo bo‘yicha lokallik — yonma-yon manzillar ishlatilishi."
+ },
+ {
+  "id": 10210,
+  "topic": "Kesh xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kesh saqlay oladigan ma’lumot miqdori?",
+  "options": [
+   "Keshga tegmaslik",
+   "Kesh hajmi",
+   "Vaqt bo‘yicha lokallik",
+   "L3"
+  ],
+  "answer": 1,
+  "e": "Kesh hajmi — kesh saqlay oladigan ma’lumot miqdori."
+ },
+ {
+  "id": 10211,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: magnit plastinalarda fayl saqlaydi?",
+  "options": [
+   "CD",
+   "HDD",
+   "Xotira kartasi",
+   "Magnit lenta"
+  ],
+  "answer": 1,
+  "e": "HDD — magnit plastinalarda fayl saqlaydi."
+ },
+ {
+  "id": 10212,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: harakatlanuvchi qismsiz fayl saqlaydi?",
+  "options": [
+   "USB fleshka",
+   "Zaxira nusxa",
+   "HDD",
+   "SSD"
+  ],
+  "answer": 3,
+  "e": "SSD — harakatlanuvchi qismsiz fayl saqlaydi."
+ },
+ {
+  "id": 10213,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ko‘chma elektron xotira?",
+  "options": [
+   "Magnit lenta",
+   "USB fleshka",
+   "Xotira kartasi",
+   "SSD"
+  ],
+  "answer": 1,
+  "e": "USB fleshka — ko‘chma elektron xotira."
+ },
+ {
+  "id": 10214,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: optik disk turi?",
+  "options": [
+   "Zaxira nusxa",
+   "Xotira kartasi",
+   "Disk sig‘imi",
+   "CD"
+  ],
+  "answer": 3,
+  "e": "CD — optik disk turi."
+ },
+ {
+  "id": 10215,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: CDdan kattaroq sig‘imli odatiy optik disk?",
+  "options": [
+   "USB fleshka",
+   "DVD",
+   "Magnit lenta",
+   "HDD"
+  ],
+  "answer": 1,
+  "e": "DVD — CDdan kattaroq sig‘imli odatiy optik disk."
+ },
+ {
+  "id": 10216,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: yuqori sig‘imli optik disk turi?",
+  "options": [
+   "Disk sig‘imi",
+   "CD",
+   "Blu-ray",
+   "SSD"
+  ],
+  "answer": 2,
+  "e": "Blu-ray — yuqori sig‘imli optik disk turi."
+ },
+ {
+  "id": 10217,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kichik ko‘chma saqlash vositasi?",
+  "options": [
+   "Blu-ray",
+   "Xotira kartasi",
+   "HDD",
+   "Disk sig‘imi"
+  ],
+  "answer": 1,
+  "e": "Xotira kartasi — kichik ko‘chma saqlash vositasi."
+ },
+ {
+  "id": 10218,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ketma-ket saqlash vositasi?",
+  "options": [
+   "Xotira kartasi",
+   "DVD",
+   "Magnit lenta",
+   "HDD"
+  ],
+  "answer": 2,
+  "e": "Magnit lenta — ketma-ket saqlash vositasi."
+ },
+ {
+  "id": 10219,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ma’lumotning qo‘shimcha nusxasi?",
+  "options": [
+   "DVD",
+   "USB fleshka",
+   "Zaxira nusxa",
+   "Disk sig‘imi"
+  ],
+  "answer": 2,
+  "e": "Zaxira nusxa — ma’lumotning qo‘shimcha nusxasi."
+ },
+ {
+  "id": 10220,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: diskka sig‘adigan ma’lumot miqdori?",
+  "options": [
+   "HDD",
+   "Disk sig‘imi",
+   "Xotira kartasi",
+   "USB fleshka"
+  ],
+  "answer": 1,
+  "e": "Disk sig‘imi — diskka sig‘adigan ma’lumot miqdori."
+ },
+ {
+  "id": 10221,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: dasturlarga virtual manzil maydonini beradi?",
+  "options": [
+   "Virtual xotira",
+   "Virtual manzil",
+   "Sahifa jadvali",
+   "TLB"
+  ],
+  "answer": 0,
+  "e": "Virtual xotira — dasturlarga virtual manzil maydonini beradi."
+ },
+ {
+  "id": 10222,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: virtual xotiraning belgilangan o‘lchamli bo‘lagi?",
+  "options": [
+   "Fizik manzil",
+   "Sahifa",
+   "Fizik kadr",
+   "Sahifa xatosi"
+  ],
+  "answer": 1,
+  "e": "Sahifa — virtual xotiraning belgilangan o‘lchamli bo‘lagi."
+ },
+ {
+  "id": 10223,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: virtual sahifani fizik kadrga moslaydi?",
+  "options": [
+   "Virtual xotira",
+   "Sahifa",
+   "Fizik manzil",
+   "Sahifa jadvali"
+  ],
+  "answer": 3,
+  "e": "Sahifa jadvali — virtual sahifani fizik kadrga moslaydi."
+ },
+ {
+  "id": 10224,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: RAMdagi haqiqiy joy manzili?",
+  "options": [
+   "Fizik manzil",
+   "TLB",
+   "Swap",
+   "Sahifa xatosi"
+  ],
+  "answer": 0,
+  "e": "Fizik manzil — RAMdagi haqiqiy joy manzili."
+ },
+ {
+  "id": 10225,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: dastur foydalanadigan manzil?",
+  "options": [
+   "Sahifa",
+   "Swap",
+   "MMU",
+   "Virtual manzil"
+  ],
+  "answer": 3,
+  "e": "Virtual manzil — dastur foydalanadigan manzil."
+ },
+ {
+  "id": 10226,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: diskdagi vaqtinchalik xotira maydoni?",
+  "options": [
+   "Swap",
+   "Sahifa",
+   "Virtual manzil",
+   "Sahifa xatosi"
+  ],
+  "answer": 0,
+  "e": "Swap — diskdagi vaqtinchalik xotira maydoni."
+ },
+ {
+  "id": 10227,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kerakli sahifa RAMda mavjud bo‘lmaganda yuz beradigan hodisa?",
+  "options": [
+   "Virtual xotira",
+   "Fizik manzil",
+   "TLB",
+   "Sahifa xatosi"
+  ],
+  "answer": 3,
+  "e": "Sahifa xatosi — kerakli sahifa RAMda mavjud bo‘lmaganda yuz beradigan hodisa."
+ },
+ {
+  "id": 10228,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: manzillarni apparat darajasida tarjima qiladi?",
+  "options": [
+   "MMU",
+   "Fizik manzil",
+   "Sahifa xatosi",
+   "Virtual manzil"
+  ],
+  "answer": 0,
+  "e": "MMU — manzillarni apparat darajasida tarjima qiladi."
+ },
+ {
+  "id": 10229,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: manzil tarjimalarini keshlaydi?",
+  "options": [
+   "TLB",
+   "Swap",
+   "Sahifa",
+   "Virtual xotira"
+  ],
+  "answer": 0,
+  "e": "TLB — manzil tarjimalarini keshlaydi."
+ },
+ {
+  "id": 10230,
+  "topic": "Virtual xotira",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: RAMning sahifaga mos o‘lchamli bo‘lagi?",
+  "options": [
+   "Fizik kadr",
+   "Fizik manzil",
+   "TLB",
+   "Sahifa jadvali"
+  ],
+  "answer": 0,
+  "e": "Fizik kadr — RAMning sahifaga mos o‘lchamli bo‘lagi."
+ },
+ {
+  "id": 10231,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: arifmetik va mantiqiy amallarni bajaradi?",
+  "options": [
+   "Dekoder",
+   "Holat registri",
+   "Dastur hisoblagichi",
+   "ALU"
+  ],
+  "answer": 3,
+  "e": "ALU — arifmetik va mantiqiy amallarni bajaradi."
+ },
+ {
+  "id": 10232,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruqlar bajarilishini boshqaradi?",
+  "options": [
+   "Boshqaruv qurilmasi",
+   "Holat registri",
+   "Dekoder",
+   "Dastur hisoblagichi"
+  ],
+  "answer": 0,
+  "e": "Boshqaruv qurilmasi — buyruqlar bajarilishini boshqaradi."
+ },
+ {
+  "id": 10233,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: keyingi buyruq manzilini saqlaydi?",
+  "options": [
+   "Issiqlik radiatori",
+   "Buyruq registri",
+   "Dekoder",
+   "Dastur hisoblagichi"
+  ],
+  "answer": 3,
+  "e": "Dastur hisoblagichi — keyingi buyruq manzilini saqlaydi."
+ },
+ {
+  "id": 10234,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: joriy buyruqni saqlaydi?",
+  "options": [
+   "Buyruq registri",
+   "FPU",
+   "Dastur hisoblagichi",
+   "Dekoder"
+  ],
+  "answer": 0,
+  "e": "Buyruq registri — joriy buyruqni saqlaydi."
+ },
+ {
+  "id": 10235,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: vaqt signallarini hosil qiladi?",
+  "options": [
+   "Dekoder",
+   "Boshqaruv qurilmasi",
+   "Holat registri",
+   "Takt generatori"
+  ],
+  "answer": 3,
+  "e": "Takt generatori — vaqt signallarini hosil qiladi."
+ },
+ {
+  "id": 10236,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruqlarni bajaruvchi hisoblash birligi?",
+  "options": [
+   "Yadro",
+   "Dekoder",
+   "Buyruq registri",
+   "Boshqaruv qurilmasi"
+  ],
+  "answer": 0,
+  "e": "Yadro — buyruqlarni bajaruvchi hisoblash birligi."
+ },
+ {
+  "id": 10237,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: suzuvchi nuqtali sonlar bilan hisoblaydi?",
+  "options": [
+   "Dekoder",
+   "Yadro",
+   "FPU",
+   "Buyruq registri"
+  ],
+  "answer": 2,
+  "e": "FPU — suzuvchi nuqtali sonlar bilan hisoblaydi."
+ },
+ {
+  "id": 10238,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruq kodini talqin qiladi?",
+  "options": [
+   "FPU",
+   "Dekoder",
+   "Issiqlik radiatori",
+   "Buyruq registri"
+  ],
+  "answer": 1,
+  "e": "Dekoder — buyruq kodini talqin qiladi."
+ },
+ {
+  "id": 10239,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: amal natijasining belgilarini saqlaydi?",
+  "options": [
+   "Buyruq registri",
+   "Dekoder",
+   "Holat registri",
+   "Boshqaruv qurilmasi"
+  ],
+  "answer": 2,
+  "e": "Holat registri — amal natijasining belgilarini saqlaydi."
+ },
+ {
+  "id": 10240,
+  "topic": "Protsessor tuzilishi",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: issiqlikni tarqatadi?",
+  "options": [
+   "Issiqlik radiatori",
+   "Boshqaruv qurilmasi",
+   "Dastur hisoblagichi",
+   "Dekoder"
+  ],
+  "answer": 0,
+  "e": "Issiqlik radiatori — issiqlikni tarqatadi."
+ },
+ {
+  "id": 10241,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qo‘shish buyrug‘i?",
+  "options": [
+   "NOT",
+   "JMP",
+   "ADD",
+   "MUL"
+  ],
+  "answer": 2,
+  "e": "ADD — qo‘shish buyrug‘i."
+ },
+ {
+  "id": 10242,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ayirish buyrug‘i?",
+  "options": [
+   "OR",
+   "SUB",
+   "AND",
+   "CMP"
+  ],
+  "answer": 1,
+  "e": "SUB — ayirish buyrug‘i."
+ },
+ {
+  "id": 10243,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ko‘paytirish buyrug‘i?",
+  "options": [
+   "SUB",
+   "MUL",
+   "JMP",
+   "DIV"
+  ],
+  "answer": 1,
+  "e": "MUL — ko‘paytirish buyrug‘i."
+ },
+ {
+  "id": 10244,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: bo‘lish buyrug‘i?",
+  "options": [
+   "ADD",
+   "AND",
+   "DIV",
+   "JMP"
+  ],
+  "answer": 2,
+  "e": "DIV — bo‘lish buyrug‘i."
+ },
+ {
+  "id": 10245,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qiymatni ko‘chirish buyrug‘i?",
+  "options": [
+   "AND",
+   "DIV",
+   "NOT",
+   "MOV"
+  ],
+  "answer": 3,
+  "e": "MOV — qiymatni ko‘chirish buyrug‘i."
+ },
+ {
+  "id": 10246,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qiymatlarni taqqoslash buyrug‘i?",
+  "options": [
+   "OR",
+   "MOV",
+   "CMP",
+   "JMP"
+  ],
+  "answer": 2,
+  "e": "CMP — qiymatlarni taqqoslash buyrug‘i."
+ },
+ {
+  "id": 10247,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: shartsiz o‘tish buyrug‘i?",
+  "options": [
+   "SUB",
+   "OR",
+   "CMP",
+   "JMP"
+  ],
+  "answer": 3,
+  "e": "JMP — shartsiz o‘tish buyrug‘i."
+ },
+ {
+  "id": 10248,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: mantiqiy VA amali?",
+  "options": [
+   "DIV",
+   "AND",
+   "ADD",
+   "CMP"
+  ],
+  "answer": 1,
+  "e": "AND — mantiqiy VA amali."
+ },
+ {
+  "id": 10249,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: mantiqiy YOKI amali?",
+  "options": [
+   "OR",
+   "NOT",
+   "CMP",
+   "MUL"
+  ],
+  "answer": 0,
+  "e": "OR — mantiqiy YOKI amali."
+ },
+ {
+  "id": 10250,
+  "topic": "Mashina buyruqlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: bitni teskarilash amali?",
+  "options": [
+   "OR",
+   "ADD",
+   "NOT",
+   "CMP"
+  ],
+  "answer": 2,
+  "e": "NOT — bitni teskarilash amali."
+ },
+ {
+  "id": 10251,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruq bajaradigan amalni bildiradi?",
+  "options": [
+   "Manzil maydoni",
+   "Amal kodi",
+   "Indeksli manzillash",
+   "Bilvosita manzillash"
+  ],
+  "answer": 1,
+  "e": "Amal kodi — buyruq bajaradigan amalni bildiradi."
+ },
+ {
+  "id": 10252,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: amal bajariladigan qiymat?",
+  "options": [
+   "Registrli manzillash",
+   "Indeksli manzillash",
+   "Operand",
+   "Manzil maydoni"
+  ],
+  "answer": 2,
+  "e": "Operand — amal bajariladigan qiymat."
+ },
+ {
+  "id": 10253,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qiymat buyruqning o‘zida beriladi?",
+  "options": [
+   "Bilvosita manzillash",
+   "Indeksli manzillash",
+   "Bevosita qiymatli manzillash",
+   "Nisbiy manzillash"
+  ],
+  "answer": 2,
+  "e": "Bevosita qiymatli manzillash — qiymat buyruqning o‘zida beriladi."
+ },
+ {
+  "id": 10254,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: operand registrda joylashadi?",
+  "options": [
+   "Amal kodi",
+   "Registrli manzillash",
+   "Nisbiy manzillash",
+   "Indeksli manzillash"
+  ],
+  "answer": 1,
+  "e": "Registrli manzillash — operand registrda joylashadi."
+ },
+ {
+  "id": 10255,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: xotira manzili buyruqda beriladi?",
+  "options": [
+   "Registrli manzillash",
+   "Indeksli manzillash",
+   "To‘g‘ri manzillash",
+   "Nisbiy manzillash"
+  ],
+  "answer": 2,
+  "e": "To‘g‘ri manzillash — xotira manzili buyruqda beriladi."
+ },
+ {
+  "id": 10256,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: operand manzili boshqa joydan olinadi?",
+  "options": [
+   "Bevosita qiymatli manzillash",
+   "Amal kodi",
+   "Bilvosita manzillash",
+   "Manzil maydoni"
+  ],
+  "answer": 2,
+  "e": "Bilvosita manzillash — operand manzili boshqa joydan olinadi."
+ },
+ {
+  "id": 10257,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: manzil indeks yordamida hisoblanadi?",
+  "options": [
+   "Bilvosita manzillash",
+   "Bevosita qiymatli manzillash",
+   "Indeksli manzillash",
+   "To‘g‘ri manzillash"
+  ],
+  "answer": 2,
+  "e": "Indeksli manzillash — manzil indeks yordamida hisoblanadi."
+ },
+ {
+  "id": 10258,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: manzil joriy buyruq manziliga nisbatan hisoblanadi?",
+  "options": [
+   "Manzil maydoni",
+   "Bevosita qiymatli manzillash",
+   "Nisbiy manzillash",
+   "Bilvosita manzillash"
+  ],
+  "answer": 2,
+  "e": "Nisbiy manzillash — manzil joriy buyruq manziliga nisbatan hisoblanadi."
+ },
+ {
+  "id": 10259,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruq egallaydigan bitlar soni?",
+  "options": [
+   "Buyruq uzunligi",
+   "Bilvosita manzillash",
+   "Nisbiy manzillash",
+   "Registrli manzillash"
+  ],
+  "answer": 0,
+  "e": "Buyruq uzunligi — buyruq egallaydigan bitlar soni."
+ },
+ {
+  "id": 10260,
+  "topic": "Buyruq formati va manzillash",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruqning manzilni ifodalovchi qismi?",
+  "options": [
+   "Buyruq uzunligi",
+   "Registrli manzillash",
+   "Manzil maydoni",
+   "Bevosita qiymatli manzillash"
+  ],
+  "answer": 2,
+  "e": "Manzil maydoni — buyruqning manzilni ifodalovchi qismi."
+ },
+ {
+  "id": 10261,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: masalani yechish qadamlari ketma-ketligi?",
+  "options": [
+   "Algoritm",
+   "Interpretator",
+   "Sintaksis",
+   "Debagger"
+  ],
+  "answer": 0,
+  "e": "Algoritm — masalani yechish qadamlari ketma-ketligi."
+ },
+ {
+  "id": 10262,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qiymat saqlovchi nomlangan element?",
+  "options": [
+   "Funksiya",
+   "O‘zgaruvchi",
+   "Interpretator",
+   "Sikl"
+  ],
+  "answer": 1,
+  "e": "O‘zgaruvchi — qiymat saqlovchi nomlangan element."
+ },
+ {
+  "id": 10263,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: shartga qarab amal tanlaydi?",
+  "options": [
+   "Sintaksis",
+   "Massiv",
+   "Kompilyator",
+   "Shart operatori"
+  ],
+  "answer": 3,
+  "e": "Shart operatori — shartga qarab amal tanlaydi."
+ },
+ {
+  "id": 10264,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: amallarni takrorlaydi?",
+  "options": [
+   "Sikl",
+   "O‘zgaruvchi",
+   "Interpretator",
+   "Massiv"
+  ],
+  "answer": 0,
+  "e": "Sikl — amallarni takrorlaydi."
+ },
+ {
+  "id": 10265,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: muayyan vazifani bajaruvchi kod bo‘lagi?",
+  "options": [
+   "Debagger",
+   "Shart operatori",
+   "Funksiya",
+   "Interpretator"
+  ],
+  "answer": 2,
+  "e": "Funksiya — muayyan vazifani bajaruvchi kod bo‘lagi."
+ },
+ {
+  "id": 10266,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: elementlar to‘plamini saqlaydi?",
+  "options": [
+   "Kompilyator",
+   "Sintaksis",
+   "Massiv",
+   "Algoritm"
+  ],
+  "answer": 2,
+  "e": "Massiv — elementlar to‘plamini saqlaydi."
+ },
+ {
+  "id": 10267,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: dastur kodini boshqa bajariladigan shaklga tarjima qiladi?",
+  "options": [
+   "Massiv",
+   "Debagger",
+   "Kompilyator",
+   "O‘zgaruvchi"
+  ],
+  "answer": 2,
+  "e": "Kompilyator — dastur kodini boshqa bajariladigan shaklga tarjima qiladi."
+ },
+ {
+  "id": 10268,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: dastur kodini bajarish jarayonida talqin qiladi?",
+  "options": [
+   "Shart operatori",
+   "Sikl",
+   "Algoritm",
+   "Interpretator"
+  ],
+  "answer": 3,
+  "e": "Interpretator — dastur kodini bajarish jarayonida talqin qiladi."
+ },
+ {
+  "id": 10269,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kod yozish qoidalari?",
+  "options": [
+   "Algoritm",
+   "Sintaksis",
+   "Shart operatori",
+   "Debagger"
+  ],
+  "answer": 1,
+  "e": "Sintaksis — kod yozish qoidalari."
+ },
+ {
+  "id": 10270,
+  "topic": "Dasturlash asoslari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: dastur xatolarini izlash vositasi?",
+  "options": [
+   "Interpretator",
+   "Sintaksis",
+   "Funksiya",
+   "Debagger"
+  ],
+  "answer": 3,
+  "e": "Debagger — dastur xatolarini izlash vositasi."
+ },
+ {
+  "id": 10271,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: matn kiritish qurilmasi?",
+  "options": [
+   "Klaviatura",
+   "DMA",
+   "Skaner",
+   "Sensorli ekran"
+  ],
+  "answer": 0,
+  "e": "Klaviatura — matn kiritish qurilmasi."
+ },
+ {
+  "id": 10272,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: tasvir chiqarish qurilmasi?",
+  "options": [
+   "Mikrofon",
+   "Port",
+   "Monitor",
+   "Sensorli ekran"
+  ],
+  "answer": 2,
+  "e": "Monitor — tasvir chiqarish qurilmasi."
+ },
+ {
+  "id": 10273,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ovoz kiritish qurilmasi?",
+  "options": [
+   "Skaner",
+   "DMA",
+   "Mikrofon",
+   "Uzilish"
+  ],
+  "answer": 2,
+  "e": "Mikrofon — ovoz kiritish qurilmasi."
+ },
+ {
+  "id": 10274,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qog‘ozga chiqarish qurilmasi?",
+  "options": [
+   "Uzilish",
+   "Printer",
+   "Klaviatura",
+   "Bufer"
+  ],
+  "answer": 1,
+  "e": "Printer — qog‘ozga chiqarish qurilmasi."
+ },
+ {
+  "id": 10275,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qog‘oz hujjatni raqamlashtiradi?",
+  "options": [
+   "Klaviatura",
+   "Sensorli ekran",
+   "Skaner",
+   "DMA"
+  ],
+  "answer": 2,
+  "e": "Skaner — qog‘oz hujjatni raqamlashtiradi."
+ },
+ {
+  "id": 10276,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: kiritish va chiqarish vazifasini bajaradi?",
+  "options": [
+   "Mikrofon",
+   "Skaner",
+   "Sensorli ekran",
+   "Monitor"
+  ],
+  "answer": 2,
+  "e": "Sensorli ekran — kiritish va chiqarish vazifasini bajaradi."
+ },
+ {
+  "id": 10277,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: protsessorga hodisa haqida signal beradi?",
+  "options": [
+   "Uzilish",
+   "Bufer",
+   "DMA",
+   "Klaviatura"
+  ],
+  "answer": 0,
+  "e": "Uzilish — protsessorga hodisa haqida signal beradi."
+ },
+ {
+  "id": 10278,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: ma’lumotni protsessorning doimiy ishtirokisiz uzatadi?",
+  "options": [
+   "Sensorli ekran",
+   "Uzilish",
+   "Klaviatura",
+   "DMA"
+  ],
+  "answer": 3,
+  "e": "DMA — ma’lumotni protsessorning doimiy ishtirokisiz uzatadi."
+ },
+ {
+  "id": 10279,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: uzatilayotgan ma’lumotni vaqtincha saqlaydi?",
+  "options": [
+   "Port",
+   "Sensorli ekran",
+   "Monitor",
+   "Bufer"
+  ],
+  "answer": 3,
+  "e": "Bufer — uzatilayotgan ma’lumotni vaqtincha saqlaydi."
+ },
+ {
+  "id": 10280,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: qurilma ulanish nuqtasi?",
+  "options": [
+   "Mikrofon",
+   "Port",
+   "DMA",
+   "Sensorli ekran"
+  ],
+  "answer": 1,
+  "e": "Port — qurilma ulanish nuqtasi."
+ },
+ {
+  "id": 10281,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: bir soniyadagi taktlar soni?",
+  "options": [
+   "Bajarilish vaqti",
+   "CPI",
+   "Chastota",
+   "Kechikish"
+  ],
+  "answer": 2,
+  "e": "Chastota — bir soniyadagi taktlar soni."
+ },
+ {
+  "id": 10282,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: chastota o‘lchov birligi?",
+  "options": [
+   "Chastota",
+   "Tezlashuv",
+   "Gers",
+   "IPC"
+  ],
+  "answer": 2,
+  "e": "Gers — chastota o‘lchov birligi."
+ },
+ {
+  "id": 10283,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: dastur ishlashi uchun ketgan vaqt?",
+  "options": [
+   "Tezlashuv",
+   "Bajarilish vaqti",
+   "O‘tkazuvchanlik",
+   "Benchmark"
+  ],
+  "answer": 1,
+  "e": "Bajarilish vaqti — dastur ishlashi uchun ketgan vaqt."
+ },
+ {
+  "id": 10284,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: bir buyruqqa o‘rtacha taktlar soni?",
+  "options": [
+   "Bajarilish vaqti",
+   "IPC",
+   "O‘tkazuvchanlik",
+   "CPI"
+  ],
+  "answer": 3,
+  "e": "CPI — bir buyruqqa o‘rtacha taktlar soni."
+ },
+ {
+  "id": 10285,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: bir taktda o‘rtacha bajarilgan buyruqlar soni?",
+  "options": [
+   "IPC",
+   "Tezlashuv",
+   "O‘tkazuvchanlik",
+   "Gers"
+  ],
+  "answer": 0,
+  "e": "IPC — bir taktda o‘rtacha bajarilgan buyruqlar soni."
+ },
+ {
+  "id": 10286,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: vaqt birligida uzatilgan ma’lumot miqdori?",
+  "options": [
+   "O‘tkazuvchanlik",
+   "Tezlashuv",
+   "Bajarilish vaqti",
+   "Benchmark"
+  ],
+  "answer": 0,
+  "e": "O‘tkazuvchanlik — vaqt birligida uzatilgan ma’lumot miqdori."
+ },
+ {
+  "id": 10287,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: javob olishgacha ketgan vaqt?",
+  "options": [
+   "Tezlashuv",
+   "O‘tkazuvchanlik",
+   "IPC",
+   "Kechikish"
+  ],
+  "answer": 3,
+  "e": "Kechikish — javob olishgacha ketgan vaqt."
+ },
+ {
+  "id": 10288,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: eski vaqtning yangi vaqtga nisbati?",
+  "options": [
+   "Tezlashuv",
+   "IPC",
+   "Kechikish",
+   "Gers"
+  ],
+  "answer": 0,
+  "e": "Tezlashuv — eski vaqtning yangi vaqtga nisbati."
+ },
+ {
+  "id": 10289,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: samaradorlikni sinash dasturi yoki testi?",
+  "options": [
+   "Benchmark",
+   "O‘tkazuvchanlik",
+   "Chastota",
+   "Gers"
+  ],
+  "answer": 0,
+  "e": "Benchmark — samaradorlikni sinash dasturi yoki testi."
+ },
+ {
+  "id": 10290,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: quvvat o‘lchov birligi?",
+  "options": [
+   "Tezlashuv",
+   "IPC",
+   "Vatt",
+   "Benchmark"
+  ],
+  "answer": 2,
+  "e": "Vatt — quvvat o‘lchov birligi."
+ },
+ {
+  "id": 10291,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruq bosqichlarini ustma-ust bajarish usuli?",
+  "options": [
+   "Konveyer",
+   "Boshqaruv xatari",
+   "Buyruqni olish",
+   "Konveyer to‘xtashi"
+  ],
+  "answer": 0,
+  "e": "Konveyer — buyruq bosqichlarini ustma-ust bajarish usuli."
+ },
+ {
+  "id": 10292,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruqni xotiradan o‘qish bosqichi?",
+  "options": [
+   "Konveyer",
+   "Buyruqni olish",
+   "Ma’lumot xatari",
+   "Konveyer to‘xtashi"
+  ],
+  "answer": 1,
+  "e": "Buyruqni olish — buyruqni xotiradan o‘qish bosqichi."
+ },
+ {
+  "id": 10293,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruq ma’nosini aniqlash bosqichi?",
+  "options": [
+   "Konveyer",
+   "Bajarish",
+   "Dekodlash",
+   "Tuzilmaviy xatar"
+  ],
+  "answer": 2,
+  "e": "Dekodlash — buyruq ma’nosini aniqlash bosqichi."
+ },
+ {
+  "id": 10294,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruq amalini amalga oshirish bosqichi?",
+  "options": [
+   "Bajarish",
+   "Tuzilmaviy xatar",
+   "Buyruqni olish",
+   "Natijani yozish"
+  ],
+  "answer": 0,
+  "e": "Bajarish — buyruq amalini amalga oshirish bosqichi."
+ },
+ {
+  "id": 10295,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: hisoblash natijasini registrga saqlash bosqichi?",
+  "options": [
+   "Natijani yozish",
+   "Dekodlash",
+   "Konveyer",
+   "Boshqaruv xatari"
+  ],
+  "answer": 0,
+  "e": "Natijani yozish — hisoblash natijasini registrga saqlash bosqichi."
+ },
+ {
+  "id": 10296,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: buyruq oldingi natijaga bog‘liq bo‘lganda yuz beradi?",
+  "options": [
+   "Ma’lumot xatari",
+   "Natijani yozish",
+   "Buyruqni olish",
+   "Konveyer to‘xtashi"
+  ],
+  "answer": 0,
+  "e": "Ma’lumot xatari — buyruq oldingi natijaga bog‘liq bo‘lganda yuz beradi."
+ },
+ {
+  "id": 10297,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: o‘tish yo‘nalishi noma’lum bo‘lganda yuz beradi?",
+  "options": [
+   "Tuzilmaviy xatar",
+   "Konveyer to‘xtashi",
+   "Boshqaruv xatari",
+   "Ma’lumot xatari"
+  ],
+  "answer": 2,
+  "e": "Boshqaruv xatari — o‘tish yo‘nalishi noma’lum bo‘lganda yuz beradi."
+ },
+ {
+  "id": 10298,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: bir resursga bir vaqtda talab bo‘lganda yuz beradi?",
+  "options": [
+   "Konveyer",
+   "Tuzilmaviy xatar",
+   "Dekodlash",
+   "Bajarish"
+  ],
+  "answer": 1,
+  "e": "Tuzilmaviy xatar — bir resursga bir vaqtda talab bo‘lganda yuz beradi."
+ },
+ {
+  "id": 10299,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: bosqichning vaqtincha kutishi?",
+  "options": [
+   "Natijani uzatish",
+   "Natijani yozish",
+   "Konveyer to‘xtashi",
+   "Ma’lumot xatari"
+  ],
+  "answer": 2,
+  "e": "Konveyer to‘xtashi — bosqichning vaqtincha kutishi."
+ },
+ {
+  "id": 10300,
+  "topic": "Buyruqlar konveyeri",
+  "level": 2,
+  "q": "Quyidagi ta’rif qaysi tushunchaga mos: natijani bevosita keyingi bosqichga berish usuli?",
+  "options": [
+   "Bajarish",
+   "Konveyer",
+   "Natijani uzatish",
+   "Tuzilmaviy xatar"
+  ],
+  "answer": 2,
+  "e": "Natijani uzatish — natijani bevosita keyingi bosqichga berish usuli."
+ },
+ {
+  "id": 10301,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ikki sonni qo‘shish?",
+  "options": [
+   "Protsessor",
+   "Klaviatura",
+   "RAM",
+   "Karnay"
+  ],
+  "answer": 0,
+  "e": "«ikki sonni qo‘shish» — bu Protsessor: hisoblashlarni bajaradi."
+ },
+ {
+  "id": 10302,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ochiq dastur ma’lumotlarini saqlash?",
+  "options": [
+   "Klaviatura",
+   "RAM",
+   "Printer",
+   "Monitor"
+  ],
+  "answer": 1,
+  "e": "«ochiq dastur ma’lumotlarini saqlash» — bu RAM: ishlayotgan dastur ma’lumotlarini vaqtincha saqlaydi."
+ },
+ {
+  "id": 10303,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: matnni ekranda ko‘rish?",
+  "options": [
+   "Protsessor",
+   "Sichqoncha",
+   "Monitor",
+   "SSD"
+  ],
+  "answer": 2,
+  "e": "«matnni ekranda ko‘rish» — bu Monitor: tasvirni ekranda ko‘rsatadi."
+ },
+ {
+  "id": 10304,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ismni yozish?",
+  "options": [
+   "Monitor",
+   "Klaviatura",
+   "Karnay",
+   "Protsessor"
+  ],
+  "answer": 1,
+  "e": "«ismni yozish» — bu Klaviatura: matn kiritadi."
+ },
+ {
+  "id": 10305,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: belgini bosib tanlash?",
+  "options": [
+   "Sichqoncha",
+   "RAM",
+   "Skaner",
+   "Monitor"
+  ],
+  "answer": 0,
+  "e": "«belgini bosib tanlash» — bu Sichqoncha: ekrandagi ko‘rsatkichni boshqaradi."
+ },
+ {
+  "id": 10306,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: hujjatni qog‘ozga chiqarish?",
+  "options": [
+   "Skaner",
+   "Printer",
+   "Mikrofon",
+   "Karnay"
+  ],
+  "answer": 1,
+  "e": "«hujjatni qog‘ozga chiqarish» — bu Printer: qog‘ozga chop etadi."
+ },
+ {
+  "id": 10307,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: o‘chirilgan kompyuterda faylni saqlab qolish?",
+  "options": [
+   "Karnay",
+   "Printer",
+   "Monitor",
+   "SSD"
+  ],
+  "answer": 3,
+  "e": "«o‘chirilgan kompyuterda faylni saqlab qolish» — bu SSD: fayllarni uzoq muddat saqlaydi."
+ },
+ {
+  "id": 10308,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: nutqni yozib olish?",
+  "options": [
+   "Printer",
+   "RAM",
+   "Mikrofon",
+   "Skaner"
+  ],
+  "answer": 2,
+  "e": "«nutqni yozib olish» — bu Mikrofon: ovozni kiritadi."
+ },
+ {
+  "id": 10309,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: musiqani eshitish?",
+  "options": [
+   "Skaner",
+   "SSD",
+   "Protsessor",
+   "Karnay"
+  ],
+  "answer": 3,
+  "e": "«musiqani eshitish» — bu Karnay: ovozni chiqaradi."
+ },
+ {
+  "id": 10310,
+  "topic": "Kompyuterning asosiy qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: qog‘oz suratni faylga aylantirish?",
+  "options": [
+   "Sichqoncha",
+   "Skaner",
+   "RAM",
+   "Monitor"
+  ],
+  "answer": 1,
+  "e": "«qog‘oz suratni faylga aylantirish» — bu Skaner: qog‘ozdagi tasvirni raqamlashtiradi."
+ },
+ {
+  "id": 10311,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: cho‘t yordamida sanash?",
+  "options": [
+   "Mikroprotsessor",
+   "Shaxsiy kompyuter",
+   "Perfokarta",
+   "Abak"
+  ],
+  "answer": 3,
+  "e": "«cho‘t yordamida sanash» — bu Abak: hisoblash uchun qadimgi sanoq vositasi."
+ },
+ {
+  "id": 10312,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: tishli g‘ildiraklar bilan hisoblash?",
+  "options": [
+   "Superkompyuter",
+   "Mexanik kalkulyator",
+   "Elektron lampa",
+   "Mikroprotsessor"
+  ],
+  "answer": 1,
+  "e": "«tishli g‘ildiraklar bilan hisoblash» — bu Mexanik kalkulyator: mexanik qismlar yordamida hisoblaydi."
+ },
+ {
+  "id": 10313,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: birinchi avlod elektron kompyuterini qurish?",
+  "options": [
+   "Tranzistor",
+   "Mikroprotsessor",
+   "Elektron lampa",
+   "Superkompyuter"
+  ],
+  "answer": 2,
+  "e": "«birinchi avlod elektron kompyuterini qurish» — bu Elektron lampa: birinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10314,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: lampalarni kichik yarimo‘tkazgich bilan almashtirish?",
+  "options": [
+   "Noutbuk",
+   "Abak",
+   "Superkompyuter",
+   "Tranzistor"
+  ],
+  "answer": 3,
+  "e": "«lampalarni kichik yarimo‘tkazgich bilan almashtirish» — bu Tranzistor: ikkinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10315,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ko‘p elektron elementni bitta chipga joylash?",
+  "options": [
+   "Mikroprotsessor",
+   "Shaxsiy kompyuter",
+   "Tranzistor",
+   "Integral sxema"
+  ],
+  "answer": 3,
+  "e": "«ko‘p elektron elementni bitta chipga joylash» — bu Integral sxema: uchinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10316,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: protsessorni bitta chipda yaratish?",
+  "options": [
+   "Mikroprotsessor",
+   "Noutbuk",
+   "Integral sxema",
+   "Mexanik kalkulyator"
+  ],
+  "answer": 0,
+  "e": "«protsessorni bitta chipda yaratish» — bu Mikroprotsessor: to‘rtinchi avlod kompyuterlarining asosiy elementi."
+ },
+ {
+  "id": 10317,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: eski kompyuterga teshikli karta bilan ma’lumot kiritish?",
+  "options": [
+   "Perfokarta",
+   "Abak",
+   "Mexanik kalkulyator",
+   "Superkompyuter"
+  ],
+  "answer": 0,
+  "e": "«eski kompyuterga teshikli karta bilan ma’lumot kiritish» — bu Perfokarta: teshiklar orqali axborot ifodalaydi."
+ },
+ {
+  "id": 10318,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: uyda hujjat tayyorlash?",
+  "options": [
+   "Shaxsiy kompyuter",
+   "Tranzistor",
+   "Elektron lampa",
+   "Noutbuk"
+  ],
+  "answer": 0,
+  "e": "«uyda hujjat tayyorlash» — bu Shaxsiy kompyuter: bir kishining kundalik ishlari uchun mo‘ljallangan."
+ },
+ {
+  "id": 10319,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: safarda kompyuterdan foydalanish?",
+  "options": [
+   "Mikroprotsessor",
+   "Noutbuk",
+   "Mexanik kalkulyator",
+   "Perfokarta"
+  ],
+  "answer": 1,
+  "e": "«safarda kompyuterdan foydalanish» — bu Noutbuk: ko‘chma kompyuter hisoblanadi."
+ },
+ {
+  "id": 10320,
+  "topic": "Hisoblash texnikasi tarixi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: murakkab ilmiy modellashtirish?",
+  "options": [
+   "Shaxsiy kompyuter",
+   "Tranzistor",
+   "Mikroprotsessor",
+   "Superkompyuter"
+  ],
+  "answer": 3,
+  "e": "«murakkab ilmiy modellashtirish» — bu Superkompyuter: juda katta hisoblashlarni bajaradi."
+ },
+ {
+  "id": 10321,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: protsessor va RAMni bitta plataga ulash?",
+  "options": [
+   "Quvvat bloki",
+   "Sovutgich",
+   "Operatsion tizim",
+   "Ona plata"
+  ],
+  "answer": 3,
+  "e": "«protsessor va RAMni bitta plataga ulash» — bu Ona plata: kompyuter qismlarini birlashtiradi."
+ },
+ {
+  "id": 10322,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: tarmoq tokini kompyuter qismlariga moslashtirish?",
+  "options": [
+   "Quvvat bloki",
+   "Operatsion tizim",
+   "Drayver",
+   "Veb-kamera"
+  ],
+  "answer": 0,
+  "e": "«tarmoq tokini kompyuter qismlariga moslashtirish» — bu Quvvat bloki: qismlarni elektr energiyasi bilan ta’minlaydi."
+ },
+ {
+  "id": 10323,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: uch o‘lchamli tasvirni hisoblash?",
+  "options": [
+   "Videokarta",
+   "Sovutgich",
+   "Operatsion tizim",
+   "Drayver"
+  ],
+  "answer": 0,
+  "e": "«uch o‘lchamli tasvirni hisoblash» — bu Videokarta: grafik ma’lumotlarni qayta ishlaydi."
+ },
+ {
+  "id": 10324,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: protsessor haroratini pasaytirish?",
+  "options": [
+   "Sovutgich",
+   "UPS",
+   "Ona plata",
+   "Drayver"
+  ],
+  "answer": 0,
+  "e": "«protsessor haroratini pasaytirish» — bu Sovutgich: qizigan qismlarni sovitadi."
+ },
+ {
+  "id": 10325,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: dasturlar va qurilmalar ishini tashkil qilish?",
+  "options": [
+   "Sovutgich",
+   "Korpus",
+   "Operatsion tizim",
+   "Drayver"
+  ],
+  "answer": 2,
+  "e": "«dasturlar va qurilmalar ishini tashkil qilish» — bu Operatsion tizim: kompyuter resurslarini boshqaradi."
+ },
+ {
+  "id": 10326,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: platani tashqi zarbadan asrash?",
+  "options": [
+   "UPS",
+   "Korpus",
+   "Operatsion tizim",
+   "Drayver"
+  ],
+  "answer": 1,
+  "e": "«platani tashqi zarbadan asrash» — bu Korpus: ichki qismlarni himoya qiladi."
+ },
+ {
+  "id": 10327,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: mahalliy tarmoqqa ulanish?",
+  "options": [
+   "Tarmoq kartasi",
+   "Quvvat bloki",
+   "Drayver",
+   "Veb-kamera"
+  ],
+  "answer": 0,
+  "e": "«mahalliy tarmoqqa ulanish» — bu Tarmoq kartasi: kompyuterni tarmoqqa ulaydi."
+ },
+ {
+  "id": 10328,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: videoaloqada yuz tasvirini uzatish?",
+  "options": [
+   "Tarmoq kartasi",
+   "Korpus",
+   "Veb-kamera",
+   "Ona plata"
+  ],
+  "answer": 2,
+  "e": "«videoaloqada yuz tasvirini uzatish» — bu Veb-kamera: video tasvirni kiritadi."
+ },
+ {
+  "id": 10329,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: elektr uzilganda ishni saqlab qolish?",
+  "options": [
+   "UPS",
+   "Korpus",
+   "Operatsion tizim",
+   "Ona plata"
+  ],
+  "answer": 0,
+  "e": "«elektr uzilganda ishni saqlab qolish» — bu UPS: tok uzilganda vaqtincha quvvat beradi."
+ },
+ {
+  "id": 10330,
+  "topic": "Kompyuterning tarkibiy qismlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: yangi printer bilan operatsion tizim aloqasini sozlash?",
+  "options": [
+   "UPS",
+   "Operatsion tizim",
+   "Tarmoq kartasi",
+   "Drayver"
+  ],
+  "answer": 3,
+  "e": "«yangi printer bilan operatsion tizim aloqasini sozlash» — bu Drayver: tizimning qurilma bilan ishlashini ta’minlaydi."
+ },
+ {
+  "id": 10331,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: protsessordan xotiraga qiymat yuborish?",
+  "options": [
+   "Ma’lumotlar shinasi",
+   "Bluetooth",
+   "PCI Express",
+   "Wi-Fi"
+  ],
+  "answer": 0,
+  "e": "«protsessordan xotiraga qiymat yuborish» — bu Ma’lumotlar shinasi: ma’lumotlarni uzatadi."
+ },
+ {
+  "id": 10332,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: kerakli xotira katagini tanlash?",
+  "options": [
+   "USB",
+   "Manzil shinasi",
+   "HDMI",
+   "Ethernet"
+  ],
+  "answer": 1,
+  "e": "«kerakli xotira katagini tanlash» — bu Manzil shinasi: xotira manzilini uzatadi."
+ },
+ {
+  "id": 10333,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: xotiraga yozish signalini yuborish?",
+  "options": [
+   "Boshqaruv shinasi",
+   "Manzil shinasi",
+   "Ma’lumotlar shinasi",
+   "PCI Express"
+  ],
+  "answer": 0,
+  "e": "«xotiraga yozish signalini yuborish» — bu Boshqaruv shinasi: boshqaruv signallarini uzatadi."
+ },
+ {
+  "id": 10334,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: fleshka ulash?",
+  "options": [
+   "SATA",
+   "Boshqaruv shinasi",
+   "USB",
+   "PCI Express"
+  ],
+  "answer": 2,
+  "e": "«fleshka ulash» — bu USB: tashqi qurilmalarni ulash interfeysi."
+ },
+ {
+  "id": 10335,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: kompyuterni televizorga ulash?",
+  "options": [
+   "HDMI",
+   "Ethernet",
+   "Wi-Fi",
+   "PCI Express"
+  ],
+  "answer": 0,
+  "e": "«kompyuterni televizorga ulash» — bu HDMI: raqamli tasvir va ovozni uzatadi."
+ },
+ {
+  "id": 10336,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: tarmoq kabeli orqali aloqa qilish?",
+  "options": [
+   "SATA",
+   "Ethernet",
+   "Boshqaruv shinasi",
+   "Ma’lumotlar shinasi"
+  ],
+  "answer": 1,
+  "e": "«tarmoq kabeli orqali aloqa qilish» — bu Ethernet: simli tarmoq aloqasini ta’minlaydi."
+ },
+ {
+  "id": 10337,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: routersiz kabel ishlatmay tarmoqqa ulanish?",
+  "options": [
+   "PCI Express",
+   "Bluetooth",
+   "HDMI",
+   "Wi-Fi"
+  ],
+  "answer": 3,
+  "e": "«routersiz kabel ishlatmay tarmoqqa ulanish» — bu Wi-Fi: simsiz tarmoq aloqasini ta’minlaydi."
+ },
+ {
+  "id": 10338,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: simsiz sichqonchani ulash?",
+  "options": [
+   "Ethernet",
+   "HDMI",
+   "USB",
+   "Bluetooth"
+  ],
+  "answer": 3,
+  "e": "«simsiz sichqonchani ulash» — bu Bluetooth: yaqin masofada simsiz aloqa qiladi."
+ },
+ {
+  "id": 10339,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: SATA qattiq diskini plataga ulash?",
+  "options": [
+   "Manzil shinasi",
+   "Wi-Fi",
+   "SATA",
+   "Boshqaruv shinasi"
+  ],
+  "answer": 2,
+  "e": "«SATA qattiq diskini plataga ulash» — bu SATA: disklarni ulash interfeysi."
+ },
+ {
+  "id": 10340,
+  "topic": "Shinalar va interfeyslar",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ichki videokartani ulash?",
+  "options": [
+   "SATA",
+   "PCI Express",
+   "USB",
+   "Ma’lumotlar shinasi"
+  ],
+  "answer": 1,
+  "e": "«ichki videokartani ulash» — bu PCI Express: kengaytirish kartalarini ulash interfeysi."
+ },
+ {
+  "id": 10341,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bitta 0 yoki 1 ni ifodalash?",
+  "options": [
+   "Kilobayt",
+   "Bit",
+   "Registr",
+   "Megabayt"
+  ],
+  "answer": 1,
+  "e": "«bitta 0 yoki 1 ni ifodalash» — bu Bit: axborotning eng kichik ikkilik birligi."
+ },
+ {
+  "id": 10342,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: 8 bitni bitta birlik sifatida hisoblash?",
+  "options": [
+   "Bayt",
+   "ROM",
+   "DRAM",
+   "Registr"
+  ],
+  "answer": 0,
+  "e": "«8 bitni bitta birlik sifatida hisoblash» — bu Bayt: 8 bitdan iborat birlik."
+ },
+ {
+  "id": 10343,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ishlayotgan dastur qiymatlarini saqlash?",
+  "options": [
+   "RAM",
+   "Kilobayt",
+   "ROM",
+   "Gigabayt"
+  ],
+  "answer": 0,
+  "e": "«ishlayotgan dastur qiymatlarini saqlash» — bu RAM: vaqtinchalik tezkor xotira."
+ },
+ {
+  "id": 10344,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: odatda o‘zgarmaydigan boshlang‘ich kodni saqlash?",
+  "options": [
+   "ROM",
+   "Gigabayt",
+   "Megabayt",
+   "SRAM"
+  ],
+  "answer": 0,
+  "e": "«odatda o‘zgarmaydigan boshlang‘ich kodni saqlash» — bu ROM: doimiy xotira turi."
+ },
+ {
+  "id": 10345,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: joriy hisoblash operandini saqlash?",
+  "options": [
+   "RAM",
+   "ROM",
+   "Registr",
+   "Gigabayt"
+  ],
+  "answer": 2,
+  "e": "«joriy hisoblash operandini saqlash» — bu Registr: protsessor ichidagi kichik tezkor xotira."
+ },
+ {
+  "id": 10346,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: asosiy tezkor xotirani tashkil qilish?",
+  "options": [
+   "DRAM",
+   "ROM",
+   "Registr",
+   "SRAM"
+  ],
+  "answer": 0,
+  "e": "«asosiy tezkor xotirani tashkil qilish» — bu DRAM: davriy yangilanish talab qiladigan xotira."
+ },
+ {
+  "id": 10347,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: odatdagi protsessor keshini qurish?",
+  "options": [
+   "RAM",
+   "DRAM",
+   "Registr",
+   "SRAM"
+  ],
+  "answer": 3,
+  "e": "«odatdagi protsessor keshini qurish» — bu SRAM: davriy yangilanish talab qilmaydigan tezkor xotira."
+ },
+ {
+  "id": 10348,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: 1000 baytni o‘nlik birlikda ifodalash?",
+  "options": [
+   "DRAM",
+   "Kilobayt",
+   "Gigabayt",
+   "SRAM"
+  ],
+  "answer": 1,
+  "e": "«1000 baytni o‘nlik birlikda ifodalash» — bu Kilobayt: 1000 baytga teng o‘nlik birlik."
+ },
+ {
+  "id": 10349,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: 1000 kilobaytni o‘nlik birlikda ifodalash?",
+  "options": [
+   "Megabayt",
+   "Registr",
+   "Bayt",
+   "RAM"
+  ],
+  "answer": 0,
+  "e": "«1000 kilobaytni o‘nlik birlikda ifodalash» — bu Megabayt: 1000 kilobaytga teng o‘nlik birlik."
+ },
+ {
+  "id": 10350,
+  "topic": "Axborot birliklari va xotira turlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: 1000 megabaytni o‘nlik birlikda ifodalash?",
+  "options": [
+   "Gigabayt",
+   "Kilobayt",
+   "Bayt",
+   "ROM"
+  ],
+  "answer": 0,
+  "e": "«1000 megabaytni o‘nlik birlikda ifodalash» — bu Gigabayt: 1000 megabaytga teng o‘nlik birlik."
+ },
+ {
+  "id": 10351,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: RAMga takroriy murojaatlarni kamaytirish?",
+  "options": [
+   "Keshga tegmaslik",
+   "L2",
+   "Kesh",
+   "L3"
+  ],
+  "answer": 2,
+  "e": "«RAMga takroriy murojaatlarni kamaytirish» — bu Kesh: tez-tez kerak bo‘ladigan ma’lumotlarni saqlaydi."
+ },
+ {
+  "id": 10352,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: yadroga eng yaqin keshni tanlash?",
+  "options": [
+   "Kesh bloki",
+   "Keshga tegish",
+   "L1",
+   "Kesh hajmi"
+  ],
+  "answer": 2,
+  "e": "«yadroga eng yaqin keshni tanlash» — bu L1: odatda eng kichik va tez kesh darajasi."
+ },
+ {
+  "id": 10353,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ikkinchi darajali keshni aniqlash?",
+  "options": [
+   "Vaqt bo‘yicha lokallik",
+   "Kesh bloki",
+   "L2",
+   "Fazo bo‘yicha lokallik"
+  ],
+  "answer": 2,
+  "e": "«ikkinchi darajali keshni aniqlash» — bu L2: L1 va L3 orasidagi kesh darajasi."
+ },
+ {
+  "id": 10354,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: uchinchi darajali keshni aniqlash?",
+  "options": [
+   "L2",
+   "L3",
+   "Kesh",
+   "Keshga tegish"
+  ],
+  "answer": 1,
+  "e": "«uchinchi darajali keshni aniqlash» — bu L3: odatda bir nechta yadroga umumiy kesh."
+ },
+ {
+  "id": 10355,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: qiymatni RAMga bormasdan keshdan olish?",
+  "options": [
+   "Keshga tegmaslik",
+   "Kesh bloki",
+   "L2",
+   "Keshga tegish"
+  ],
+  "answer": 3,
+  "e": "«qiymatni RAMga bormasdan keshdan olish» — bu Keshga tegish: kerakli ma’lumot keshda topilishi."
+ },
+ {
+  "id": 10356,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: keshda yo‘q qiymatni quyi xotiradan izlash?",
+  "options": [
+   "Kesh hajmi",
+   "Kesh",
+   "Keshga tegmaslik",
+   "L1"
+  ],
+  "answer": 2,
+  "e": "«keshda yo‘q qiymatni quyi xotiradan izlash» — bu Keshga tegmaslik: kerakli ma’lumot keshda topilmasligi."
+ },
+ {
+  "id": 10357,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: xotiradan bir guruh baytni keshga olib kelish?",
+  "options": [
+   "Vaqt bo‘yicha lokallik",
+   "L1",
+   "Kesh bloki",
+   "Fazo bo‘yicha lokallik"
+  ],
+  "answer": 2,
+  "e": "«xotiradan bir guruh baytni keshga olib kelish» — bu Kesh bloki: birgalikda saqlanadigan ma’lumotlar bo‘lagi."
+ },
+ {
+  "id": 10358,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bir o‘zgaruvchini qayta-qayta o‘qish?",
+  "options": [
+   "Vaqt bo‘yicha lokallik",
+   "L2",
+   "Keshga tegish",
+   "L1"
+  ],
+  "answer": 0,
+  "e": "«bir o‘zgaruvchini qayta-qayta o‘qish» — bu Vaqt bo‘yicha lokallik: yaqinda ishlatilgan qiymat yana kerak bo‘lishi."
+ },
+ {
+  "id": 10359,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: massiv elementlarini ketma-ket o‘qish?",
+  "options": [
+   "Vaqt bo‘yicha lokallik",
+   "Kesh hajmi",
+   "Fazo bo‘yicha lokallik",
+   "L2"
+  ],
+  "answer": 2,
+  "e": "«massiv elementlarini ketma-ket o‘qish» — bu Fazo bo‘yicha lokallik: yonma-yon manzillar ishlatilishi."
+ },
+ {
+  "id": 10360,
+  "topic": "Kesh xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: keshga qancha bayt sig‘ishini aniqlash?",
+  "options": [
+   "L2",
+   "Kesh hajmi",
+   "Keshga tegmaslik",
+   "Vaqt bo‘yicha lokallik"
+  ],
+  "answer": 1,
+  "e": "«keshga qancha bayt sig‘ishini aniqlash» — bu Kesh hajmi: kesh saqlay oladigan ma’lumot miqdori."
+ },
+ {
+  "id": 10361,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: aylanuvchi diskda ma’lumot saqlash?",
+  "options": [
+   "SSD",
+   "HDD",
+   "Magnit lenta",
+   "Xotira kartasi"
+  ],
+  "answer": 1,
+  "e": "«aylanuvchi diskda ma’lumot saqlash» — bu HDD: magnit plastinalarda fayl saqlaydi."
+ },
+ {
+  "id": 10362,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: tezkor ichki disk tanlash?",
+  "options": [
+   "SSD",
+   "CD",
+   "Magnit lenta",
+   "Zaxira nusxa"
+  ],
+  "answer": 0,
+  "e": "«tezkor ichki disk tanlash» — bu SSD: harakatlanuvchi qismsiz fayl saqlaydi."
+ },
+ {
+  "id": 10363,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: faylni USB orqali olib yurish?",
+  "options": [
+   "SSD",
+   "Magnit lenta",
+   "Xotira kartasi",
+   "USB fleshka"
+  ],
+  "answer": 3,
+  "e": "«faylni USB orqali olib yurish» — bu USB fleshka: ko‘chma elektron xotira."
+ },
+ {
+  "id": 10364,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: 700 MB atrofidagi optik diskni tanlash?",
+  "options": [
+   "SSD",
+   "Xotira kartasi",
+   "Zaxira nusxa",
+   "CD"
+  ],
+  "answer": 3,
+  "e": "«700 MB atrofidagi optik diskni tanlash» — bu CD: optik disk turi."
+ },
+ {
+  "id": 10365,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: 4,7 GB li bir qatlamli optik diskni tanlash?",
+  "options": [
+   "DVD",
+   "Magnit lenta",
+   "CD",
+   "Zaxira nusxa"
+  ],
+  "answer": 0,
+  "e": "«4,7 GB li bir qatlamli optik diskni tanlash» — bu DVD: CDdan kattaroq sig‘imli odatiy optik disk."
+ },
+ {
+  "id": 10366,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: 25 GB li bir qatlamli optik diskni tanlash?",
+  "options": [
+   "HDD",
+   "Blu-ray",
+   "Xotira kartasi",
+   "DVD"
+  ],
+  "answer": 1,
+  "e": "«25 GB li bir qatlamli optik diskni tanlash» — bu Blu-ray: yuqori sig‘imli optik disk turi."
+ },
+ {
+  "id": 10367,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: fotoapparatga microSD joylash?",
+  "options": [
+   "CD",
+   "HDD",
+   "Xotira kartasi",
+   "SSD"
+  ],
+  "answer": 2,
+  "e": "«fotoapparatga microSD joylash» — bu Xotira kartasi: kichik ko‘chma saqlash vositasi."
+ },
+ {
+  "id": 10368,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: katta arxivni lentaga yozish?",
+  "options": [
+   "Blu-ray",
+   "Disk sig‘imi",
+   "DVD",
+   "Magnit lenta"
+  ],
+  "answer": 3,
+  "e": "«katta arxivni lentaga yozish» — bu Magnit lenta: ketma-ket saqlash vositasi."
+ },
+ {
+  "id": 10369,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: asl fayl yo‘qolganda uni tiklash?",
+  "options": [
+   "CD",
+   "Zaxira nusxa",
+   "SSD",
+   "Blu-ray"
+  ],
+  "answer": 1,
+  "e": "«asl fayl yo‘qolganda uni tiklash» — bu Zaxira nusxa: ma’lumotning qo‘shimcha nusxasi."
+ },
+ {
+  "id": 10370,
+  "topic": "Tashqi xotira qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: diskda qancha fayl saqlash mumkinligini baholash?",
+  "options": [
+   "Magnit lenta",
+   "Disk sig‘imi",
+   "Blu-ray",
+   "CD"
+  ],
+  "answer": 1,
+  "e": "«diskda qancha fayl saqlash mumkinligini baholash» — bu Disk sig‘imi: diskka sig‘adigan ma’lumot miqdori."
+ },
+ {
+  "id": 10371,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: dastur manzillarini fizik xotiradan ajratish?",
+  "options": [
+   "Virtual xotira",
+   "Virtual manzil",
+   "Sahifa jadvali",
+   "Swap"
+  ],
+  "answer": 0,
+  "e": "«dastur manzillarini fizik xotiradan ajratish» — bu Virtual xotira: dasturlarga virtual manzil maydonini beradi."
+ },
+ {
+  "id": 10372,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: virtual manzil maydonini teng bo‘laklarga ajratish?",
+  "options": [
+   "Virtual xotira",
+   "Sahifa",
+   "Fizik kadr",
+   "Sahifa jadvali"
+  ],
+  "answer": 1,
+  "e": "«virtual manzil maydonini teng bo‘laklarga ajratish» — bu Sahifa: virtual xotiraning belgilangan o‘lchamli bo‘lagi."
+ },
+ {
+  "id": 10373,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: virtual sahifaning fizik joyini aniqlash?",
+  "options": [
+   "Fizik manzil",
+   "Sahifa xatosi",
+   "Sahifa jadvali",
+   "MMU"
+  ],
+  "answer": 2,
+  "e": "«virtual sahifaning fizik joyini aniqlash» — bu Sahifa jadvali: virtual sahifani fizik kadrga moslaydi."
+ },
+ {
+  "id": 10374,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: tezkor xotiradagi aniq katakni topish?",
+  "options": [
+   "Sahifa",
+   "TLB",
+   "Fizik manzil",
+   "Swap"
+  ],
+  "answer": 2,
+  "e": "«tezkor xotiradagi aniq katakni topish» — bu Fizik manzil: RAMdagi haqiqiy joy manzili."
+ },
+ {
+  "id": 10375,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: dastur ko‘radigan xotira manzilini ifodalash?",
+  "options": [
+   "Fizik manzil",
+   "Sahifa jadvali",
+   "MMU",
+   "Virtual manzil"
+  ],
+  "answer": 3,
+  "e": "«dastur ko‘radigan xotira manzilini ifodalash» — bu Virtual manzil: dastur foydalanadigan manzil."
+ },
+ {
+  "id": 10376,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: RAMdan chiqarilgan sahifani diskda saqlash?",
+  "options": [
+   "Virtual manzil",
+   "Fizik manzil",
+   "Swap",
+   "Virtual xotira"
+  ],
+  "answer": 2,
+  "e": "«RAMdan chiqarilgan sahifani diskda saqlash» — bu Swap: diskdagi vaqtinchalik xotira maydoni."
+ },
+ {
+  "id": 10377,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: diskdagi sahifani RAMga yuklash zarurati?",
+  "options": [
+   "Sahifa",
+   "Sahifa xatosi",
+   "Fizik manzil",
+   "Virtual xotira"
+  ],
+  "answer": 1,
+  "e": "«diskdagi sahifani RAMga yuklash zarurati» — bu Sahifa xatosi: kerakli sahifa RAMda mavjud bo‘lmaganda yuz beradigan hodisa."
+ },
+ {
+  "id": 10378,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: virtual manzilni fizik manzilga aylantirish?",
+  "options": [
+   "Virtual xotira",
+   "Fizik kadr",
+   "MMU",
+   "TLB"
+  ],
+  "answer": 2,
+  "e": "«virtual manzilni fizik manzilga aylantirish» — bu MMU: manzillarni apparat darajasida tarjima qiladi."
+ },
+ {
+  "id": 10379,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: yaqinda bajarilgan manzil tarjimasini tez topish?",
+  "options": [
+   "TLB",
+   "Fizik kadr",
+   "Sahifa jadvali",
+   "Sahifa xatosi"
+  ],
+  "answer": 0,
+  "e": "«yaqinda bajarilgan manzil tarjimasini tez topish» — bu TLB: manzil tarjimalarini keshlaydi."
+ },
+ {
+  "id": 10380,
+  "topic": "Virtual xotira",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: virtual sahifani joylashtirish uchun RAM bo‘lagini tanlash?",
+  "options": [
+   "Sahifa xatosi",
+   "Fizik kadr",
+   "Swap",
+   "Fizik manzil"
+  ],
+  "answer": 1,
+  "e": "«virtual sahifani joylashtirish uchun RAM bo‘lagini tanlash» — bu Fizik kadr: RAMning sahifaga mos o‘lchamli bo‘lagi."
+ },
+ {
+  "id": 10381,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ikki sonni ayirish?",
+  "options": [
+   "Issiqlik radiatori",
+   "FPU",
+   "ALU",
+   "Buyruq registri"
+  ],
+  "answer": 2,
+  "e": "«ikki sonni ayirish» — bu ALU: arifmetik va mantiqiy amallarni bajaradi."
+ },
+ {
+  "id": 10382,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: buyruq bajarish bosqichlarini muvofiqlashtirish?",
+  "options": [
+   "Yadro",
+   "Boshqaruv qurilmasi",
+   "Dekoder",
+   "Issiqlik radiatori"
+  ],
+  "answer": 1,
+  "e": "«buyruq bajarish bosqichlarini muvofiqlashtirish» — bu Boshqaruv qurilmasi: buyruqlar bajarilishini boshqaradi."
+ },
+ {
+  "id": 10383,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: navbatdagi buyruq joyini aniqlash?",
+  "options": [
+   "Dastur hisoblagichi",
+   "ALU",
+   "Issiqlik radiatori",
+   "Buyruq registri"
+  ],
+  "answer": 0,
+  "e": "«navbatdagi buyruq joyini aniqlash» — bu Dastur hisoblagichi: keyingi buyruq manzilini saqlaydi."
+ },
+ {
+  "id": 10384,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: dekodlanayotgan buyruqni ushlab turish?",
+  "options": [
+   "Dekoder",
+   "Holat registri",
+   "Buyruq registri",
+   "Issiqlik radiatori"
+  ],
+  "answer": 2,
+  "e": "«dekodlanayotgan buyruqni ushlab turish» — bu Buyruq registri: joriy buyruqni saqlaydi."
+ },
+ {
+  "id": 10385,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: protsessor ishini sinxronlashtirish?",
+  "options": [
+   "Holat registri",
+   "Takt generatori",
+   "Dastur hisoblagichi",
+   "FPU"
+  ],
+  "answer": 1,
+  "e": "«protsessor ishini sinxronlashtirish» — bu Takt generatori: vaqt signallarini hosil qiladi."
+ },
+ {
+  "id": 10386,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: protsessor ichida mustaqil hisoblash oqimini bajarish?",
+  "options": [
+   "ALU",
+   "Dekoder",
+   "Takt generatori",
+   "Yadro"
+  ],
+  "answer": 3,
+  "e": "«protsessor ichida mustaqil hisoblash oqimini bajarish» — bu Yadro: buyruqlarni bajaruvchi hisoblash birligi."
+ },
+ {
+  "id": 10387,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: kasr sonlarni apparatda ko‘paytirish?",
+  "options": [
+   "Issiqlik radiatori",
+   "Takt generatori",
+   "Boshqaruv qurilmasi",
+   "FPU"
+  ],
+  "answer": 3,
+  "e": "«kasr sonlarni apparatda ko‘paytirish» — bu FPU: suzuvchi nuqtali sonlar bilan hisoblaydi."
+ },
+ {
+  "id": 10388,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: buyruq qaysi amal ekanini aniqlash?",
+  "options": [
+   "Buyruq registri",
+   "ALU",
+   "Dekoder",
+   "Issiqlik radiatori"
+  ],
+  "answer": 2,
+  "e": "«buyruq qaysi amal ekanini aniqlash» — bu Dekoder: buyruq kodini talqin qiladi."
+ },
+ {
+  "id": 10389,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: natija nol ekanini belgilash?",
+  "options": [
+   "Takt generatori",
+   "ALU",
+   "Holat registri",
+   "Dastur hisoblagichi"
+  ],
+  "answer": 2,
+  "e": "«natija nol ekanini belgilash» — bu Holat registri: amal natijasining belgilarini saqlaydi."
+ },
+ {
+  "id": 10390,
+  "topic": "Protsessor tuzilishi",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: protsessor issiqligini metall orqali chiqarish?",
+  "options": [
+   "Dastur hisoblagichi",
+   "Issiqlik radiatori",
+   "Buyruq registri",
+   "Yadro"
+  ],
+  "answer": 1,
+  "e": "«protsessor issiqligini metall orqali chiqarish» — bu Issiqlik radiatori: issiqlikni tarqatadi."
+ },
+ {
+  "id": 10391,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ikki qiymatni qo‘shish?",
+  "options": [
+   "AND",
+   "DIV",
+   "CMP",
+   "ADD"
+  ],
+  "answer": 3,
+  "e": "«ikki qiymatni qo‘shish» — bu ADD: qo‘shish buyrug‘i."
+ },
+ {
+  "id": 10392,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bir qiymatdan boshqasini ayirish?",
+  "options": [
+   "SUB",
+   "AND",
+   "ADD",
+   "OR"
+  ],
+  "answer": 0,
+  "e": "«bir qiymatdan boshqasini ayirish» — bu SUB: ayirish buyrug‘i."
+ },
+ {
+  "id": 10393,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ikki qiymatni ko‘paytirish?",
+  "options": [
+   "JMP",
+   "MUL",
+   "NOT",
+   "OR"
+  ],
+  "answer": 1,
+  "e": "«ikki qiymatni ko‘paytirish» — bu MUL: ko‘paytirish buyrug‘i."
+ },
+ {
+  "id": 10394,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: qiymatni boshqa qiymatga bo‘lish?",
+  "options": [
+   "CMP",
+   "AND",
+   "DIV",
+   "SUB"
+  ],
+  "answer": 2,
+  "e": "«qiymatni boshqa qiymatga bo‘lish» — bu DIV: bo‘lish buyrug‘i."
+ },
+ {
+  "id": 10395,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bir registrdan boshqasiga qiymat nusxalash?",
+  "options": [
+   "MUL",
+   "CMP",
+   "MOV",
+   "AND"
+  ],
+  "answer": 2,
+  "e": "«bir registrdan boshqasiga qiymat nusxalash» — bu MOV: qiymatni ko‘chirish buyrug‘i."
+ },
+ {
+  "id": 10396,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ikki qiymatni natija belgilarini yangilab solishtirish?",
+  "options": [
+   "MUL",
+   "CMP",
+   "DIV",
+   "AND"
+  ],
+  "answer": 1,
+  "e": "«ikki qiymatni natija belgilarini yangilab solishtirish» — bu CMP: qiymatlarni taqqoslash buyrug‘i."
+ },
+ {
+  "id": 10397,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: dasturning boshqa joyiga shartsiz o‘tish?",
+  "options": [
+   "CMP",
+   "DIV",
+   "JMP",
+   "SUB"
+  ],
+  "answer": 2,
+  "e": "«dasturning boshqa joyiga shartsiz o‘tish» — bu JMP: shartsiz o‘tish buyrug‘i."
+ },
+ {
+  "id": 10398,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ikkala bit 1 bo‘lganda 1 olish?",
+  "options": [
+   "ADD",
+   "MOV",
+   "DIV",
+   "AND"
+  ],
+  "answer": 3,
+  "e": "«ikkala bit 1 bo‘lganda 1 olish» — bu AND: mantiqiy VA amali."
+ },
+ {
+  "id": 10399,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: kamida bitta bit 1 bo‘lganda 1 olish?",
+  "options": [
+   "OR",
+   "DIV",
+   "AND",
+   "NOT"
+  ],
+  "answer": 0,
+  "e": "«kamida bitta bit 1 bo‘lganda 1 olish» — bu OR: mantiqiy YOKI amali."
+ },
+ {
+  "id": 10400,
+  "topic": "Mashina buyruqlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: 0 ni 1 ga va 1 ni 0 ga almashtirish?",
+  "options": [
+   "SUB",
+   "ADD",
+   "DIV",
+   "NOT"
+  ],
+  "answer": 3,
+  "e": "«0 ni 1 ga va 1 ni 0 ga almashtirish» — bu NOT: bitni teskarilash amali."
+ },
+ {
+  "id": 10401,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: buyruq qo‘shishmi yoki ayirishmi ekanini aniqlash?",
+  "options": [
+   "Amal kodi",
+   "Buyruq uzunligi",
+   "Manzil maydoni",
+   "To‘g‘ri manzillash"
+  ],
+  "answer": 0,
+  "e": "«buyruq qo‘shishmi yoki ayirishmi ekanini aniqlash» — bu Amal kodi: buyruq bajaradigan amalni bildiradi."
+ },
+ {
+  "id": 10402,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: qo‘shiladigan sonni aniqlash?",
+  "options": [
+   "Operand",
+   "To‘g‘ri manzillash",
+   "Bilvosita manzillash",
+   "Nisbiy manzillash"
+  ],
+  "answer": 0,
+  "e": "«qo‘shiladigan sonni aniqlash» — bu Operand: amal bajariladigan qiymat."
+ },
+ {
+  "id": 10403,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: MOV R1, 5 buyrug‘idagi 5 ni olish?",
+  "options": [
+   "To‘g‘ri manzillash",
+   "Indeksli manzillash",
+   "Buyruq uzunligi",
+   "Bevosita qiymatli manzillash"
+  ],
+  "answer": 3,
+  "e": "«MOV R1, 5 buyrug‘idagi 5 ni olish» — bu Bevosita qiymatli manzillash: qiymat buyruqning o‘zida beriladi."
+ },
+ {
+  "id": 10404,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: R1 registridagi qiymatdan foydalanish?",
+  "options": [
+   "Bevosita qiymatli manzillash",
+   "Registrli manzillash",
+   "Indeksli manzillash",
+   "To‘g‘ri manzillash"
+  ],
+  "answer": 1,
+  "e": "«R1 registridagi qiymatdan foydalanish» — bu Registrli manzillash: operand registrda joylashadi."
+ },
+ {
+  "id": 10405,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: buyruqda ko‘rsatilgan 100-manzildagi qiymatni olish?",
+  "options": [
+   "To‘g‘ri manzillash",
+   "Registrli manzillash",
+   "Amal kodi",
+   "Bevosita qiymatli manzillash"
+  ],
+  "answer": 0,
+  "e": "«buyruqda ko‘rsatilgan 100-manzildagi qiymatni olish» — bu To‘g‘ri manzillash: xotira manzili buyruqda beriladi."
+ },
+ {
+  "id": 10406,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: registrda saqlangan manzil orqali xotirani o‘qish?",
+  "options": [
+   "Operand",
+   "To‘g‘ri manzillash",
+   "Bilvosita manzillash",
+   "Bevosita qiymatli manzillash"
+  ],
+  "answer": 2,
+  "e": "«registrda saqlangan manzil orqali xotirani o‘qish» — bu Bilvosita manzillash: operand manzili boshqa joydan olinadi."
+ },
+ {
+  "id": 10407,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: massivning navbatdagi elementiga murojaat qilish?",
+  "options": [
+   "Indeksli manzillash",
+   "To‘g‘ri manzillash",
+   "Registrli manzillash",
+   "Buyruq uzunligi"
+  ],
+  "answer": 0,
+  "e": "«massivning navbatdagi elementiga murojaat qilish» — bu Indeksli manzillash: manzil indeks yordamida hisoblanadi."
+ },
+ {
+  "id": 10408,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: dastur hisoblagichiga siljish qo‘shish?",
+  "options": [
+   "Buyruq uzunligi",
+   "Operand",
+   "Nisbiy manzillash",
+   "Manzil maydoni"
+  ],
+  "answer": 2,
+  "e": "«dastur hisoblagichiga siljish qo‘shish» — bu Nisbiy manzillash: manzil joriy buyruq manziliga nisbatan hisoblanadi."
+ },
+ {
+  "id": 10409,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: buyruq necha bitdan iboratligini aniqlash?",
+  "options": [
+   "Manzil maydoni",
+   "Operand",
+   "Nisbiy manzillash",
+   "Buyruq uzunligi"
+  ],
+  "answer": 3,
+  "e": "«buyruq necha bitdan iboratligini aniqlash» — bu Buyruq uzunligi: buyruq egallaydigan bitlar soni."
+ },
+ {
+  "id": 10410,
+  "topic": "Buyruq formati va manzillash",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: buyruq ichidagi xotira manzili bitlarini ajratish?",
+  "options": [
+   "Amal kodi",
+   "Indeksli manzillash",
+   "Operand",
+   "Manzil maydoni"
+  ],
+  "answer": 3,
+  "e": "«buyruq ichidagi xotira manzili bitlarini ajratish» — bu Manzil maydoni: buyruqning manzilni ifodalovchi qismi."
+ },
+ {
+  "id": 10411,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: masalani yechish rejasini tuzish?",
+  "options": [
+   "Kompilyator",
+   "Shart operatori",
+   "Algoritm",
+   "Funksiya"
+  ],
+  "answer": 2,
+  "e": "«masalani yechish rejasini tuzish» — bu Algoritm: masalani yechish qadamlari ketma-ketligi."
+ },
+ {
+  "id": 10412,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: talaba yoshini dasturda saqlash?",
+  "options": [
+   "Sikl",
+   "Debagger",
+   "Sintaksis",
+   "O‘zgaruvchi"
+  ],
+  "answer": 3,
+  "e": "«talaba yoshini dasturda saqlash» — bu O‘zgaruvchi: qiymat saqlovchi nomlangan element."
+ },
+ {
+  "id": 10413,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ball 60 dan yuqori bo‘lsa xabar chiqarish?",
+  "options": [
+   "Sintaksis",
+   "Algoritm",
+   "Shart operatori",
+   "Debagger"
+  ],
+  "answer": 2,
+  "e": "«ball 60 dan yuqori bo‘lsa xabar chiqarish» — bu Shart operatori: shartga qarab amal tanlaydi."
+ },
+ {
+  "id": 10414,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bir amalni 10 marta bajarish?",
+  "options": [
+   "Sintaksis",
+   "Debagger",
+   "Sikl",
+   "Massiv"
+  ],
+  "answer": 2,
+  "e": "«bir amalni 10 marta bajarish» — bu Sikl: amallarni takrorlaydi."
+ },
+ {
+  "id": 10415,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bir xil hisoblash kodini qayta chaqirish?",
+  "options": [
+   "Algoritm",
+   "O‘zgaruvchi",
+   "Funksiya",
+   "Shart operatori"
+  ],
+  "answer": 2,
+  "e": "«bir xil hisoblash kodini qayta chaqirish» — bu Funksiya: muayyan vazifani bajaruvchi kod bo‘lagi."
+ },
+ {
+  "id": 10416,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bir nechta bahoni indeks bilan saqlash?",
+  "options": [
+   "Massiv",
+   "Interpretator",
+   "Debagger",
+   "Funksiya"
+  ],
+  "answer": 0,
+  "e": "«bir nechta bahoni indeks bilan saqlash» — bu Massiv: elementlar to‘plamini saqlaydi."
+ },
+ {
+  "id": 10417,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: C kodini mashina kodiga o‘girish?",
+  "options": [
+   "O‘zgaruvchi",
+   "Kompilyator",
+   "Massiv",
+   "Sikl"
+  ],
+  "answer": 1,
+  "e": "«C kodini mashina kodiga o‘girish» — bu Kompilyator: dastur kodini boshqa bajariladigan shaklga tarjima qiladi."
+ },
+ {
+  "id": 10418,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: skriptni talqin qilib bajarish?",
+  "options": [
+   "Sikl",
+   "Massiv",
+   "Funksiya",
+   "Interpretator"
+  ],
+  "answer": 3,
+  "e": "«skriptni talqin qilib bajarish» — bu Interpretator: dastur kodini bajarish jarayonida talqin qiladi."
+ },
+ {
+  "id": 10419,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: dastur tilining yozilish qoidalarini tekshirish?",
+  "options": [
+   "Sintaksis",
+   "O‘zgaruvchi",
+   "Kompilyator",
+   "Sikl"
+  ],
+  "answer": 0,
+  "e": "«dastur tilining yozilish qoidalarini tekshirish» — bu Sintaksis: kod yozish qoidalari."
+ },
+ {
+  "id": 10420,
+  "topic": "Dasturlash asoslari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: kodni qadam-baqadam tekshirish?",
+  "options": [
+   "Sintaksis",
+   "Massiv",
+   "Debagger",
+   "Algoritm"
+  ],
+  "answer": 2,
+  "e": "«kodni qadam-baqadam tekshirish» — bu Debagger: dastur xatolarini izlash vositasi."
+ },
+ {
+  "id": 10421,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: parolni yozish?",
+  "options": [
+   "DMA",
+   "Sensorli ekran",
+   "Uzilish",
+   "Klaviatura"
+  ],
+  "answer": 3,
+  "e": "«parolni yozish» — bu Klaviatura: matn kiritish qurilmasi."
+ },
+ {
+  "id": 10422,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: natijani ekranda ko‘rish?",
+  "options": [
+   "Port",
+   "Monitor",
+   "Skaner",
+   "DMA"
+  ],
+  "answer": 1,
+  "e": "«natijani ekranda ko‘rish» — bu Monitor: tasvir chiqarish qurilmasi."
+ },
+ {
+  "id": 10423,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ovozli xabar yozish?",
+  "options": [
+   "Sensorli ekran",
+   "Monitor",
+   "Bufer",
+   "Mikrofon"
+  ],
+  "answer": 3,
+  "e": "«ovozli xabar yozish» — bu Mikrofon: ovoz kiritish qurilmasi."
+ },
+ {
+  "id": 10424,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: hisobotni chop etish?",
+  "options": [
+   "Printer",
+   "Sensorli ekran",
+   "Skaner",
+   "Klaviatura"
+  ],
+  "answer": 0,
+  "e": "«hisobotni chop etish» — bu Printer: qog‘ozga chiqarish qurilmasi."
+ },
+ {
+  "id": 10425,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: pasport nusxasini tasvir fayliga aylantirish?",
+  "options": [
+   "Skaner",
+   "Port",
+   "Sensorli ekran",
+   "Monitor"
+  ],
+  "answer": 0,
+  "e": "«pasport nusxasini tasvir fayliga aylantirish» — bu Skaner: qog‘oz hujjatni raqamlashtiradi."
+ },
+ {
+  "id": 10426,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ekrandagi tugmani barmoq bilan bosish?",
+  "options": [
+   "Printer",
+   "Sensorli ekran",
+   "Uzilish",
+   "Port"
+  ],
+  "answer": 1,
+  "e": "«ekrandagi tugmani barmoq bilan bosish» — bu Sensorli ekran: kiritish va chiqarish vazifasini bajaradi."
+ },
+ {
+  "id": 10427,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: qurilma tayyor bo‘lganini protsessorga bildirish?",
+  "options": [
+   "Sensorli ekran",
+   "Klaviatura",
+   "Port",
+   "Uzilish"
+  ],
+  "answer": 3,
+  "e": "«qurilma tayyor bo‘lganini protsessorga bildirish» — bu Uzilish: protsessorga hodisa haqida signal beradi."
+ },
+ {
+  "id": 10428,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: diskdan RAMga katta blokni ko‘chirish?",
+  "options": [
+   "Sensorli ekran",
+   "DMA",
+   "Monitor",
+   "Skaner"
+  ],
+  "answer": 1,
+  "e": "«diskdan RAMga katta blokni ko‘chirish» — bu DMA: ma’lumotni protsessorning doimiy ishtirokisiz uzatadi."
+ },
+ {
+  "id": 10429,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: tezligi turlicha qurilmalar orasida ma’lumotni ushlab turish?",
+  "options": [
+   "Bufer",
+   "DMA",
+   "Printer",
+   "Skaner"
+  ],
+  "answer": 0,
+  "e": "«tezligi turlicha qurilmalar orasida ma’lumotni ushlab turish» — bu Bufer: uzatilayotgan ma’lumotni vaqtincha saqlaydi."
+ },
+ {
+  "id": 10430,
+  "topic": "Kiritish-chiqarish qurilmalari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: USB kabeli ulanadigan joyni aniqlash?",
+  "options": [
+   "Mikrofon",
+   "Uzilish",
+   "Port",
+   "Sensorli ekran"
+  ],
+  "answer": 2,
+  "e": "«USB kabeli ulanadigan joyni aniqlash» — bu Port: qurilma ulanish nuqtasi."
+ },
+ {
+  "id": 10431,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: protsessorning GHz qiymatini baholash?",
+  "options": [
+   "Gers",
+   "IPC",
+   "Chastota",
+   "Bajarilish vaqti"
+  ],
+  "answer": 2,
+  "e": "«protsessorning GHz qiymatini baholash» — bu Chastota: bir soniyadagi taktlar soni."
+ },
+ {
+  "id": 10432,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bir soniyadagi bitta takrorlanishni ifodalash?",
+  "options": [
+   "CPI",
+   "Vatt",
+   "Gers",
+   "Tezlashuv"
+  ],
+  "answer": 2,
+  "e": "«bir soniyadagi bitta takrorlanishni ifodalash» — bu Gers: chastota o‘lchov birligi."
+ },
+ {
+  "id": 10433,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: dastur necha soniyada tugashini o‘lchash?",
+  "options": [
+   "IPC",
+   "Bajarilish vaqti",
+   "Chastota",
+   "O‘tkazuvchanlik"
+  ],
+  "answer": 1,
+  "e": "«dastur necha soniyada tugashini o‘lchash» — bu Bajarilish vaqti: dastur ishlashi uchun ketgan vaqt."
+ },
+ {
+  "id": 10434,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: taktlar sonini buyruqlar soniga bo‘lish?",
+  "options": [
+   "CPI",
+   "Gers",
+   "Bajarilish vaqti",
+   "Benchmark"
+  ],
+  "answer": 0,
+  "e": "«taktlar sonini buyruqlar soniga bo‘lish» — bu CPI: bir buyruqqa o‘rtacha taktlar soni."
+ },
+ {
+  "id": 10435,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: buyruqlar sonini taktlar soniga bo‘lish?",
+  "options": [
+   "Gers",
+   "IPC",
+   "Benchmark",
+   "Chastota"
+  ],
+  "answer": 1,
+  "e": "«buyruqlar sonini taktlar soniga bo‘lish» — bu IPC: bir taktda o‘rtacha bajarilgan buyruqlar soni."
+ },
+ {
+  "id": 10436,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bir soniyada qancha MB uzatilishini o‘lchash?",
+  "options": [
+   "O‘tkazuvchanlik",
+   "Chastota",
+   "Kechikish",
+   "Tezlashuv"
+  ],
+  "answer": 0,
+  "e": "«bir soniyada qancha MB uzatilishini o‘lchash» — bu O‘tkazuvchanlik: vaqt birligida uzatilgan ma’lumot miqdori."
+ },
+ {
+  "id": 10437,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: so‘rovdan javobgacha vaqtni o‘lchash?",
+  "options": [
+   "Kechikish",
+   "IPC",
+   "CPI",
+   "Gers"
+  ],
+  "answer": 0,
+  "e": "«so‘rovdan javobgacha vaqtni o‘lchash» — bu Kechikish: javob olishgacha ketgan vaqt."
+ },
+ {
+  "id": 10438,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: 10 soniyadan 5 soniyaga o‘tish samarasini hisoblash?",
+  "options": [
+   "Tezlashuv",
+   "Benchmark",
+   "Bajarilish vaqti",
+   "Vatt"
+  ],
+  "answer": 0,
+  "e": "«10 soniyadan 5 soniyaga o‘tish samarasini hisoblash» — bu Tezlashuv: eski vaqtning yangi vaqtga nisbati."
+ },
+ {
+  "id": 10439,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ikki kompyuterni bir xil sinovda taqqoslash?",
+  "options": [
+   "Benchmark",
+   "Gers",
+   "Bajarilish vaqti",
+   "Tezlashuv"
+  ],
+  "answer": 0,
+  "e": "«ikki kompyuterni bir xil sinovda taqqoslash» — bu Benchmark: samaradorlikni sinash dasturi yoki testi."
+ },
+ {
+  "id": 10440,
+  "topic": "Unumdorlik koʻrsatkichlari",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: protsessor iste’mol qiladigan quvvatni ifodalash?",
+  "options": [
+   "Kechikish",
+   "Tezlashuv",
+   "IPC",
+   "Vatt"
+  ],
+  "answer": 3,
+  "e": "«protsessor iste’mol qiladigan quvvatni ifodalash» — bu Vatt: quvvat o‘lchov birligi."
+ },
+ {
+  "id": 10441,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: bir buyruq bajarilayotganda boshqasini olish?",
+  "options": [
+   "Konveyer to‘xtashi",
+   "Konveyer",
+   "Ma’lumot xatari",
+   "Natijani yozish"
+  ],
+  "answer": 1,
+  "e": "«bir buyruq bajarilayotganda boshqasini olish» — bu Konveyer: buyruq bosqichlarini ustma-ust bajarish usuli."
+ },
+ {
+  "id": 10442,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: navbatdagi buyruqni xotiradan olish?",
+  "options": [
+   "Buyruqni olish",
+   "Ma’lumot xatari",
+   "Bajarish",
+   "Konveyer"
+  ],
+  "answer": 0,
+  "e": "«navbatdagi buyruqni xotiradan olish» — bu Buyruqni olish: buyruqni xotiradan o‘qish bosqichi."
+ },
+ {
+  "id": 10443,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: amal kodini talqin qilish?",
+  "options": [
+   "Boshqaruv xatari",
+   "Dekodlash",
+   "Konveyer to‘xtashi",
+   "Bajarish"
+  ],
+  "answer": 1,
+  "e": "«amal kodini talqin qilish» — bu Dekodlash: buyruq ma’nosini aniqlash bosqichi."
+ },
+ {
+  "id": 10444,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ALUda qo‘shish amalini bajarish?",
+  "options": [
+   "Bajarish",
+   "Boshqaruv xatari",
+   "Natijani uzatish",
+   "Ma’lumot xatari"
+  ],
+  "answer": 0,
+  "e": "«ALUda qo‘shish amalini bajarish» — bu Bajarish: buyruq amalini amalga oshirish bosqichi."
+ },
+ {
+  "id": 10445,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: tayyor qiymatni registrga joylash?",
+  "options": [
+   "Natijani yozish",
+   "Dekodlash",
+   "Natijani uzatish",
+   "Tuzilmaviy xatar"
+  ],
+  "answer": 0,
+  "e": "«tayyor qiymatni registrga joylash» — bu Natijani yozish: hisoblash natijasini registrga saqlash bosqichi."
+ },
+ {
+  "id": 10446,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: keyingi buyruq hali tayyor bo‘lmagan natijani kutishi?",
+  "options": [
+   "Ma’lumot xatari",
+   "Natijani uzatish",
+   "Bajarish",
+   "Boshqaruv xatari"
+  ],
+  "answer": 0,
+  "e": "«keyingi buyruq hali tayyor bo‘lmagan natijani kutishi» — bu Ma’lumot xatari: buyruq oldingi natijaga bog‘liq bo‘lganda yuz beradi."
+ },
+ {
+  "id": 10447,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: shartli o‘tish natijasini kutish?",
+  "options": [
+   "Natijani yozish",
+   "Boshqaruv xatari",
+   "Bajarish",
+   "Buyruqni olish"
+  ],
+  "answer": 1,
+  "e": "«shartli o‘tish natijasini kutish» — bu Boshqaruv xatari: o‘tish yo‘nalishi noma’lum bo‘lganda yuz beradi."
+ },
+ {
+  "id": 10448,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: ikki buyruq bitta band qurilmaga murojaat qilishi?",
+  "options": [
+   "Konveyer to‘xtashi",
+   "Tuzilmaviy xatar",
+   "Natijani uzatish",
+   "Bajarish"
+  ],
+  "answer": 1,
+  "e": "«ikki buyruq bitta band qurilmaga murojaat qilishi» — bu Tuzilmaviy xatar: bir resursga bir vaqtda talab bo‘lganda yuz beradi."
+ },
+ {
+  "id": 10449,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: tayyor bo‘lmagan operand sababli taktni kutish?",
+  "options": [
+   "Buyruqni olish",
+   "Boshqaruv xatari",
+   "Konveyer to‘xtashi",
+   "Tuzilmaviy xatar"
+  ],
+  "answer": 2,
+  "e": "«tayyor bo‘lmagan operand sababli taktni kutish» — bu Konveyer to‘xtashi: bosqichning vaqtincha kutishi."
+ },
+ {
+  "id": 10450,
+  "topic": "Buyruqlar konveyeri",
+  "level": 3,
+  "q": "Quyidagi holat uchun qaysi tushuncha yoki vosita mos: registrga yozilishini kutmasdan natijadan foydalanish?",
+  "options": [
+   "Boshqaruv xatari",
+   "Dekodlash",
+   "Natijani uzatish",
+   "Tuzilmaviy xatar"
+  ],
+  "answer": 2,
+  "e": "«registrga yozilishini kutmasdan natijadan foydalanish» — bu Natijani uzatish: natijani bevosita keyingi bosqichga berish usuli."
+ }
+]

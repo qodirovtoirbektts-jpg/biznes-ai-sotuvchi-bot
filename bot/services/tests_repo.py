@@ -13,6 +13,7 @@ from bot.database.session import async_session_maker as default_maker
 from bot.quiz.bank import Question, get_catalog
 
 MAX_QUESTIONS = 5000
+SEED_ROOT = "🌐 Umumiy fanlar"
 _CACHE_TTL = 120.0
 
 
@@ -28,6 +29,7 @@ class TestsRepo:
     def __init__(self, session_maker: async_sessionmaker[AsyncSession] = default_maker):
         self._maker = session_maker
         self._cache: Dict[int, Tuple[float, Test]] = {}
+        self._seeded = False
 
     # ---------- testlar ----------
 
@@ -129,7 +131,8 @@ class TestsRepo:
     async def explanation(self, key: int) -> str:
         parts = split_key(key)
         if parts is None:
-            return ""
+            q = get_catalog().question(key)
+            return q.explanation if q else ""
         t = await self.get(parts[0], cached=True)
         if t is None or parts[1] >= len(t.questions):
             return ""
@@ -204,20 +207,38 @@ class TestsRepo:
             return nodes, tests
 
     async def seed_builtin(self) -> bool:
-        """Katalog boʻsh boʻlsa, oʻrnatilgan fanlarni (Diskret matematika) mavzular boʻyicha joylaydi."""
+        """Oʻrnatilgan fanlarni «🌐 Umumiy fanlar» boʻlimiga mavzular boʻyicha joylaydi.
+
+        Yangi fan qoʻshilsa, u ham avtomatik qoʻshiladi. Jarayonda bir marta tekshiriladi.
+        """
+        if self._seeded:
+            return False
         async with self._maker() as s:
-            if await s.scalar(select(func.count(CatalogNode.id))):
-                return False
-        root = await self.add_node(None, "🌐 Umumiy fanlar")
+            root = await s.scalar(select(CatalogNode).where(CatalogNode.parent_id.is_(None),
+                                                           CatalogNode.title == SEED_ROOT))
+            existing = set()
+            if root is not None:
+                existing = set((await s.execute(
+                    select(CatalogNode.title).where(CatalogNode.parent_id == root.id))).scalars())
+        added = False
         for bank in get_catalog().banks:
+            if bank.name in existing:
+                continue
+            if root is None:
+                root = await self.add_node(None, SEED_ROOT)
             subj = await self.add_node(root.id, bank.name)
-            full = [{"q": q.text, "o": list(q.options), "a": q.answer, "e": ""} for q in bank.questions]
-            await self.create(None, f"{bank.name} — barcha savollar", full, source="builtin", node_id=subj.id)
+
+            def pack(qs):
+                return [{"q": q.text, "o": list(q.options), "a": q.answer, "e": q.explanation} for q in qs]
+
+            await self.create(None, f"{bank.name} — barcha savollar", pack(bank.questions), source="builtin",
+                              node_id=subj.id)
             for topic in bank.topics:
-                qs = [{"q": q.text, "o": list(q.options), "a": q.answer, "e": ""}
-                      for q in bank.questions if q.topic == topic]
-                await self.create(None, topic, qs, source="builtin", node_id=subj.id)
-        return True
+                await self.create(None, topic, pack(q for q in bank.questions if q.topic == topic),
+                                  source="builtin", node_id=subj.id)
+            added = True
+        self._seeded = True
+        return added
 
     # ---------- statistika ----------
 

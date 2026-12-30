@@ -4,7 +4,10 @@
 
 Imtihonlarga tayyorlanish uchun Telegram bot. Foydalanuvchi Word, PDF yoki TXT faylni yuboradi, bot uni Telegram quiz-soʻrovnomalariga aylantiradi. Toʻgʻri javobni topish va tushuntirishni AI (Claude) yozadi. Imtihon rejimi, guruhda musobaqa, universitetlar katalogi va obuna bor. Bot uch tilda ishlaydi: oʻzbek, rus va ingliz.
 
-Ichida tayyor fan ham bor: Diskret matematika (2-kurs), 450 ta savol. Ular «Diskret matematika 2-kurs testlar» PDF faylidan olingan, tuzuvchi Erkin Aliyev.
+Ichida ikkita tayyor fan bor:
+
+1. **Diskret matematika** (2-kurs), 450 ta savol. Ular «Diskret matematika 2-kurs testlar» PDF faylidan olingan, tuzuvchi Erkin Aliyev.
+2. **Kompyuter arxitekturasi**, 450 ta savol, 15 mavzu. Ular «Kompyuter_arxitekturasi.docx» faylidan olingan. Faylda javoblar belgilanmagan edi: ular `tools/build_kompyuter.py` da ikki tomonlama tekshiruv bilan aniqlangan. Har savolning tushuntirishi bor.
 
 ## Imkoniyatlar
 

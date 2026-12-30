@@ -213,3 +213,18 @@ async def test_group_game_leaderboard(stores):
     board = bot.messages[-1]
     assert board.index("Ali") < board.index("Vali") and "🥇" in board and "3</b>/3" in board
     assert (await quiz_handlers.progress.summary(7)).tests == 1  # roʻyxatdagi qatnashchi natijasi saqlandi
+
+
+async def test_builtin_explanation_and_catalog_gets_new_subject(stores):
+    bot = FakeBot()
+    await quiz_handlers.begin_quiz(bot, 7, 7, "Kompyuter", [10301])
+    assert "Protsessor" in bot.polls[0].kw["explanation"]
+
+    repo = quiz_handlers.tests_repo
+    root = await repo.add_node(None, "🌐 Umumiy fanlar")
+    await repo.add_node(root.id, "Diskret matematika")  # eski katalog: faqat birinchi fan
+    assert await repo.seed_builtin() is True
+    nodes, _ = await repo.children(root.id)
+    assert [n.title for n in nodes] == ["Diskret matematika", "Kompyuter arxitekturasi"]
+    _, tests = await repo.children(nodes[1].id)
+    assert len(tests) == 16 and all(q["e"] for x in tests for q in x.questions)

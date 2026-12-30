@@ -62,6 +62,12 @@ async def show_topic_menu(message: Message, db_user: User) -> None:
 @router.message(F.chat.type == "private", Command("test"))
 @router.message(F.chat.type == "private", btn("btn_ready"))
 async def cmd_ready(message: Message, db_user: User) -> None:
+    catalog = get_catalog()
+    if catalog.multi:  # avval fan tanlanadi
+        items = [(b.slug, b.name, len(b)) for b in catalog.banks]
+        await message.answer(t(lang_of(db_user), "choose_subject"),
+                             reply_markup=menu.subjects(items, user_bank(db_user).slug))
+        return
     await show_ready(message, db_user)
 
 

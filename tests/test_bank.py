@@ -53,3 +53,16 @@ def test_known_answers():
     assert right(243) == "108"  # 5 ga boʻlinadigan toʻrt xonali sonlar
     assert right(423) == "5/36"
     assert right(450) == "222"
+
+
+def test_kompyuter_subject_is_second_and_consistent():
+    from bot.quiz.bank import get_catalog
+
+    cat = get_catalog()
+    assert [b.slug for b in cat.banks] == ["diskret", "kompyuter"] and cat.multi
+    bank = cat.bank("kompyuter")
+    assert len(bank) == 450 and len(bank.topics) == 15
+    assert all(0 <= q.answer < len(q.options) and q.explanation for q in bank.questions)
+    q = cat.question(10001)
+    assert q.options[q.answer] == "hisoblashlarni bajaradi"
+    assert len(bank.ids(min_level=3)) == 150

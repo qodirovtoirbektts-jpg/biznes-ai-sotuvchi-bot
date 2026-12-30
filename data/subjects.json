@@ -1,3 +1,4 @@
 [
-  {"slug": "diskret", "name": "Diskret matematika", "file": "questions.json"}
+  {"slug": "diskret", "name": "Diskret matematika", "file": "questions.json"},
+  {"slug": "kompyuter", "name": "Kompyuter arxitekturasi", "file": "kompyuter.json"}
 ]
